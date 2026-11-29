@@ -1,0 +1,73 @@
+table Staff
+	lineageTag: 34475d93-90b7-5579-8ab2-478581423927
+
+	column MonthStart
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 5af411d8-d3e4-5982-afd7-431c058448e6
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Site
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 916b58c2-ed60-55a9-94e7-cf2fdf787cbb
+		sourceColumn: Site
+
+	column FTE
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 31b0bfcc-ed7a-57c9-9d29-135312ad9a9c
+		sourceColumn: FTE
+
+	column Headcount
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: ebffd1ff-e6e2-5e74-8f8e-084c7109061e
+		sourceColumn: Headcount
+
+	column Leavers
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: b419d5d4-0062-5dcd-89d5-d83f1924b41b
+		sourceColumn: Leavers
+
+	column ProductionFTE
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 45b524ba-8dbb-5a0a-a75c-e0f8d4ac04d2
+		sourceColumn: ProductionFTE
+
+	column TrainingHours
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: f11f556a-998a-570a-825f-4289d798bdd6
+		sourceColumn: TrainingHours
+
+	column Payslips
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: cfe6b8ae-64bb-57d0-ad48-48f940140488
+		sourceColumn: Payslips
+
+
+	partition Staff = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Staff.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"MonthStart", type date}, {"Site", type text}, {"FTE", type number}, {"Headcount", Int64.Type}, {"Leavers", Int64.Type}, {"ProductionFTE", type number}, {"TrainingHours", type number}, {"Payslips", Int64.Type}}, "en-US")
+				in
+					Typed
+

@@ -1,0 +1,27 @@
+table SiteAccess
+	lineageTag: 628715fc-c21b-5f46-91fd-9e52127edb84
+	isHidden
+
+	column UserPrincipalName
+		dataType: string
+		summarizeBy: none
+		lineageTag: 3fab3d7d-61d0-51b6-97d7-e5c43469274b
+		sourceColumn: UserPrincipalName
+
+	column Site
+		dataType: string
+		summarizeBy: none
+		lineageTag: 5f117b36-7e7a-549d-b04e-7b973cce9d13
+		sourceColumn: Site
+
+
+	partition SiteAccess = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\SiteAccess.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"UserPrincipalName", type text}, {"Site", type text}}, "en-US")
+				in
+					Typed
+

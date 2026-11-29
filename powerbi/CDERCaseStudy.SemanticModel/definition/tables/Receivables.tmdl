@@ -1,0 +1,52 @@
+table Receivables
+	lineageTag: 19b4f300-2ca7-52ac-9a3b-78df89d339a1
+
+	column MonthStart
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: cae6ec48-7862-57df-8388-6810138cfef7
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Site
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: b29b96c8-1ab5-59da-af81-402b055b3b0d
+		sourceColumn: Site
+
+	column Segment
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: cd41485f-b7d8-593b-a9be-f8daebc61968
+		sourceColumn: Segment
+
+	column OpenAR
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 10353e6f-4965-5118-8aa3-73fdaeab81fe
+		sourceColumn: OpenAR
+
+	column OverdueAR
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 9e6eddc6-0fa5-5b3b-a360-2a6ca6ce2ff8
+		sourceColumn: OverdueAR
+
+
+	partition Receivables = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Receivables.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"MonthStart", type date}, {"Site", type text}, {"Segment", type text}, {"OpenAR", type number}, {"OverdueAR", type number}}, "en-US")
+				in
+					Typed
+

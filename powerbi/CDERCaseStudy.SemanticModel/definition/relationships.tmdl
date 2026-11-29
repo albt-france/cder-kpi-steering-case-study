@@ -1,0 +1,67 @@
+relationship c1401bec-04be-5382-b358-db1c9f00e0e8
+	fromColumn: Production.MonthStart
+	toColumn: Date.Date
+
+relationship f5254c4d-b05c-5daf-ac35-e70e98cb955a
+	fromColumn: Production.Site
+	toColumn: Site.Site
+
+relationship 17444be4-09fb-5fa0-a13c-faae8437149d
+	fromColumn: Production.Segment
+	toColumn: Segment.Segment
+
+relationship b9ad0e3b-7b45-5a45-b063-b1b881488153
+	fromColumn: Production.ServiceCode
+	toColumn: Service.ServiceCode
+
+relationship 9c6803cc-5c1d-5615-bb3e-db61e1d1adfa
+	fromColumn: Receivables.MonthStart
+	toColumn: Date.Date
+
+relationship 5f4c44fe-f7c3-5ad6-b35f-88fd33b6a723
+	fromColumn: Receivables.Site
+	toColumn: Site.Site
+
+relationship 5407600a-d1b3-5456-a186-cf9c3952e13c
+	fromColumn: Receivables.Segment
+	toColumn: Segment.Segment
+
+relationship b99a823d-d080-58d3-b10d-f89f677d53af
+	fromColumn: Deadlines.MonthStart
+	toColumn: Date.Date
+
+relationship 255b6888-ba8e-507b-bafe-2c8e698ac9de
+	fromColumn: Deadlines.Site
+	toColumn: Site.Site
+
+relationship daed95a5-c691-543a-af4e-fc96d19e56a0
+	fromColumn: Deadlines.Segment
+	toColumn: Segment.Segment
+
+relationship 93445831-9eef-53f5-aefb-b088b01d9304
+	fromColumn: Clients.MonthStart
+	toColumn: Date.Date
+
+relationship 0e3fedad-32df-5d39-ae64-e72393c4699d
+	fromColumn: Clients.Site
+	toColumn: Site.Site
+
+relationship 12e625ef-f18c-5423-a68c-9ecde4f9b04f
+	fromColumn: Clients.Segment
+	toColumn: Segment.Segment
+
+relationship 2bee50fd-93a5-50f2-9539-4d308ce7093c
+	fromColumn: Staff.MonthStart
+	toColumn: Date.Date
+
+relationship 7b636f14-7b60-5eee-9ad5-538fca04f6a4
+	fromColumn: Staff.Site
+	toColumn: Site.Site
+
+relationship aa7ee844-bdb8-5c90-bde7-57dff237958b
+	fromColumn: Usage.WeekStart
+	toColumn: Date.Date
+
+relationship 8257ddaf-d917-5ab7-b11b-bf22138fb512
+	fromColumn: Usage.Site
+	toColumn: Site.Site

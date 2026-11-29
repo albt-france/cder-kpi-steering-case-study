@@ -1,0 +1,58 @@
+table Deadlines
+	lineageTag: 39794576-cfb9-52b5-841b-e39946b51115
+
+	column MonthStart
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 7cfae257-8040-5030-99e2-bffadcb3f396
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Site
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 7e50a13f-d244-55c6-8c83-406d084b7dac
+		sourceColumn: Site
+
+	column Segment
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 280f8a5d-2d71-5ca9-8343-8c2ba3b813fe
+		sourceColumn: Segment
+
+	column DeadlineType
+		dataType: string
+		summarizeBy: none
+		lineageTag: 26b490c5-a6e9-57a5-961c-8d2474c310d2
+		sourceColumn: DeadlineType
+
+	column Due
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 71e19d77-4524-5200-8889-5774d944fb2a
+		sourceColumn: Due
+
+	column OnTime
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: a5b1d0f9-1b5f-5ea9-9281-06d94ff11dc2
+		sourceColumn: OnTime
+
+
+	partition Deadlines = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Deadlines.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"MonthStart", type date}, {"Site", type text}, {"Segment", type text}, {"DeadlineType", type text}, {"Due", Int64.Type}, {"OnTime", Int64.Type}}, "en-US")
+				in
+					Typed
+

@@ -1,0 +1,1130 @@
+MonthStart,Site,Segment,DeadlineType,Due,OnTime
+2024-02-01,Site 01,Farming,Tax return filing,30,27
+2024-02-01,Site 01,Winegrowing,Tax return filing,16,16
+2024-02-01,Site 02,Farming,Tax return filing,18,18
+2024-02-01,Site 02,Winegrowing,Tax return filing,2,2
+2024-02-01,Site 03,Farming,Tax return filing,13,10
+2024-02-01,Site 03,Winegrowing,Tax return filing,9,9
+2024-02-01,Site 04,Farming,Tax return filing,19,17
+2024-02-01,Site 04,Winegrowing,Tax return filing,6,6
+2024-02-01,Site 05,Farming,Tax return filing,7,6
+2024-02-01,Site 05,Winegrowing,Tax return filing,5,4
+2024-02-01,Site 06,Farming,Tax return filing,13,11
+2024-02-01,Site 06,Winegrowing,Tax return filing,14,13
+2024-02-01,Site 07,Farming,Tax return filing,20,20
+2024-02-01,Site 07,Winegrowing,Tax return filing,3,3
+2024-02-01,Site 08,Farming,Tax return filing,15,15
+2024-02-01,Site 08,Winegrowing,Tax return filing,4,4
+2024-02-01,Site 09,Farming,Tax return filing,7,6
+2024-02-01,Site 09,Winegrowing,Tax return filing,2,2
+2024-02-01,Site 10,Farming,Tax return filing,11,10
+2024-02-01,Site 10,Winegrowing,Tax return filing,4,4
+2024-02-01,Site 11,Farming,Tax return filing,11,11
+2024-02-01,Site 11,Winegrowing,Tax return filing,3,3
+2024-02-01,Site 12,Farming,Tax return filing,25,25
+2024-02-01,Site 12,Winegrowing,Tax return filing,4,3
+2024-02-01,Site 13,Farming,Tax return filing,13,12
+2024-02-01,Site 13,Winegrowing,Tax return filing,3,3
+2024-02-01,Site 14,Farming,Tax return filing,18,18
+2024-02-01,Site 14,Winegrowing,Tax return filing,2,2
+2024-02-01,Site 15,Farming,Tax return filing,19,18
+2024-02-01,Site 15,Winegrowing,Tax return filing,1,1
+2024-02-01,Site 16,Farming,Tax return filing,13,13
+2024-02-01,Site 16,Winegrowing,Tax return filing,4,3
+2024-02-01,Site 17,Farming,Tax return filing,5,5
+2024-02-01,Site 18,Farming,Tax return filing,8,8
+2024-02-01,Site 18,Winegrowing,Tax return filing,3,3
+2024-02-01,Site 19,Farming,Tax return filing,13,13
+2024-02-01,Site 19,Winegrowing,Tax return filing,5,5
+2024-03-01,Site 01,Farming,Accounts approval,17,15
+2024-03-01,Site 01,Winegrowing,Accounts approval,7,7
+2024-03-01,Site 02,Farming,Accounts approval,9,9
+2024-03-01,Site 02,Winegrowing,Accounts approval,2,2
+2024-03-01,Site 03,Farming,Accounts approval,7,7
+2024-03-01,Site 03,Winegrowing,Accounts approval,6,6
+2024-03-01,Site 04,Farming,Accounts approval,6,6
+2024-03-01,Site 04,Winegrowing,Accounts approval,3,3
+2024-03-01,Site 05,Farming,Accounts approval,2,2
+2024-03-01,Site 05,Winegrowing,Accounts approval,4,4
+2024-03-01,Site 06,Farming,Accounts approval,5,5
+2024-03-01,Site 06,Winegrowing,Accounts approval,10,10
+2024-03-01,Site 07,Farming,Accounts approval,12,11
+2024-03-01,Site 07,Winegrowing,Accounts approval,2,2
+2024-03-01,Site 08,Farming,Accounts approval,9,9
+2024-03-01,Site 08,Winegrowing,Accounts approval,1,1
+2024-03-01,Site 09,Farming,Accounts approval,1,1
+2024-03-01,Site 09,Winegrowing,Accounts approval,2,2
+2024-03-01,Site 10,Farming,Accounts approval,5,5
+2024-03-01,Site 11,Farming,Accounts approval,7,7
+2024-03-01,Site 11,Winegrowing,Accounts approval,1,1
+2024-03-01,Site 12,Farming,Accounts approval,11,10
+2024-03-01,Site 13,Farming,Accounts approval,8,8
+2024-03-01,Site 13,Winegrowing,Accounts approval,2,2
+2024-03-01,Site 14,Farming,Accounts approval,6,5
+2024-03-01,Site 15,Farming,Accounts approval,13,13
+2024-03-01,Site 16,Farming,Accounts approval,5,5
+2024-03-01,Site 16,Winegrowing,Accounts approval,4,4
+2024-03-01,Site 17,Farming,Accounts approval,4,4
+2024-03-01,Site 18,Farming,Accounts approval,5,4
+2024-03-01,Site 18,Winegrowing,Accounts approval,1,1
+2024-03-01,Site 19,Farming,Accounts approval,6,4
+2024-03-01,Site 19,Winegrowing,Accounts approval,1,1
+2024-05-01,Site 01,Business creators,Tax return filing,96,92
+2024-05-01,Site 01,Farming,Tax return filing,169,162
+2024-05-01,Site 01,Liberal professions,Tax return filing,116,107
+2024-05-01,Site 01,Trades & retail,Tax return filing,227,219
+2024-05-01,Site 01,Winegrowing,Tax return filing,108,100
+2024-05-01,Site 02,Business creators,Tax return filing,42,39
+2024-05-01,Site 02,Farming,Tax return filing,70,68
+2024-05-01,Site 02,Liberal professions,Tax return filing,59,58
+2024-05-01,Site 02,Trades & retail,Tax return filing,91,90
+2024-05-01,Site 02,Winegrowing,Tax return filing,51,48
+2024-05-01,Site 03,Business creators,Tax return filing,70,63
+2024-05-01,Site 03,Farming,Tax return filing,97,92
+2024-05-01,Site 03,Liberal professions,Tax return filing,66,66
+2024-05-01,Site 03,Trades & retail,Tax return filing,110,108
+2024-05-01,Site 03,Winegrowing,Tax return filing,66,64
+2024-05-01,Site 04,Business creators,Tax return filing,59,55
+2024-05-01,Site 04,Farming,Tax return filing,84,79
+2024-05-01,Site 04,Liberal professions,Tax return filing,53,50
+2024-05-01,Site 04,Trades & retail,Tax return filing,100,97
+2024-05-01,Site 04,Winegrowing,Tax return filing,56,53
+2024-05-01,Site 05,Business creators,Tax return filing,33,29
+2024-05-01,Site 05,Farming,Tax return filing,42,40
+2024-05-01,Site 05,Liberal professions,Tax return filing,26,25
+2024-05-01,Site 05,Trades & retail,Tax return filing,58,56
+2024-05-01,Site 05,Winegrowing,Tax return filing,39,37
+2024-05-01,Site 06,Business creators,Tax return filing,59,59
+2024-05-01,Site 06,Farming,Tax return filing,108,105
+2024-05-01,Site 06,Liberal professions,Tax return filing,64,61
+2024-05-01,Site 06,Trades & retail,Tax return filing,118,114
+2024-05-01,Site 06,Winegrowing,Tax return filing,71,70
+2024-05-01,Site 07,Business creators,Tax return filing,40,40
+2024-05-01,Site 07,Farming,Tax return filing,117,114
+2024-05-01,Site 07,Liberal professions,Tax return filing,69,69
+2024-05-01,Site 07,Trades & retail,Tax return filing,114,113
+2024-05-01,Site 07,Winegrowing,Tax return filing,15,15
+2024-05-01,Site 08,Business creators,Tax return filing,62,60
+2024-05-01,Site 08,Farming,Tax return filing,125,121
+2024-05-01,Site 08,Liberal professions,Tax return filing,55,54
+2024-05-01,Site 08,Trades & retail,Tax return filing,132,124
+2024-05-01,Site 08,Winegrowing,Tax return filing,17,16
+2024-05-01,Site 09,Business creators,Tax return filing,27,25
+2024-05-01,Site 09,Farming,Tax return filing,64,61
+2024-05-01,Site 09,Liberal professions,Tax return filing,47,47
+2024-05-01,Site 09,Trades & retail,Tax return filing,73,71
+2024-05-01,Site 09,Winegrowing,Tax return filing,8,8
+2024-05-01,Site 10,Business creators,Tax return filing,37,37
+2024-05-01,Site 10,Farming,Tax return filing,78,75
+2024-05-01,Site 10,Liberal professions,Tax return filing,57,56
+2024-05-01,Site 10,Trades & retail,Tax return filing,102,97
+2024-05-01,Site 10,Winegrowing,Tax return filing,18,18
+2024-05-01,Site 11,Business creators,Tax return filing,44,39
+2024-05-01,Site 11,Farming,Tax return filing,84,79
+2024-05-01,Site 11,Liberal professions,Tax return filing,43,41
+2024-05-01,Site 11,Trades & retail,Tax return filing,101,100
+2024-05-01,Site 11,Winegrowing,Tax return filing,10,9
+2024-05-01,Site 12,Business creators,Tax return filing,75,73
+2024-05-01,Site 12,Farming,Tax return filing,136,125
+2024-05-01,Site 12,Liberal professions,Tax return filing,68,66
+2024-05-01,Site 12,Trades & retail,Tax return filing,137,127
+2024-05-01,Site 12,Winegrowing,Tax return filing,12,9
+2024-05-01,Site 13,Business creators,Tax return filing,47,46
+2024-05-01,Site 13,Farming,Tax return filing,117,113
+2024-05-01,Site 13,Liberal professions,Tax return filing,49,49
+2024-05-01,Site 13,Trades & retail,Tax return filing,99,98
+2024-05-01,Site 13,Winegrowing,Tax return filing,8,8
+2024-05-01,Site 14,Business creators,Tax return filing,68,62
+2024-05-01,Site 14,Farming,Tax return filing,118,116
+2024-05-01,Site 14,Liberal professions,Tax return filing,62,61
+2024-05-01,Site 14,Trades & retail,Tax return filing,115,109
+2024-05-01,Site 14,Winegrowing,Tax return filing,8,8
+2024-05-01,Site 15,Business creators,Tax return filing,46,42
+2024-05-01,Site 15,Farming,Tax return filing,71,68
+2024-05-01,Site 15,Liberal professions,Tax return filing,40,37
+2024-05-01,Site 15,Trades & retail,Tax return filing,98,92
+2024-05-01,Site 15,Winegrowing,Tax return filing,10,10
+2024-05-01,Site 16,Business creators,Tax return filing,29,27
+2024-05-01,Site 16,Farming,Tax return filing,41,40
+2024-05-01,Site 16,Liberal professions,Tax return filing,31,31
+2024-05-01,Site 16,Trades & retail,Tax return filing,98,96
+2024-05-01,Site 16,Winegrowing,Tax return filing,34,33
+2024-05-01,Site 17,Business creators,Tax return filing,48,46
+2024-05-01,Site 17,Farming,Tax return filing,58,57
+2024-05-01,Site 17,Liberal professions,Tax return filing,54,51
+2024-05-01,Site 17,Trades & retail,Tax return filing,128,125
+2024-05-01,Site 17,Winegrowing,Tax return filing,38,36
+2024-05-01,Site 18,Business creators,Tax return filing,28,27
+2024-05-01,Site 18,Farming,Tax return filing,45,43
+2024-05-01,Site 18,Liberal professions,Tax return filing,24,24
+2024-05-01,Site 18,Trades & retail,Tax return filing,63,59
+2024-05-01,Site 18,Winegrowing,Tax return filing,21,21
+2024-05-01,Site 19,Business creators,Tax return filing,50,47
+2024-05-01,Site 19,Farming,Tax return filing,55,53
+2024-05-01,Site 19,Liberal professions,Tax return filing,62,60
+2024-05-01,Site 19,Trades & retail,Tax return filing,159,153
+2024-05-01,Site 19,Winegrowing,Tax return filing,46,45
+2024-06-01,Site 01,Business creators,Accounts approval,55,54
+2024-06-01,Site 01,Farming,Accounts approval,85,83
+2024-06-01,Site 01,Liberal professions,Accounts approval,53,50
+2024-06-01,Site 01,Trades & retail,Accounts approval,104,101
+2024-06-01,Site 01,Winegrowing,Accounts approval,48,44
+2024-06-01,Site 02,Business creators,Accounts approval,15,14
+2024-06-01,Site 02,Farming,Accounts approval,32,29
+2024-06-01,Site 02,Liberal professions,Accounts approval,27,26
+2024-06-01,Site 02,Trades & retail,Accounts approval,44,43
+2024-06-01,Site 02,Winegrowing,Accounts approval,18,15
+2024-06-01,Site 03,Business creators,Accounts approval,29,29
+2024-06-01,Site 03,Farming,Accounts approval,55,49
+2024-06-01,Site 03,Liberal professions,Accounts approval,27,25
+2024-06-01,Site 03,Trades & retail,Accounts approval,52,51
+2024-06-01,Site 03,Winegrowing,Accounts approval,31,30
+2024-06-01,Site 04,Business creators,Accounts approval,23,22
+2024-06-01,Site 04,Farming,Accounts approval,32,28
+2024-06-01,Site 04,Liberal professions,Accounts approval,30,30
+2024-06-01,Site 04,Trades & retail,Accounts approval,52,51
+2024-06-01,Site 04,Winegrowing,Accounts approval,23,21
+2024-06-01,Site 05,Business creators,Accounts approval,13,13
+2024-06-01,Site 05,Farming,Accounts approval,19,18
+2024-06-01,Site 05,Liberal professions,Accounts approval,17,17
+2024-06-01,Site 05,Trades & retail,Accounts approval,33,33
+2024-06-01,Site 05,Winegrowing,Accounts approval,16,15
+2024-06-01,Site 06,Business creators,Accounts approval,27,24
+2024-06-01,Site 06,Farming,Accounts approval,44,44
+2024-06-01,Site 06,Liberal professions,Accounts approval,32,29
+2024-06-01,Site 06,Trades & retail,Accounts approval,55,51
+2024-06-01,Site 06,Winegrowing,Accounts approval,27,24
+2024-06-01,Site 07,Business creators,Accounts approval,19,17
+2024-06-01,Site 07,Farming,Accounts approval,58,56
+2024-06-01,Site 07,Liberal professions,Accounts approval,32,30
+2024-06-01,Site 07,Trades & retail,Accounts approval,46,45
+2024-06-01,Site 07,Winegrowing,Accounts approval,5,4
+2024-06-01,Site 08,Business creators,Accounts approval,37,36
+2024-06-01,Site 08,Farming,Accounts approval,54,48
+2024-06-01,Site 08,Liberal professions,Accounts approval,25,23
+2024-06-01,Site 08,Trades & retail,Accounts approval,63,57
+2024-06-01,Site 08,Winegrowing,Accounts approval,8,7
+2024-06-01,Site 09,Business creators,Accounts approval,10,10
+2024-06-01,Site 09,Farming,Accounts approval,23,21
+2024-06-01,Site 09,Liberal professions,Accounts approval,26,25
+2024-06-01,Site 09,Trades & retail,Accounts approval,34,34
+2024-06-01,Site 09,Winegrowing,Accounts approval,5,4
+2024-06-01,Site 10,Business creators,Accounts approval,13,13
+2024-06-01,Site 10,Farming,Accounts approval,31,29
+2024-06-01,Site 10,Liberal professions,Accounts approval,32,31
+2024-06-01,Site 10,Trades & retail,Accounts approval,44,41
+2024-06-01,Site 10,Winegrowing,Accounts approval,9,8
+2024-06-01,Site 11,Business creators,Accounts approval,22,20
+2024-06-01,Site 11,Farming,Accounts approval,36,34
+2024-06-01,Site 11,Liberal professions,Accounts approval,23,21
+2024-06-01,Site 11,Trades & retail,Accounts approval,40,39
+2024-06-01,Site 11,Winegrowing,Accounts approval,7,7
+2024-06-01,Site 12,Business creators,Accounts approval,41,38
+2024-06-01,Site 12,Farming,Accounts approval,63,62
+2024-06-01,Site 12,Liberal professions,Accounts approval,43,42
+2024-06-01,Site 12,Trades & retail,Accounts approval,62,62
+2024-06-01,Site 12,Winegrowing,Accounts approval,5,4
+2024-06-01,Site 13,Business creators,Accounts approval,16,15
+2024-06-01,Site 13,Farming,Accounts approval,55,54
+2024-06-01,Site 13,Liberal professions,Accounts approval,22,21
+2024-06-01,Site 13,Trades & retail,Accounts approval,43,42
+2024-06-01,Site 13,Winegrowing,Accounts approval,6,5
+2024-06-01,Site 14,Business creators,Accounts approval,31,30
+2024-06-01,Site 14,Farming,Accounts approval,50,48
+2024-06-01,Site 14,Liberal professions,Accounts approval,30,29
+2024-06-01,Site 14,Trades & retail,Accounts approval,60,57
+2024-06-01,Site 14,Winegrowing,Accounts approval,3,3
+2024-06-01,Site 15,Business creators,Accounts approval,20,20
+2024-06-01,Site 15,Farming,Accounts approval,36,35
+2024-06-01,Site 15,Liberal professions,Accounts approval,24,23
+2024-06-01,Site 15,Trades & retail,Accounts approval,50,48
+2024-06-01,Site 15,Winegrowing,Accounts approval,3,3
+2024-06-01,Site 16,Business creators,Accounts approval,17,17
+2024-06-01,Site 16,Farming,Accounts approval,14,13
+2024-06-01,Site 16,Liberal professions,Accounts approval,17,16
+2024-06-01,Site 16,Trades & retail,Accounts approval,47,46
+2024-06-01,Site 16,Winegrowing,Accounts approval,16,16
+2024-06-01,Site 17,Business creators,Accounts approval,22,20
+2024-06-01,Site 17,Farming,Accounts approval,22,21
+2024-06-01,Site 17,Liberal professions,Accounts approval,28,27
+2024-06-01,Site 17,Trades & retail,Accounts approval,50,47
+2024-06-01,Site 17,Winegrowing,Accounts approval,18,18
+2024-06-01,Site 18,Business creators,Accounts approval,9,9
+2024-06-01,Site 18,Farming,Accounts approval,20,19
+2024-06-01,Site 18,Liberal professions,Accounts approval,10,10
+2024-06-01,Site 18,Trades & retail,Accounts approval,26,24
+2024-06-01,Site 18,Winegrowing,Accounts approval,12,12
+2024-06-01,Site 19,Business creators,Accounts approval,26,24
+2024-06-01,Site 19,Farming,Accounts approval,24,23
+2024-06-01,Site 19,Liberal professions,Accounts approval,19,19
+2024-06-01,Site 19,Trades & retail,Accounts approval,84,81
+2024-06-01,Site 19,Winegrowing,Accounts approval,19,18
+2024-08-01,Site 01,Farming,Tax return filing,34,33
+2024-08-01,Site 01,Winegrowing,Tax return filing,18,17
+2024-08-01,Site 02,Farming,Tax return filing,14,14
+2024-08-01,Site 02,Winegrowing,Tax return filing,8,7
+2024-08-01,Site 03,Farming,Tax return filing,11,10
+2024-08-01,Site 03,Winegrowing,Tax return filing,8,8
+2024-08-01,Site 04,Farming,Tax return filing,15,15
+2024-08-01,Site 04,Winegrowing,Tax return filing,11,11
+2024-08-01,Site 05,Farming,Tax return filing,4,4
+2024-08-01,Site 05,Winegrowing,Tax return filing,5,5
+2024-08-01,Site 06,Farming,Tax return filing,22,22
+2024-08-01,Site 06,Winegrowing,Tax return filing,16,16
+2024-08-01,Site 07,Farming,Tax return filing,22,20
+2024-08-01,Site 07,Winegrowing,Tax return filing,5,5
+2024-08-01,Site 08,Farming,Tax return filing,24,24
+2024-08-01,Site 08,Winegrowing,Tax return filing,1,1
+2024-08-01,Site 09,Farming,Tax return filing,8,8
+2024-08-01,Site 09,Winegrowing,Tax return filing,2,2
+2024-08-01,Site 10,Farming,Tax return filing,24,24
+2024-08-01,Site 10,Winegrowing,Tax return filing,1,1
+2024-08-01,Site 11,Farming,Tax return filing,11,11
+2024-08-01,Site 11,Winegrowing,Tax return filing,3,3
+2024-08-01,Site 12,Farming,Tax return filing,24,24
+2024-08-01,Site 12,Winegrowing,Tax return filing,2,2
+2024-08-01,Site 13,Farming,Tax return filing,11,11
+2024-08-01,Site 13,Winegrowing,Tax return filing,6,6
+2024-08-01,Site 14,Farming,Tax return filing,23,21
+2024-08-01,Site 14,Winegrowing,Tax return filing,1,1
+2024-08-01,Site 15,Farming,Tax return filing,13,13
+2024-08-01,Site 15,Winegrowing,Tax return filing,2,2
+2024-08-01,Site 16,Farming,Tax return filing,12,11
+2024-08-01,Site 16,Winegrowing,Tax return filing,3,3
+2024-08-01,Site 17,Farming,Tax return filing,6,6
+2024-08-01,Site 17,Winegrowing,Tax return filing,10,10
+2024-08-01,Site 18,Farming,Tax return filing,6,6
+2024-08-01,Site 18,Winegrowing,Tax return filing,3,3
+2024-08-01,Site 19,Farming,Tax return filing,15,15
+2024-08-01,Site 19,Winegrowing,Tax return filing,7,7
+2024-09-01,Site 01,Farming,Accounts approval,14,14
+2024-09-01,Site 01,Winegrowing,Accounts approval,5,5
+2024-09-01,Site 02,Farming,Accounts approval,9,8
+2024-09-01,Site 02,Winegrowing,Accounts approval,3,3
+2024-09-01,Site 03,Farming,Accounts approval,6,6
+2024-09-01,Site 03,Winegrowing,Accounts approval,4,4
+2024-09-01,Site 04,Farming,Accounts approval,5,5
+2024-09-01,Site 04,Winegrowing,Accounts approval,4,4
+2024-09-01,Site 05,Farming,Accounts approval,3,3
+2024-09-01,Site 05,Winegrowing,Accounts approval,2,2
+2024-09-01,Site 06,Farming,Accounts approval,7,6
+2024-09-01,Site 06,Winegrowing,Accounts approval,3,3
+2024-09-01,Site 07,Farming,Accounts approval,10,8
+2024-09-01,Site 07,Winegrowing,Accounts approval,4,4
+2024-09-01,Site 08,Farming,Accounts approval,14,13
+2024-09-01,Site 09,Farming,Accounts approval,6,5
+2024-09-01,Site 10,Farming,Accounts approval,14,12
+2024-09-01,Site 11,Farming,Accounts approval,3,2
+2024-09-01,Site 11,Winegrowing,Accounts approval,2,2
+2024-09-01,Site 12,Farming,Accounts approval,11,10
+2024-09-01,Site 13,Farming,Accounts approval,4,4
+2024-09-01,Site 13,Winegrowing,Accounts approval,5,5
+2024-09-01,Site 14,Farming,Accounts approval,8,7
+2024-09-01,Site 14,Winegrowing,Accounts approval,1,1
+2024-09-01,Site 15,Farming,Accounts approval,8,8
+2024-09-01,Site 15,Winegrowing,Accounts approval,2,2
+2024-09-01,Site 16,Farming,Accounts approval,6,6
+2024-09-01,Site 16,Winegrowing,Accounts approval,2,2
+2024-09-01,Site 17,Farming,Accounts approval,3,2
+2024-09-01,Site 17,Winegrowing,Accounts approval,7,7
+2024-09-01,Site 18,Farming,Accounts approval,5,5
+2024-09-01,Site 18,Winegrowing,Accounts approval,1,1
+2024-09-01,Site 19,Farming,Accounts approval,4,3
+2024-09-01,Site 19,Winegrowing,Accounts approval,4,4
+2024-11-01,Site 01,Farming,Tax return filing,32,31
+2024-11-01,Site 01,Winegrowing,Tax return filing,17,17
+2024-11-01,Site 02,Farming,Tax return filing,6,6
+2024-11-01,Site 02,Winegrowing,Tax return filing,8,8
+2024-11-01,Site 03,Farming,Tax return filing,16,15
+2024-11-01,Site 03,Winegrowing,Tax return filing,2,2
+2024-11-01,Site 04,Farming,Tax return filing,12,12
+2024-11-01,Site 04,Winegrowing,Tax return filing,13,12
+2024-11-01,Site 05,Farming,Tax return filing,3,3
+2024-11-01,Site 05,Winegrowing,Tax return filing,6,6
+2024-11-01,Site 06,Farming,Tax return filing,10,10
+2024-11-01,Site 06,Winegrowing,Tax return filing,9,9
+2024-11-01,Site 07,Farming,Tax return filing,9,9
+2024-11-01,Site 07,Winegrowing,Tax return filing,2,2
+2024-11-01,Site 08,Farming,Tax return filing,23,23
+2024-11-01,Site 08,Winegrowing,Tax return filing,3,3
+2024-11-01,Site 09,Farming,Tax return filing,15,15
+2024-11-01,Site 10,Farming,Tax return filing,11,10
+2024-11-01,Site 10,Winegrowing,Tax return filing,2,2
+2024-11-01,Site 11,Farming,Tax return filing,9,9
+2024-11-01,Site 11,Winegrowing,Tax return filing,1,1
+2024-11-01,Site 12,Farming,Tax return filing,18,18
+2024-11-01,Site 13,Farming,Tax return filing,19,18
+2024-11-01,Site 13,Winegrowing,Tax return filing,3,3
+2024-11-01,Site 14,Farming,Tax return filing,22,22
+2024-11-01,Site 14,Winegrowing,Tax return filing,1,1
+2024-11-01,Site 15,Farming,Tax return filing,24,23
+2024-11-01,Site 16,Farming,Tax return filing,19,19
+2024-11-01,Site 16,Winegrowing,Tax return filing,1,1
+2024-11-01,Site 17,Farming,Tax return filing,10,10
+2024-11-01,Site 17,Winegrowing,Tax return filing,5,5
+2024-11-01,Site 18,Farming,Tax return filing,10,9
+2024-11-01,Site 18,Winegrowing,Tax return filing,5,5
+2024-11-01,Site 19,Farming,Tax return filing,12,12
+2024-11-01,Site 19,Winegrowing,Tax return filing,9,8
+2024-12-01,Site 01,Farming,Accounts approval,14,13
+2024-12-01,Site 01,Winegrowing,Accounts approval,8,8
+2024-12-01,Site 02,Farming,Accounts approval,3,3
+2024-12-01,Site 02,Winegrowing,Accounts approval,4,4
+2024-12-01,Site 03,Farming,Accounts approval,6,6
+2024-12-01,Site 03,Winegrowing,Accounts approval,1,0
+2024-12-01,Site 04,Farming,Accounts approval,6,6
+2024-12-01,Site 04,Winegrowing,Accounts approval,4,4
+2024-12-01,Site 05,Farming,Accounts approval,1,1
+2024-12-01,Site 05,Winegrowing,Accounts approval,3,2
+2024-12-01,Site 06,Farming,Accounts approval,6,6
+2024-12-01,Site 06,Winegrowing,Accounts approval,5,4
+2024-12-01,Site 07,Farming,Accounts approval,3,3
+2024-12-01,Site 08,Farming,Accounts approval,12,11
+2024-12-01,Site 08,Winegrowing,Accounts approval,2,1
+2024-12-01,Site 09,Farming,Accounts approval,8,8
+2024-12-01,Site 10,Farming,Accounts approval,5,5
+2024-12-01,Site 10,Winegrowing,Accounts approval,1,1
+2024-12-01,Site 11,Winegrowing,Accounts approval,1,1
+2024-12-01,Site 12,Farming,Accounts approval,8,8
+2024-12-01,Site 13,Farming,Accounts approval,11,11
+2024-12-01,Site 13,Winegrowing,Accounts approval,2,2
+2024-12-01,Site 14,Farming,Accounts approval,7,7
+2024-12-01,Site 15,Farming,Accounts approval,10,10
+2024-12-01,Site 16,Farming,Accounts approval,9,9
+2024-12-01,Site 17,Farming,Accounts approval,6,6
+2024-12-01,Site 17,Winegrowing,Accounts approval,2,2
+2024-12-01,Site 18,Farming,Accounts approval,6,6
+2024-12-01,Site 18,Winegrowing,Accounts approval,1,1
+2024-12-01,Site 19,Farming,Accounts approval,8,8
+2024-12-01,Site 19,Winegrowing,Accounts approval,3,3
+2025-02-01,Site 01,Farming,Tax return filing,31,31
+2025-02-01,Site 01,Winegrowing,Tax return filing,17,16
+2025-02-01,Site 02,Farming,Tax return filing,18,18
+2025-02-01,Site 02,Winegrowing,Tax return filing,2,2
+2025-02-01,Site 03,Farming,Tax return filing,12,12
+2025-02-01,Site 03,Winegrowing,Tax return filing,9,9
+2025-02-01,Site 04,Farming,Tax return filing,16,16
+2025-02-01,Site 04,Winegrowing,Tax return filing,6,6
+2025-02-01,Site 05,Farming,Tax return filing,7,7
+2025-02-01,Site 05,Winegrowing,Tax return filing,4,4
+2025-02-01,Site 06,Farming,Tax return filing,14,13
+2025-02-01,Site 06,Winegrowing,Tax return filing,13,13
+2025-02-01,Site 07,Farming,Tax return filing,21,21
+2025-02-01,Site 07,Winegrowing,Tax return filing,3,3
+2025-02-01,Site 08,Farming,Tax return filing,15,14
+2025-02-01,Site 08,Winegrowing,Tax return filing,4,4
+2025-02-01,Site 09,Farming,Tax return filing,7,6
+2025-02-01,Site 09,Winegrowing,Tax return filing,2,2
+2025-02-01,Site 10,Farming,Tax return filing,12,12
+2025-02-01,Site 10,Winegrowing,Tax return filing,4,4
+2025-02-01,Site 11,Farming,Tax return filing,10,9
+2025-02-01,Site 11,Winegrowing,Tax return filing,3,3
+2025-02-01,Site 12,Farming,Tax return filing,24,24
+2025-02-01,Site 12,Winegrowing,Tax return filing,4,4
+2025-02-01,Site 13,Farming,Tax return filing,14,14
+2025-02-01,Site 13,Winegrowing,Tax return filing,3,3
+2025-02-01,Site 14,Farming,Tax return filing,16,15
+2025-02-01,Site 14,Winegrowing,Tax return filing,1,1
+2025-02-01,Site 15,Farming,Tax return filing,20,20
+2025-02-01,Site 15,Winegrowing,Tax return filing,1,1
+2025-02-01,Site 16,Farming,Tax return filing,12,12
+2025-02-01,Site 16,Winegrowing,Tax return filing,4,4
+2025-02-01,Site 17,Farming,Tax return filing,5,5
+2025-02-01,Site 18,Farming,Tax return filing,8,8
+2025-02-01,Site 18,Winegrowing,Tax return filing,3,3
+2025-02-01,Site 19,Farming,Tax return filing,14,12
+2025-02-01,Site 19,Winegrowing,Tax return filing,5,5
+2025-03-01,Site 01,Farming,Accounts approval,19,19
+2025-03-01,Site 01,Winegrowing,Accounts approval,8,7
+2025-03-01,Site 02,Farming,Accounts approval,9,9
+2025-03-01,Site 02,Winegrowing,Accounts approval,2,2
+2025-03-01,Site 03,Farming,Accounts approval,7,7
+2025-03-01,Site 03,Winegrowing,Accounts approval,6,5
+2025-03-01,Site 04,Farming,Accounts approval,5,5
+2025-03-01,Site 04,Winegrowing,Accounts approval,3,3
+2025-03-01,Site 05,Farming,Accounts approval,2,2
+2025-03-01,Site 05,Winegrowing,Accounts approval,3,3
+2025-03-01,Site 06,Farming,Accounts approval,6,6
+2025-03-01,Site 06,Winegrowing,Accounts approval,10,10
+2025-03-01,Site 07,Farming,Accounts approval,12,10
+2025-03-01,Site 07,Winegrowing,Accounts approval,2,2
+2025-03-01,Site 08,Farming,Accounts approval,9,8
+2025-03-01,Site 08,Winegrowing,Accounts approval,1,1
+2025-03-01,Site 09,Farming,Accounts approval,1,1
+2025-03-01,Site 09,Winegrowing,Accounts approval,2,2
+2025-03-01,Site 10,Farming,Accounts approval,5,5
+2025-03-01,Site 11,Farming,Accounts approval,7,5
+2025-03-01,Site 11,Winegrowing,Accounts approval,1,1
+2025-03-01,Site 12,Farming,Accounts approval,11,11
+2025-03-01,Site 13,Farming,Accounts approval,9,9
+2025-03-01,Site 13,Winegrowing,Accounts approval,2,2
+2025-03-01,Site 14,Farming,Accounts approval,6,5
+2025-03-01,Site 15,Farming,Accounts approval,13,11
+2025-03-01,Site 16,Farming,Accounts approval,5,5
+2025-03-01,Site 16,Winegrowing,Accounts approval,4,3
+2025-03-01,Site 17,Farming,Accounts approval,4,4
+2025-03-01,Site 18,Farming,Accounts approval,5,5
+2025-03-01,Site 18,Winegrowing,Accounts approval,1,1
+2025-03-01,Site 19,Farming,Accounts approval,6,6
+2025-03-01,Site 19,Winegrowing,Accounts approval,1,1
+2025-05-01,Site 01,Business creators,Tax return filing,117,111
+2025-05-01,Site 01,Farming,Tax return filing,164,154
+2025-05-01,Site 01,Liberal professions,Tax return filing,116,111
+2025-05-01,Site 01,Trades & retail,Tax return filing,226,218
+2025-05-01,Site 01,Winegrowing,Tax return filing,103,100
+2025-05-01,Site 02,Business creators,Tax return filing,52,50
+2025-05-01,Site 02,Farming,Tax return filing,66,64
+2025-05-01,Site 02,Liberal professions,Tax return filing,54,52
+2025-05-01,Site 02,Trades & retail,Tax return filing,89,84
+2025-05-01,Site 02,Winegrowing,Tax return filing,50,50
+2025-05-01,Site 03,Business creators,Tax return filing,82,81
+2025-05-01,Site 03,Farming,Tax return filing,92,89
+2025-05-01,Site 03,Liberal professions,Tax return filing,63,59
+2025-05-01,Site 03,Trades & retail,Tax return filing,103,100
+2025-05-01,Site 03,Winegrowing,Tax return filing,66,64
+2025-05-01,Site 04,Business creators,Tax return filing,65,62
+2025-05-01,Site 04,Farming,Tax return filing,77,75
+2025-05-01,Site 04,Liberal professions,Tax return filing,54,52
+2025-05-01,Site 04,Trades & retail,Tax return filing,98,93
+2025-05-01,Site 04,Winegrowing,Tax return filing,53,53
+2025-05-01,Site 05,Business creators,Tax return filing,37,37
+2025-05-01,Site 05,Farming,Tax return filing,38,37
+2025-05-01,Site 05,Liberal professions,Tax return filing,25,24
+2025-05-01,Site 05,Trades & retail,Tax return filing,56,53
+2025-05-01,Site 05,Winegrowing,Tax return filing,39,39
+2025-05-01,Site 06,Business creators,Tax return filing,76,73
+2025-05-01,Site 06,Farming,Tax return filing,107,102
+2025-05-01,Site 06,Liberal professions,Tax return filing,61,59
+2025-05-01,Site 06,Trades & retail,Tax return filing,118,113
+2025-05-01,Site 06,Winegrowing,Tax return filing,69,65
+2025-05-01,Site 07,Business creators,Tax return filing,46,45
+2025-05-01,Site 07,Farming,Tax return filing,113,107
+2025-05-01,Site 07,Liberal professions,Tax return filing,67,65
+2025-05-01,Site 07,Trades & retail,Tax return filing,112,105
+2025-05-01,Site 07,Winegrowing,Tax return filing,14,13
+2025-05-01,Site 08,Business creators,Tax return filing,65,58
+2025-05-01,Site 08,Farming,Tax return filing,122,115
+2025-05-01,Site 08,Liberal professions,Tax return filing,51,49
+2025-05-01,Site 08,Trades & retail,Tax return filing,128,124
+2025-05-01,Site 08,Winegrowing,Tax return filing,16,14
+2025-05-01,Site 09,Business creators,Tax return filing,33,33
+2025-05-01,Site 09,Farming,Tax return filing,61,56
+2025-05-01,Site 09,Liberal professions,Tax return filing,47,45
+2025-05-01,Site 09,Trades & retail,Tax return filing,74,72
+2025-05-01,Site 09,Winegrowing,Tax return filing,8,8
+2025-05-01,Site 10,Business creators,Tax return filing,41,38
+2025-05-01,Site 10,Farming,Tax return filing,77,74
+2025-05-01,Site 10,Liberal professions,Tax return filing,54,53
+2025-05-01,Site 10,Trades & retail,Tax return filing,103,96
+2025-05-01,Site 10,Winegrowing,Tax return filing,17,15
+2025-05-01,Site 11,Business creators,Tax return filing,49,48
+2025-05-01,Site 11,Farming,Tax return filing,83,81
+2025-05-01,Site 11,Liberal professions,Tax return filing,43,42
+2025-05-01,Site 11,Trades & retail,Tax return filing,101,97
+2025-05-01,Site 11,Winegrowing,Tax return filing,9,9
+2025-05-01,Site 12,Business creators,Tax return filing,78,74
+2025-05-01,Site 12,Farming,Tax return filing,135,127
+2025-05-01,Site 12,Liberal professions,Tax return filing,69,63
+2025-05-01,Site 12,Trades & retail,Tax return filing,136,131
+2025-05-01,Site 12,Winegrowing,Tax return filing,13,13
+2025-05-01,Site 13,Business creators,Tax return filing,53,49
+2025-05-01,Site 13,Farming,Tax return filing,114,111
+2025-05-01,Site 13,Liberal professions,Tax return filing,49,46
+2025-05-01,Site 13,Trades & retail,Tax return filing,97,93
+2025-05-01,Site 13,Winegrowing,Tax return filing,8,8
+2025-05-01,Site 14,Business creators,Tax return filing,74,71
+2025-05-01,Site 14,Farming,Tax return filing,116,111
+2025-05-01,Site 14,Liberal professions,Tax return filing,63,59
+2025-05-01,Site 14,Trades & retail,Tax return filing,114,113
+2025-05-01,Site 14,Winegrowing,Tax return filing,8,8
+2025-05-01,Site 15,Business creators,Tax return filing,54,49
+2025-05-01,Site 15,Farming,Tax return filing,71,70
+2025-05-01,Site 15,Liberal professions,Tax return filing,39,34
+2025-05-01,Site 15,Trades & retail,Tax return filing,96,93
+2025-05-01,Site 15,Winegrowing,Tax return filing,10,10
+2025-05-01,Site 16,Business creators,Tax return filing,34,33
+2025-05-01,Site 16,Farming,Tax return filing,42,39
+2025-05-01,Site 16,Liberal professions,Tax return filing,29,27
+2025-05-01,Site 16,Trades & retail,Tax return filing,92,88
+2025-05-01,Site 16,Winegrowing,Tax return filing,34,34
+2025-05-01,Site 17,Business creators,Tax return filing,53,51
+2025-05-01,Site 17,Farming,Tax return filing,58,56
+2025-05-01,Site 17,Liberal professions,Tax return filing,51,48
+2025-05-01,Site 17,Trades & retail,Tax return filing,122,118
+2025-05-01,Site 17,Winegrowing,Tax return filing,35,32
+2025-05-01,Site 18,Business creators,Tax return filing,33,31
+2025-05-01,Site 18,Farming,Tax return filing,44,42
+2025-05-01,Site 18,Liberal professions,Tax return filing,22,21
+2025-05-01,Site 18,Trades & retail,Tax return filing,63,59
+2025-05-01,Site 18,Winegrowing,Tax return filing,21,21
+2025-05-01,Site 19,Business creators,Tax return filing,68,64
+2025-05-01,Site 19,Farming,Tax return filing,55,55
+2025-05-01,Site 19,Liberal professions,Tax return filing,65,65
+2025-05-01,Site 19,Trades & retail,Tax return filing,161,156
+2025-05-01,Site 19,Winegrowing,Tax return filing,44,42
+2025-06-01,Site 01,Business creators,Accounts approval,62,59
+2025-06-01,Site 01,Farming,Accounts approval,84,81
+2025-06-01,Site 01,Liberal professions,Accounts approval,52,50
+2025-06-01,Site 01,Trades & retail,Accounts approval,104,100
+2025-06-01,Site 01,Winegrowing,Accounts approval,46,42
+2025-06-01,Site 02,Business creators,Accounts approval,15,14
+2025-06-01,Site 02,Farming,Accounts approval,31,30
+2025-06-01,Site 02,Liberal professions,Accounts approval,25,23
+2025-06-01,Site 02,Trades & retail,Accounts approval,43,41
+2025-06-01,Site 02,Winegrowing,Accounts approval,18,18
+2025-06-01,Site 03,Business creators,Accounts approval,37,36
+2025-06-01,Site 03,Farming,Accounts approval,54,52
+2025-06-01,Site 03,Liberal professions,Accounts approval,23,21
+2025-06-01,Site 03,Trades & retail,Accounts approval,51,46
+2025-06-01,Site 03,Winegrowing,Accounts approval,30,30
+2025-06-01,Site 04,Business creators,Accounts approval,25,24
+2025-06-01,Site 04,Farming,Accounts approval,32,31
+2025-06-01,Site 04,Liberal professions,Accounts approval,31,29
+2025-06-01,Site 04,Trades & retail,Accounts approval,51,46
+2025-06-01,Site 04,Winegrowing,Accounts approval,21,21
+2025-06-01,Site 05,Business creators,Accounts approval,15,15
+2025-06-01,Site 05,Farming,Accounts approval,17,15
+2025-06-01,Site 05,Liberal professions,Accounts approval,16,15
+2025-06-01,Site 05,Trades & retail,Accounts approval,33,31
+2025-06-01,Site 05,Winegrowing,Accounts approval,14,14
+2025-06-01,Site 06,Business creators,Accounts approval,33,32
+2025-06-01,Site 06,Farming,Accounts approval,46,44
+2025-06-01,Site 06,Liberal professions,Accounts approval,31,29
+2025-06-01,Site 06,Trades & retail,Accounts approval,58,58
+2025-06-01,Site 06,Winegrowing,Accounts approval,26,25
+2025-06-01,Site 07,Business creators,Accounts approval,21,19
+2025-06-01,Site 07,Farming,Accounts approval,57,55
+2025-06-01,Site 07,Liberal professions,Accounts approval,31,30
+2025-06-01,Site 07,Trades & retail,Accounts approval,46,45
+2025-06-01,Site 07,Winegrowing,Accounts approval,4,4
+2025-06-01,Site 08,Business creators,Accounts approval,38,35
+2025-06-01,Site 08,Farming,Accounts approval,54,52
+2025-06-01,Site 08,Liberal professions,Accounts approval,23,22
+2025-06-01,Site 08,Trades & retail,Accounts approval,62,57
+2025-06-01,Site 08,Winegrowing,Accounts approval,7,6
+2025-06-01,Site 09,Business creators,Accounts approval,13,13
+2025-06-01,Site 09,Farming,Accounts approval,22,22
+2025-06-01,Site 09,Liberal professions,Accounts approval,26,25
+2025-06-01,Site 09,Trades & retail,Accounts approval,32,30
+2025-06-01,Site 09,Winegrowing,Accounts approval,5,4
+2025-06-01,Site 10,Business creators,Accounts approval,17,17
+2025-06-01,Site 10,Farming,Accounts approval,30,29
+2025-06-01,Site 10,Liberal professions,Accounts approval,30,29
+2025-06-01,Site 10,Trades & retail,Accounts approval,46,44
+2025-06-01,Site 10,Winegrowing,Accounts approval,8,8
+2025-06-01,Site 11,Business creators,Accounts approval,24,23
+2025-06-01,Site 11,Farming,Accounts approval,35,33
+2025-06-01,Site 11,Liberal professions,Accounts approval,23,23
+2025-06-01,Site 11,Trades & retail,Accounts approval,41,40
+2025-06-01,Site 11,Winegrowing,Accounts approval,7,6
+2025-06-01,Site 12,Business creators,Accounts approval,41,35
+2025-06-01,Site 12,Farming,Accounts approval,64,60
+2025-06-01,Site 12,Liberal professions,Accounts approval,42,41
+2025-06-01,Site 12,Trades & retail,Accounts approval,65,64
+2025-06-01,Site 12,Winegrowing,Accounts approval,6,6
+2025-06-01,Site 13,Business creators,Accounts approval,17,17
+2025-06-01,Site 13,Farming,Accounts approval,52,51
+2025-06-01,Site 13,Liberal professions,Accounts approval,22,22
+2025-06-01,Site 13,Trades & retail,Accounts approval,43,42
+2025-06-01,Site 13,Winegrowing,Accounts approval,6,6
+2025-06-01,Site 14,Business creators,Accounts approval,31,29
+2025-06-01,Site 14,Farming,Accounts approval,49,48
+2025-06-01,Site 14,Liberal professions,Accounts approval,30,28
+2025-06-01,Site 14,Trades & retail,Accounts approval,60,60
+2025-06-01,Site 14,Winegrowing,Accounts approval,3,3
+2025-06-01,Site 15,Business creators,Accounts approval,24,23
+2025-06-01,Site 15,Farming,Accounts approval,36,36
+2025-06-01,Site 15,Liberal professions,Accounts approval,23,23
+2025-06-01,Site 15,Trades & retail,Accounts approval,49,48
+2025-06-01,Site 15,Winegrowing,Accounts approval,3,3
+2025-06-01,Site 16,Business creators,Accounts approval,17,17
+2025-06-01,Site 16,Farming,Accounts approval,14,14
+2025-06-01,Site 16,Liberal professions,Accounts approval,17,17
+2025-06-01,Site 16,Trades & retail,Accounts approval,42,41
+2025-06-01,Site 16,Winegrowing,Accounts approval,16,16
+2025-06-01,Site 17,Business creators,Accounts approval,25,23
+2025-06-01,Site 17,Farming,Accounts approval,22,22
+2025-06-01,Site 17,Liberal professions,Accounts approval,25,23
+2025-06-01,Site 17,Trades & retail,Accounts approval,49,48
+2025-06-01,Site 17,Winegrowing,Accounts approval,14,14
+2025-06-01,Site 18,Business creators,Accounts approval,11,11
+2025-06-01,Site 18,Farming,Accounts approval,18,17
+2025-06-01,Site 18,Liberal professions,Accounts approval,9,9
+2025-06-01,Site 18,Trades & retail,Accounts approval,28,27
+2025-06-01,Site 18,Winegrowing,Accounts approval,12,11
+2025-06-01,Site 19,Business creators,Accounts approval,32,32
+2025-06-01,Site 19,Farming,Accounts approval,24,24
+2025-06-01,Site 19,Liberal professions,Accounts approval,20,18
+2025-06-01,Site 19,Trades & retail,Accounts approval,86,78
+2025-06-01,Site 19,Winegrowing,Accounts approval,19,19
+2025-08-01,Site 01,Farming,Tax return filing,30,29
+2025-08-01,Site 01,Winegrowing,Tax return filing,18,18
+2025-08-01,Site 02,Farming,Tax return filing,14,12
+2025-08-01,Site 02,Winegrowing,Tax return filing,8,8
+2025-08-01,Site 03,Farming,Tax return filing,11,11
+2025-08-01,Site 03,Winegrowing,Tax return filing,7,7
+2025-08-01,Site 04,Farming,Tax return filing,15,15
+2025-08-01,Site 04,Winegrowing,Tax return filing,11,11
+2025-08-01,Site 05,Farming,Tax return filing,4,4
+2025-08-01,Site 05,Winegrowing,Tax return filing,5,5
+2025-08-01,Site 06,Farming,Tax return filing,21,21
+2025-08-01,Site 06,Winegrowing,Tax return filing,15,15
+2025-08-01,Site 07,Farming,Tax return filing,22,20
+2025-08-01,Site 07,Winegrowing,Tax return filing,5,4
+2025-08-01,Site 08,Farming,Tax return filing,22,21
+2025-08-01,Site 08,Winegrowing,Tax return filing,1,1
+2025-08-01,Site 09,Farming,Tax return filing,8,7
+2025-08-01,Site 09,Winegrowing,Tax return filing,1,1
+2025-08-01,Site 10,Farming,Tax return filing,23,23
+2025-08-01,Site 10,Winegrowing,Tax return filing,2,2
+2025-08-01,Site 11,Farming,Tax return filing,11,10
+2025-08-01,Site 11,Winegrowing,Tax return filing,3,3
+2025-08-01,Site 12,Farming,Tax return filing,22,21
+2025-08-01,Site 12,Winegrowing,Tax return filing,2,2
+2025-08-01,Site 13,Farming,Tax return filing,11,11
+2025-08-01,Site 13,Winegrowing,Tax return filing,6,6
+2025-08-01,Site 14,Farming,Tax return filing,22,21
+2025-08-01,Site 14,Winegrowing,Tax return filing,1,1
+2025-08-01,Site 15,Farming,Tax return filing,13,13
+2025-08-01,Site 15,Winegrowing,Tax return filing,2,2
+2025-08-01,Site 16,Farming,Tax return filing,12,12
+2025-08-01,Site 16,Winegrowing,Tax return filing,3,3
+2025-08-01,Site 17,Farming,Tax return filing,6,6
+2025-08-01,Site 17,Winegrowing,Tax return filing,10,10
+2025-08-01,Site 18,Farming,Tax return filing,7,6
+2025-08-01,Site 18,Winegrowing,Tax return filing,3,3
+2025-08-01,Site 19,Farming,Tax return filing,13,12
+2025-08-01,Site 19,Winegrowing,Tax return filing,7,7
+2025-09-01,Site 01,Farming,Accounts approval,13,13
+2025-09-01,Site 01,Winegrowing,Accounts approval,5,5
+2025-09-01,Site 02,Farming,Accounts approval,9,9
+2025-09-01,Site 02,Winegrowing,Accounts approval,3,3
+2025-09-01,Site 03,Farming,Accounts approval,6,6
+2025-09-01,Site 03,Winegrowing,Accounts approval,4,4
+2025-09-01,Site 04,Farming,Accounts approval,5,5
+2025-09-01,Site 04,Winegrowing,Accounts approval,4,2
+2025-09-01,Site 05,Farming,Accounts approval,3,3
+2025-09-01,Site 05,Winegrowing,Accounts approval,2,1
+2025-09-01,Site 06,Farming,Accounts approval,6,6
+2025-09-01,Site 06,Winegrowing,Accounts approval,3,3
+2025-09-01,Site 07,Farming,Accounts approval,10,10
+2025-09-01,Site 07,Winegrowing,Accounts approval,4,4
+2025-09-01,Site 08,Farming,Accounts approval,12,12
+2025-09-01,Site 09,Farming,Accounts approval,6,6
+2025-09-01,Site 10,Farming,Accounts approval,13,13
+2025-09-01,Site 11,Farming,Accounts approval,3,3
+2025-09-01,Site 11,Winegrowing,Accounts approval,2,2
+2025-09-01,Site 12,Farming,Accounts approval,10,10
+2025-09-01,Site 13,Farming,Accounts approval,4,4
+2025-09-01,Site 13,Winegrowing,Accounts approval,5,5
+2025-09-01,Site 14,Farming,Accounts approval,8,8
+2025-09-01,Site 14,Winegrowing,Accounts approval,1,1
+2025-09-01,Site 15,Farming,Accounts approval,7,7
+2025-09-01,Site 15,Winegrowing,Accounts approval,3,3
+2025-09-01,Site 16,Farming,Accounts approval,6,6
+2025-09-01,Site 16,Winegrowing,Accounts approval,2,2
+2025-09-01,Site 17,Farming,Accounts approval,3,3
+2025-09-01,Site 17,Winegrowing,Accounts approval,7,6
+2025-09-01,Site 18,Farming,Accounts approval,5,5
+2025-09-01,Site 18,Winegrowing,Accounts approval,1,1
+2025-09-01,Site 19,Farming,Accounts approval,3,3
+2025-09-01,Site 19,Winegrowing,Accounts approval,4,4
+2025-11-01,Site 01,Farming,Tax return filing,30,28
+2025-11-01,Site 01,Winegrowing,Tax return filing,17,17
+2025-11-01,Site 02,Farming,Tax return filing,6,6
+2025-11-01,Site 02,Winegrowing,Tax return filing,8,8
+2025-11-01,Site 03,Farming,Tax return filing,15,13
+2025-11-01,Site 03,Winegrowing,Tax return filing,1,1
+2025-11-01,Site 04,Farming,Tax return filing,10,9
+2025-11-01,Site 04,Winegrowing,Tax return filing,12,12
+2025-11-01,Site 05,Farming,Tax return filing,3,3
+2025-11-01,Site 05,Winegrowing,Tax return filing,6,6
+2025-11-01,Site 06,Farming,Tax return filing,10,10
+2025-11-01,Site 06,Winegrowing,Tax return filing,8,7
+2025-11-01,Site 07,Farming,Tax return filing,9,8
+2025-11-01,Site 07,Winegrowing,Tax return filing,2,2
+2025-11-01,Site 08,Farming,Tax return filing,22,21
+2025-11-01,Site 08,Winegrowing,Tax return filing,2,2
+2025-11-01,Site 09,Farming,Tax return filing,14,14
+2025-11-01,Site 10,Farming,Tax return filing,11,11
+2025-11-01,Site 10,Winegrowing,Tax return filing,2,2
+2025-11-01,Site 11,Farming,Tax return filing,9,9
+2025-11-01,Site 11,Winegrowing,Tax return filing,1,0
+2025-11-01,Site 12,Farming,Tax return filing,18,17
+2025-11-01,Site 13,Farming,Tax return filing,21,19
+2025-11-01,Site 13,Winegrowing,Tax return filing,2,2
+2025-11-01,Site 14,Farming,Tax return filing,22,21
+2025-11-01,Site 14,Winegrowing,Tax return filing,1,1
+2025-11-01,Site 15,Farming,Tax return filing,24,24
+2025-11-01,Site 16,Farming,Tax return filing,17,17
+2025-11-01,Site 16,Winegrowing,Tax return filing,1,1
+2025-11-01,Site 17,Farming,Tax return filing,9,8
+2025-11-01,Site 17,Winegrowing,Tax return filing,4,4
+2025-11-01,Site 18,Farming,Tax return filing,11,10
+2025-11-01,Site 18,Winegrowing,Tax return filing,5,5
+2025-11-01,Site 19,Farming,Tax return filing,11,11
+2025-11-01,Site 19,Winegrowing,Tax return filing,9,8
+2025-12-01,Site 01,Farming,Accounts approval,14,14
+2025-12-01,Site 01,Winegrowing,Accounts approval,8,8
+2025-12-01,Site 02,Farming,Accounts approval,3,3
+2025-12-01,Site 02,Winegrowing,Accounts approval,4,4
+2025-12-01,Site 03,Farming,Accounts approval,6,6
+2025-12-01,Site 03,Winegrowing,Accounts approval,1,1
+2025-12-01,Site 04,Farming,Accounts approval,6,6
+2025-12-01,Site 04,Winegrowing,Accounts approval,3,3
+2025-12-01,Site 05,Farming,Accounts approval,1,1
+2025-12-01,Site 05,Winegrowing,Accounts approval,2,2
+2025-12-01,Site 06,Farming,Accounts approval,6,6
+2025-12-01,Site 06,Winegrowing,Accounts approval,4,4
+2025-12-01,Site 07,Farming,Accounts approval,3,3
+2025-12-01,Site 08,Farming,Accounts approval,12,12
+2025-12-01,Site 08,Winegrowing,Accounts approval,1,1
+2025-12-01,Site 09,Farming,Accounts approval,8,8
+2025-12-01,Site 10,Farming,Accounts approval,5,5
+2025-12-01,Site 10,Winegrowing,Accounts approval,1,1
+2025-12-01,Site 11,Winegrowing,Accounts approval,1,1
+2025-12-01,Site 12,Farming,Accounts approval,8,7
+2025-12-01,Site 13,Farming,Accounts approval,13,13
+2025-12-01,Site 13,Winegrowing,Accounts approval,1,1
+2025-12-01,Site 14,Farming,Accounts approval,7,7
+2025-12-01,Site 15,Farming,Accounts approval,9,9
+2025-12-01,Site 16,Farming,Accounts approval,8,8
+2025-12-01,Site 17,Farming,Accounts approval,5,4
+2025-12-01,Site 17,Winegrowing,Accounts approval,2,2
+2025-12-01,Site 18,Farming,Accounts approval,6,6
+2025-12-01,Site 18,Winegrowing,Accounts approval,1,1
+2025-12-01,Site 19,Farming,Accounts approval,8,7
+2025-12-01,Site 19,Winegrowing,Accounts approval,3,3
+2026-02-01,Site 01,Farming,Tax return filing,29,29
+2026-02-01,Site 01,Winegrowing,Tax return filing,17,16
+2026-02-01,Site 02,Farming,Tax return filing,18,18
+2026-02-01,Site 02,Winegrowing,Tax return filing,2,2
+2026-02-01,Site 03,Farming,Tax return filing,13,12
+2026-02-01,Site 03,Winegrowing,Tax return filing,9,9
+2026-02-01,Site 04,Farming,Tax return filing,15,14
+2026-02-01,Site 04,Winegrowing,Tax return filing,6,6
+2026-02-01,Site 05,Farming,Tax return filing,7,7
+2026-02-01,Site 05,Winegrowing,Tax return filing,4,4
+2026-02-01,Site 06,Farming,Tax return filing,13,13
+2026-02-01,Site 06,Winegrowing,Tax return filing,14,14
+2026-02-01,Site 07,Farming,Tax return filing,21,14
+2026-02-01,Site 07,Winegrowing,Tax return filing,3,3
+2026-02-01,Site 08,Farming,Tax return filing,15,15
+2026-02-01,Site 08,Winegrowing,Tax return filing,4,4
+2026-02-01,Site 09,Farming,Tax return filing,7,6
+2026-02-01,Site 09,Winegrowing,Tax return filing,2,2
+2026-02-01,Site 10,Farming,Tax return filing,13,13
+2026-02-01,Site 10,Winegrowing,Tax return filing,4,3
+2026-02-01,Site 11,Farming,Tax return filing,11,11
+2026-02-01,Site 11,Winegrowing,Tax return filing,3,3
+2026-02-01,Site 12,Farming,Tax return filing,25,24
+2026-02-01,Site 12,Winegrowing,Tax return filing,2,1
+2026-02-01,Site 13,Farming,Tax return filing,15,14
+2026-02-01,Site 13,Winegrowing,Tax return filing,3,3
+2026-02-01,Site 14,Farming,Tax return filing,16,16
+2026-02-01,Site 14,Winegrowing,Tax return filing,1,1
+2026-02-01,Site 15,Farming,Tax return filing,20,19
+2026-02-01,Site 15,Winegrowing,Tax return filing,1,1
+2026-02-01,Site 16,Farming,Tax return filing,12,11
+2026-02-01,Site 16,Winegrowing,Tax return filing,4,4
+2026-02-01,Site 17,Farming,Tax return filing,5,4
+2026-02-01,Site 17,Winegrowing,Tax return filing,1,1
+2026-02-01,Site 18,Farming,Tax return filing,8,7
+2026-02-01,Site 18,Winegrowing,Tax return filing,3,3
+2026-02-01,Site 19,Farming,Tax return filing,14,14
+2026-02-01,Site 19,Winegrowing,Tax return filing,5,4
+2026-03-01,Site 01,Farming,Accounts approval,18,18
+2026-03-01,Site 01,Winegrowing,Accounts approval,8,8
+2026-03-01,Site 02,Farming,Accounts approval,9,9
+2026-03-01,Site 02,Winegrowing,Accounts approval,2,2
+2026-03-01,Site 03,Farming,Accounts approval,7,7
+2026-03-01,Site 03,Winegrowing,Accounts approval,6,6
+2026-03-01,Site 04,Farming,Accounts approval,5,5
+2026-03-01,Site 04,Winegrowing,Accounts approval,3,2
+2026-03-01,Site 05,Farming,Accounts approval,2,2
+2026-03-01,Site 05,Winegrowing,Accounts approval,3,3
+2026-03-01,Site 06,Farming,Accounts approval,5,5
+2026-03-01,Site 06,Winegrowing,Accounts approval,10,10
+2026-03-01,Site 07,Farming,Accounts approval,12,10
+2026-03-01,Site 07,Winegrowing,Accounts approval,2,2
+2026-03-01,Site 08,Farming,Accounts approval,9,8
+2026-03-01,Site 08,Winegrowing,Accounts approval,1,1
+2026-03-01,Site 09,Farming,Accounts approval,1,1
+2026-03-01,Site 09,Winegrowing,Accounts approval,2,2
+2026-03-01,Site 10,Farming,Accounts approval,5,5
+2026-03-01,Site 11,Farming,Accounts approval,8,8
+2026-03-01,Site 11,Winegrowing,Accounts approval,1,1
+2026-03-01,Site 12,Farming,Accounts approval,11,11
+2026-03-01,Site 13,Farming,Accounts approval,10,10
+2026-03-01,Site 13,Winegrowing,Accounts approval,2,2
+2026-03-01,Site 14,Farming,Accounts approval,6,5
+2026-03-01,Site 15,Farming,Accounts approval,14,13
+2026-03-01,Site 16,Farming,Accounts approval,5,4
+2026-03-01,Site 16,Winegrowing,Accounts approval,4,4
+2026-03-01,Site 17,Farming,Accounts approval,4,4
+2026-03-01,Site 18,Farming,Accounts approval,5,5
+2026-03-01,Site 18,Winegrowing,Accounts approval,1,1
+2026-03-01,Site 19,Farming,Accounts approval,6,5
+2026-03-01,Site 19,Winegrowing,Accounts approval,1,1
+2026-05-01,Site 01,Business creators,Tax return filing,130,124
+2026-05-01,Site 01,Farming,Tax return filing,160,155
+2026-05-01,Site 01,Liberal professions,Tax return filing,114,111
+2026-05-01,Site 01,Trades & retail,Tax return filing,226,217
+2026-05-01,Site 01,Winegrowing,Tax return filing,102,97
+2026-05-01,Site 02,Business creators,Tax return filing,51,49
+2026-05-01,Site 02,Farming,Tax return filing,66,64
+2026-05-01,Site 02,Liberal professions,Tax return filing,55,54
+2026-05-01,Site 02,Trades & retail,Tax return filing,84,80
+2026-05-01,Site 02,Winegrowing,Tax return filing,49,45
+2026-05-01,Site 03,Business creators,Tax return filing,91,88
+2026-05-01,Site 03,Farming,Tax return filing,94,91
+2026-05-01,Site 03,Liberal professions,Tax return filing,61,59
+2026-05-01,Site 03,Trades & retail,Tax return filing,103,103
+2026-05-01,Site 03,Winegrowing,Tax return filing,67,66
+2026-05-01,Site 04,Business creators,Tax return filing,68,65
+2026-05-01,Site 04,Farming,Tax return filing,77,75
+2026-05-01,Site 04,Liberal professions,Tax return filing,53,51
+2026-05-01,Site 04,Trades & retail,Tax return filing,96,93
+2026-05-01,Site 04,Winegrowing,Tax return filing,50,50
+2026-05-01,Site 05,Business creators,Tax return filing,38,37
+2026-05-01,Site 05,Farming,Tax return filing,39,39
+2026-05-01,Site 05,Liberal professions,Tax return filing,25,23
+2026-05-01,Site 05,Trades & retail,Tax return filing,57,55
+2026-05-01,Site 05,Winegrowing,Tax return filing,38,35
+2026-05-01,Site 06,Business creators,Tax return filing,84,76
+2026-05-01,Site 06,Farming,Tax return filing,103,101
+2026-05-01,Site 06,Liberal professions,Tax return filing,58,57
+2026-05-01,Site 06,Trades & retail,Tax return filing,117,114
+2026-05-01,Site 06,Winegrowing,Tax return filing,68,66
+2026-05-01,Site 07,Business creators,Tax return filing,52,42
+2026-05-01,Site 07,Farming,Tax return filing,106,78
+2026-05-01,Site 07,Liberal professions,Tax return filing,68,49
+2026-05-01,Site 07,Trades & retail,Tax return filing,113,84
+2026-05-01,Site 07,Winegrowing,Tax return filing,14,11
+2026-05-01,Site 08,Business creators,Tax return filing,71,68
+2026-05-01,Site 08,Farming,Tax return filing,118,116
+2026-05-01,Site 08,Liberal professions,Tax return filing,50,49
+2026-05-01,Site 08,Trades & retail,Tax return filing,124,118
+2026-05-01,Site 08,Winegrowing,Tax return filing,16,15
+2026-05-01,Site 09,Business creators,Tax return filing,40,39
+2026-05-01,Site 09,Farming,Tax return filing,56,51
+2026-05-01,Site 09,Liberal professions,Tax return filing,49,47
+2026-05-01,Site 09,Trades & retail,Tax return filing,69,67
+2026-05-01,Site 09,Winegrowing,Tax return filing,8,7
+2026-05-01,Site 10,Business creators,Tax return filing,43,41
+2026-05-01,Site 10,Farming,Tax return filing,74,71
+2026-05-01,Site 10,Liberal professions,Tax return filing,56,55
+2026-05-01,Site 10,Trades & retail,Tax return filing,100,94
+2026-05-01,Site 10,Winegrowing,Tax return filing,14,14
+2026-05-01,Site 11,Business creators,Tax return filing,50,50
+2026-05-01,Site 11,Farming,Tax return filing,85,81
+2026-05-01,Site 11,Liberal professions,Tax return filing,45,43
+2026-05-01,Site 11,Trades & retail,Tax return filing,101,98
+2026-05-01,Site 11,Winegrowing,Tax return filing,10,10
+2026-05-01,Site 12,Business creators,Tax return filing,84,80
+2026-05-01,Site 12,Farming,Tax return filing,134,127
+2026-05-01,Site 12,Liberal professions,Tax return filing,65,61
+2026-05-01,Site 12,Trades & retail,Tax return filing,140,132
+2026-05-01,Site 12,Winegrowing,Tax return filing,12,12
+2026-05-01,Site 13,Business creators,Tax return filing,49,47
+2026-05-01,Site 13,Farming,Tax return filing,110,106
+2026-05-01,Site 13,Liberal professions,Tax return filing,44,40
+2026-05-01,Site 13,Trades & retail,Tax return filing,93,89
+2026-05-01,Site 13,Winegrowing,Tax return filing,8,8
+2026-05-01,Site 14,Business creators,Tax return filing,82,78
+2026-05-01,Site 14,Farming,Tax return filing,121,114
+2026-05-01,Site 14,Liberal professions,Tax return filing,63,61
+2026-05-01,Site 14,Trades & retail,Tax return filing,112,105
+2026-05-01,Site 14,Winegrowing,Tax return filing,8,8
+2026-05-01,Site 15,Business creators,Tax return filing,63,62
+2026-05-01,Site 15,Farming,Tax return filing,75,67
+2026-05-01,Site 15,Liberal professions,Tax return filing,40,37
+2026-05-01,Site 15,Trades & retail,Tax return filing,89,84
+2026-05-01,Site 15,Winegrowing,Tax return filing,10,10
+2026-05-01,Site 16,Business creators,Tax return filing,37,36
+2026-05-01,Site 16,Farming,Tax return filing,44,41
+2026-05-01,Site 16,Liberal professions,Tax return filing,30,30
+2026-05-01,Site 16,Trades & retail,Tax return filing,92,91
+2026-05-01,Site 16,Winegrowing,Tax return filing,33,30
+2026-05-01,Site 17,Business creators,Tax return filing,58,52
+2026-05-01,Site 17,Farming,Tax return filing,58,56
+2026-05-01,Site 17,Liberal professions,Tax return filing,50,47
+2026-05-01,Site 17,Trades & retail,Tax return filing,118,110
+2026-05-01,Site 17,Winegrowing,Tax return filing,36,36
+2026-05-01,Site 18,Business creators,Tax return filing,31,30
+2026-05-01,Site 18,Farming,Tax return filing,42,41
+2026-05-01,Site 18,Liberal professions,Tax return filing,24,23
+2026-05-01,Site 18,Trades & retail,Tax return filing,64,63
+2026-05-01,Site 18,Winegrowing,Tax return filing,21,21
+2026-05-01,Site 19,Business creators,Tax return filing,74,72
+2026-05-01,Site 19,Farming,Tax return filing,54,53
+2026-05-01,Site 19,Liberal professions,Tax return filing,67,66
+2026-05-01,Site 19,Trades & retail,Tax return filing,158,151
+2026-05-01,Site 19,Winegrowing,Tax return filing,44,42
+2026-06-01,Site 01,Business creators,Accounts approval,65,64
+2026-06-01,Site 01,Farming,Accounts approval,80,76
+2026-06-01,Site 01,Liberal professions,Accounts approval,51,47
+2026-06-01,Site 01,Trades & retail,Accounts approval,107,99
+2026-06-01,Site 01,Winegrowing,Accounts approval,49,46
+2026-06-01,Site 02,Business creators,Accounts approval,19,19
+2026-06-01,Site 02,Farming,Accounts approval,30,29
+2026-06-01,Site 02,Liberal professions,Accounts approval,26,25
+2026-06-01,Site 02,Trades & retail,Accounts approval,41,40
+2026-06-01,Site 02,Winegrowing,Accounts approval,17,17
+2026-06-01,Site 03,Business creators,Accounts approval,37,35
+2026-06-01,Site 03,Farming,Accounts approval,53,51
+2026-06-01,Site 03,Liberal professions,Accounts approval,24,23
+2026-06-01,Site 03,Trades & retail,Accounts approval,52,49
+2026-06-01,Site 03,Winegrowing,Accounts approval,31,30
+2026-06-01,Site 04,Business creators,Accounts approval,25,23
+2026-06-01,Site 04,Farming,Accounts approval,32,29
+2026-06-01,Site 04,Liberal professions,Accounts approval,29,28
+2026-06-01,Site 04,Trades & retail,Accounts approval,51,51
+2026-06-01,Site 04,Winegrowing,Accounts approval,19,19
+2026-06-01,Site 05,Business creators,Accounts approval,15,14
+2026-06-01,Site 05,Farming,Accounts approval,18,17
+2026-06-01,Site 05,Liberal professions,Accounts approval,16,15
+2026-06-01,Site 05,Trades & retail,Accounts approval,33,33
+2026-06-01,Site 05,Winegrowing,Accounts approval,13,13
+2026-06-01,Site 06,Business creators,Accounts approval,35,34
+2026-06-01,Site 06,Farming,Accounts approval,46,45
+2026-06-01,Site 06,Liberal professions,Accounts approval,30,29
+2026-06-01,Site 06,Trades & retail,Accounts approval,57,54
+2026-06-01,Site 06,Winegrowing,Accounts approval,26,24
+2026-06-01,Site 07,Business creators,Accounts approval,25,17
+2026-06-01,Site 07,Farming,Accounts approval,52,35
+2026-06-01,Site 07,Liberal professions,Accounts approval,33,21
+2026-06-01,Site 07,Trades & retail,Accounts approval,45,31
+2026-06-01,Site 07,Winegrowing,Accounts approval,5,4
+2026-06-01,Site 08,Business creators,Accounts approval,41,40
+2026-06-01,Site 08,Farming,Accounts approval,52,49
+2026-06-01,Site 08,Liberal professions,Accounts approval,23,20
+2026-06-01,Site 08,Trades & retail,Accounts approval,60,59
+2026-06-01,Site 08,Winegrowing,Accounts approval,7,7
+2026-06-01,Site 09,Business creators,Accounts approval,14,13
+2026-06-01,Site 09,Farming,Accounts approval,20,17
+2026-06-01,Site 09,Liberal professions,Accounts approval,25,23
+2026-06-01,Site 09,Trades & retail,Accounts approval,31,29
+2026-06-01,Site 09,Winegrowing,Accounts approval,5,5
+2026-06-01,Site 10,Business creators,Accounts approval,20,18
+2026-06-01,Site 10,Farming,Accounts approval,31,30
+2026-06-01,Site 10,Liberal professions,Accounts approval,30,29
+2026-06-01,Site 10,Trades & retail,Accounts approval,44,42
+2026-06-01,Site 10,Winegrowing,Accounts approval,7,7
+2026-06-01,Site 11,Business creators,Accounts approval,22,21
+2026-06-01,Site 11,Farming,Accounts approval,35,35
+2026-06-01,Site 11,Liberal professions,Accounts approval,23,23
+2026-06-01,Site 11,Trades & retail,Accounts approval,42,41
+2026-06-01,Site 11,Winegrowing,Accounts approval,8,8
+2026-06-01,Site 12,Business creators,Accounts approval,48,48
+2026-06-01,Site 12,Farming,Accounts approval,63,62
+2026-06-01,Site 12,Liberal professions,Accounts approval,38,36
+2026-06-01,Site 12,Trades & retail,Accounts approval,67,64
+2026-06-01,Site 12,Winegrowing,Accounts approval,6,6
+2026-06-01,Site 13,Business creators,Accounts approval,17,17
+2026-06-01,Site 13,Farming,Accounts approval,51,49
+2026-06-01,Site 13,Liberal professions,Accounts approval,21,19
+2026-06-01,Site 13,Trades & retail,Accounts approval,41,39
+2026-06-01,Site 13,Winegrowing,Accounts approval,6,6
+2026-06-01,Site 14,Business creators,Accounts approval,36,34
+2026-06-01,Site 14,Farming,Accounts approval,51,49
+2026-06-01,Site 14,Liberal professions,Accounts approval,30,30
+2026-06-01,Site 14,Trades & retail,Accounts approval,57,55
+2026-06-01,Site 14,Winegrowing,Accounts approval,3,3
+2026-06-01,Site 15,Business creators,Accounts approval,28,25
+2026-06-01,Site 15,Farming,Accounts approval,37,36
+2026-06-01,Site 15,Liberal professions,Accounts approval,24,24
+2026-06-01,Site 15,Trades & retail,Accounts approval,46,45
+2026-06-01,Site 15,Winegrowing,Accounts approval,3,3
+2026-06-01,Site 16,Business creators,Accounts approval,17,17
+2026-06-01,Site 16,Farming,Accounts approval,14,14
+2026-06-01,Site 16,Liberal professions,Accounts approval,19,19
+2026-06-01,Site 16,Trades & retail,Accounts approval,41,38
+2026-06-01,Site 16,Winegrowing,Accounts approval,15,14
+2026-06-01,Site 17,Business creators,Accounts approval,29,28
+2026-06-01,Site 17,Farming,Accounts approval,23,22
+2026-06-01,Site 17,Liberal professions,Accounts approval,24,23
+2026-06-01,Site 17,Trades & retail,Accounts approval,46,45
+2026-06-01,Site 17,Winegrowing,Accounts approval,13,13
+2026-06-01,Site 18,Business creators,Accounts approval,11,11
+2026-06-01,Site 18,Farming,Accounts approval,18,17
+2026-06-01,Site 18,Liberal professions,Accounts approval,9,9
+2026-06-01,Site 18,Trades & retail,Accounts approval,28,27
+2026-06-01,Site 18,Winegrowing,Accounts approval,12,10
+2026-06-01,Site 19,Business creators,Accounts approval,33,30
+2026-06-01,Site 19,Farming,Accounts approval,23,23
+2026-06-01,Site 19,Liberal professions,Accounts approval,23,21
+2026-06-01,Site 19,Trades & retail,Accounts approval,84,82
+2026-06-01,Site 19,Winegrowing,Accounts approval,21,20
+2026-08-01,Site 01,Farming,Tax return filing,28,28
+2026-08-01,Site 01,Winegrowing,Tax return filing,18,17
+2026-08-01,Site 02,Farming,Tax return filing,14,13
+2026-08-01,Site 02,Winegrowing,Tax return filing,8,8
+2026-08-01,Site 03,Farming,Tax return filing,12,9
+2026-08-01,Site 03,Winegrowing,Tax return filing,7,7
+2026-08-01,Site 04,Farming,Tax return filing,16,16
+2026-08-01,Site 04,Winegrowing,Tax return filing,11,11
+2026-08-01,Site 05,Farming,Tax return filing,4,4
+2026-08-01,Site 05,Winegrowing,Tax return filing,5,4
+2026-08-01,Site 06,Farming,Tax return filing,19,18
+2026-08-01,Site 06,Winegrowing,Tax return filing,15,14
+2026-08-01,Site 07,Farming,Tax return filing,21,14
+2026-08-01,Site 07,Winegrowing,Tax return filing,4,2
+2026-08-01,Site 08,Farming,Tax return filing,22,22
+2026-08-01,Site 08,Winegrowing,Tax return filing,1,1
+2026-08-01,Site 09,Farming,Tax return filing,8,8
+2026-08-01,Site 09,Winegrowing,Tax return filing,2,2
+2026-08-01,Site 10,Farming,Tax return filing,23,21
+2026-08-01,Site 10,Winegrowing,Tax return filing,2,2
+2026-08-01,Site 11,Farming,Tax return filing,12,12
+2026-08-01,Site 11,Winegrowing,Tax return filing,3,3
+2026-08-01,Site 12,Farming,Tax return filing,22,22
+2026-08-01,Site 12,Winegrowing,Tax return filing,2,2
+2026-08-01,Site 13,Farming,Tax return filing,11,11
+2026-08-01,Site 13,Winegrowing,Tax return filing,6,6
+2026-08-01,Site 14,Farming,Tax return filing,22,22
+2026-08-01,Site 14,Winegrowing,Tax return filing,1,1
+2026-08-01,Site 15,Farming,Tax return filing,10,10
+2026-08-01,Site 15,Winegrowing,Tax return filing,2,2
+2026-08-01,Site 16,Farming,Tax return filing,12,12
+2026-08-01,Site 16,Winegrowing,Tax return filing,3,3
+2026-08-01,Site 17,Farming,Tax return filing,6,5
+2026-08-01,Site 17,Winegrowing,Tax return filing,10,10
+2026-08-01,Site 18,Farming,Tax return filing,7,7
+2026-08-01,Site 18,Winegrowing,Tax return filing,3,3
+2026-08-01,Site 19,Farming,Tax return filing,13,11
+2026-08-01,Site 19,Winegrowing,Tax return filing,7,7
+2026-09-01,Site 01,Farming,Accounts approval,12,12
+2026-09-01,Site 01,Winegrowing,Accounts approval,5,4
+2026-09-01,Site 02,Farming,Accounts approval,9,9
+2026-09-01,Site 02,Winegrowing,Accounts approval,3,3
+2026-09-01,Site 03,Farming,Accounts approval,6,6
+2026-09-01,Site 03,Winegrowing,Accounts approval,4,4
+2026-09-01,Site 04,Farming,Accounts approval,6,6
+2026-09-01,Site 04,Winegrowing,Accounts approval,6,6
+2026-09-01,Site 05,Farming,Accounts approval,3,2
+2026-09-01,Site 05,Winegrowing,Accounts approval,2,2
+2026-09-01,Site 06,Farming,Accounts approval,4,4
+2026-09-01,Site 06,Winegrowing,Accounts approval,3,3
+2026-09-01,Site 07,Farming,Accounts approval,10,7
+2026-09-01,Site 07,Winegrowing,Accounts approval,3,2
+2026-09-01,Site 08,Farming,Accounts approval,12,12
+2026-09-01,Site 09,Farming,Accounts approval,6,6
+2026-09-01,Site 10,Farming,Accounts approval,13,13
+2026-09-01,Site 11,Farming,Accounts approval,2,2
+2026-09-01,Site 11,Winegrowing,Accounts approval,2,2
+2026-09-01,Site 12,Farming,Accounts approval,10,10
+2026-09-01,Site 13,Farming,Accounts approval,4,4
+2026-09-01,Site 13,Winegrowing,Accounts approval,5,5
+2026-09-01,Site 14,Farming,Accounts approval,8,8
+2026-09-01,Site 14,Winegrowing,Accounts approval,1,1
+2026-09-01,Site 15,Farming,Accounts approval,5,5
+2026-09-01,Site 15,Winegrowing,Accounts approval,3,3
+2026-09-01,Site 16,Farming,Accounts approval,6,6
+2026-09-01,Site 16,Winegrowing,Accounts approval,2,2
+2026-09-01,Site 17,Farming,Accounts approval,3,3
+2026-09-01,Site 17,Winegrowing,Accounts approval,7,7
+2026-09-01,Site 18,Farming,Accounts approval,5,5
+2026-09-01,Site 18,Winegrowing,Accounts approval,1,1
+2026-09-01,Site 19,Farming,Accounts approval,3,3
+2026-09-01,Site 19,Winegrowing,Accounts approval,4,4

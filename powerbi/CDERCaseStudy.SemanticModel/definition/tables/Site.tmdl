@@ -1,0 +1,33 @@
+table Site
+	lineageTag: 1185a4b9-ec07-5318-9584-2923e2178928
+
+	column Site
+		dataType: string
+		summarizeBy: none
+		lineageTag: 7f70c8fc-b6b8-58b7-b465-4d04aeb626de
+		sourceColumn: Site
+
+	column Zone
+		dataType: string
+		summarizeBy: none
+		lineageTag: d6a90ed3-da9f-5a02-9365-29082af51f55
+		sourceColumn: Zone
+
+	column Managers
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 5c9be4ef-7545-5b3c-8466-0737dd937386
+		sourceColumn: Managers
+
+
+	partition Site = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Site.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"Site", type text}, {"Zone", type text}, {"Managers", Int64.Type}}, "en-US")
+				in
+					Typed
+

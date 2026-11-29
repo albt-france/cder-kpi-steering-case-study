@@ -1,0 +1,58 @@
+table Usage
+	lineageTag: a9d536c8-715f-5520-8f81-4c078e88a5d9
+
+	column WeekStart
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 72f477e0-8872-5381-9358-75a302b0afa4
+		sourceColumn: WeekStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Site
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: ea41d699-836e-5c1f-b5a1-32b3a04487ed
+		sourceColumn: Site
+
+	column Report
+		dataType: string
+		summarizeBy: none
+		lineageTag: 05edb885-7739-550e-889d-2d3ae444e68e
+		sourceColumn: Report
+
+	column Managers
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 877c4164-23ba-5244-bef6-f1562cfa39f6
+		sourceColumn: Managers
+
+	column ActiveManagers
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 01f5c76e-38d1-5d25-a3b4-177d1f6e17fc
+		sourceColumn: ActiveManagers
+
+	column Views
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: a658b45b-e48f-5df2-a0f8-5704ec6e11ce
+		sourceColumn: Views
+
+
+	partition Usage = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Usage.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"WeekStart", type date}, {"Site", type text}, {"Report", type text}, {"Managers", Int64.Type}, {"ActiveManagers", Int64.Type}, {"Views", Int64.Type}}, "en-US")
+				in
+					Typed
+

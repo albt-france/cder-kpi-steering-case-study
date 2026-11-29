@@ -1,0 +1,59 @@
+table Clients
+	lineageTag: 0e9a183d-e0aa-5d09-95f7-8f0a6a899f0c
+
+	column MonthStart
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: b58972b1-02a3-59e8-9a8e-2f0eeaf97d96
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Site
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: f2e34bb8-417f-5ba9-8490-afbde7af87d1
+		sourceColumn: Site
+
+	column Segment
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: dbb4e254-65d6-5954-8d00-976a580ec235
+		sourceColumn: Segment
+
+	column ActiveClients
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 73bc2051-0181-53f7-b35d-680be0c8f217
+		sourceColumn: ActiveClients
+
+	column NewClients
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 21266224-6258-53dd-9f35-75532c83fcdb
+		sourceColumn: NewClients
+
+	column LostClients
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 70436398-1438-5081-88c6-72a74ed343b2
+		sourceColumn: LostClients
+
+
+	partition Clients = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Clients.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"MonthStart", type date}, {"Site", type text}, {"Segment", type text}, {"ActiveClients", Int64.Type}, {"NewClients", Int64.Type}, {"LostClients", Int64.Type}}, "en-US")
+				in
+					Typed
+

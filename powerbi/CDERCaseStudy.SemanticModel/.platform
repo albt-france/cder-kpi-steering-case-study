@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "CDERCaseStudy"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0008f6e7-557d-58fd-8507-006434bc3325"
+  }
+}

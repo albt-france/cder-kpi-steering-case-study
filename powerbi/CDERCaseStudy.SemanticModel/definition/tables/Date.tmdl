@@ -1,0 +1,74 @@
+table Date
+	lineageTag: 51842b0e-75e6-550a-a87a-23a869fb8805
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 5ff0d64f-3fe8-5be5-a246-a495ee5f9305
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		lineageTag: ce3e3752-637a-5143-a6b6-624367bc8643
+		sourceColumn: Year
+
+	column MonthNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: d4012693-5d4a-532b-9c01-27a9227e5e71
+		sourceColumn: MonthNumber
+
+	column MonthShort
+		dataType: string
+		summarizeBy: none
+		lineageTag: ee6c0d88-8f83-528d-86bc-980ffab35546
+		sourceColumn: MonthShort
+		sortByColumn: MonthNumber
+
+	column YearMonth
+		dataType: string
+		summarizeBy: none
+		lineageTag: 5565c62a-f3cf-5fff-8d5b-d9c067a1ccb3
+		sourceColumn: YearMonth
+		sortByColumn: YearMonthNumber
+
+	column YearMonthNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 6e6feb16-bf5e-5af4-a8e0-ff804fd17162
+		sourceColumn: YearMonthNumber
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 2435cb9b-3d0e-5f29-b345-6edc60c8c188
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		lineageTag: 8bf35f00-8d68-5ef8-8461-e4cb31b9f008
+		sourceColumn: Quarter
+
+
+	partition Date = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Date.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"Date", type date}, {"Year", Int64.Type}, {"MonthNumber", Int64.Type}, {"MonthShort", type text}, {"YearMonth", type text}, {"YearMonthNumber", Int64.Type}, {"MonthStart", type date}, {"Quarter", type text}}, "en-US")
+				in
+					Typed
+

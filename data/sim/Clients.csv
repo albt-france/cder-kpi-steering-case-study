@@ -1,0 +1,3231 @@
+MonthStart,Site,Segment,ActiveClients,NewClients,LostClients
+2024-01-01,Site 01,Business creators,100,1,1
+2024-01-01,Site 01,Farming,280,0,0
+2024-01-01,Site 01,Liberal professions,119,1,0
+2024-01-01,Site 01,Trades & retail,239,3,3
+2024-01-01,Site 01,Winegrowing,169,0,3
+2024-01-01,Site 02,Business creators,43,1,0
+2024-01-01,Site 02,Farming,111,1,0
+2024-01-01,Site 02,Liberal professions,59,0,0
+2024-01-01,Site 02,Trades & retail,99,0,0
+2024-01-01,Site 02,Winegrowing,73,0,0
+2024-01-01,Site 03,Business creators,69,2,0
+2024-01-01,Site 03,Farming,146,0,4
+2024-01-01,Site 03,Liberal professions,72,0,1
+2024-01-01,Site 03,Trades & retail,115,0,1
+2024-01-01,Site 03,Winegrowing,95,0,1
+2024-01-01,Site 04,Business creators,63,1,0
+2024-01-01,Site 04,Farming,138,0,1
+2024-01-01,Site 04,Liberal professions,56,0,2
+2024-01-01,Site 04,Trades & retail,104,0,0
+2024-01-01,Site 04,Winegrowing,89,0,2
+2024-01-01,Site 05,Business creators,35,0,0
+2024-01-01,Site 05,Farming,61,0,0
+2024-01-01,Site 05,Liberal professions,28,0,0
+2024-01-01,Site 05,Trades & retail,63,0,0
+2024-01-01,Site 05,Winegrowing,56,0,0
+2024-01-01,Site 06,Business creators,61,1,1
+2024-01-01,Site 06,Farming,156,0,0
+2024-01-01,Site 06,Liberal professions,69,0,0
+2024-01-01,Site 06,Trades & retail,125,2,0
+2024-01-01,Site 06,Winegrowing,109,0,0
+2024-01-01,Site 07,Business creators,49,1,0
+2024-01-01,Site 07,Farming,175,1,1
+2024-01-01,Site 07,Liberal professions,74,0,0
+2024-01-01,Site 07,Trades & retail,121,0,2
+2024-01-01,Site 07,Winegrowing,27,0,0
+2024-01-01,Site 08,Business creators,61,1,0
+2024-01-01,Site 08,Farming,191,1,0
+2024-01-01,Site 08,Liberal professions,58,0,0
+2024-01-01,Site 08,Trades & retail,138,0,1
+2024-01-01,Site 08,Winegrowing,26,0,0
+2024-01-01,Site 09,Business creators,25,0,0
+2024-01-01,Site 09,Farming,100,0,0
+2024-01-01,Site 09,Liberal professions,49,0,0
+2024-01-01,Site 09,Trades & retail,74,0,1
+2024-01-01,Site 09,Winegrowing,13,0,0
+2024-01-01,Site 10,Business creators,38,3,1
+2024-01-01,Site 10,Farming,131,0,0
+2024-01-01,Site 10,Liberal professions,58,0,0
+2024-01-01,Site 10,Trades & retail,107,0,0
+2024-01-01,Site 10,Winegrowing,26,0,0
+2024-01-01,Site 11,Business creators,43,0,0
+2024-01-01,Site 11,Farming,124,0,1
+2024-01-01,Site 11,Liberal professions,44,0,0
+2024-01-01,Site 11,Trades & retail,103,1,1
+2024-01-01,Site 11,Winegrowing,18,0,0
+2024-01-01,Site 12,Business creators,76,1,0
+2024-01-01,Site 12,Farming,213,2,1
+2024-01-01,Site 12,Liberal professions,71,1,0
+2024-01-01,Site 12,Trades & retail,140,0,0
+2024-01-01,Site 12,Winegrowing,17,0,1
+2024-01-01,Site 13,Business creators,49,1,0
+2024-01-01,Site 13,Farming,167,1,1
+2024-01-01,Site 13,Liberal professions,52,0,0
+2024-01-01,Site 13,Trades & retail,108,0,2
+2024-01-01,Site 13,Winegrowing,20,0,0
+2024-01-01,Site 14,Business creators,70,0,0
+2024-01-01,Site 14,Farming,188,0,1
+2024-01-01,Site 14,Liberal professions,64,0,0
+2024-01-01,Site 14,Trades & retail,123,0,0
+2024-01-01,Site 14,Winegrowing,12,0,0
+2024-01-01,Site 15,Business creators,51,1,0
+2024-01-01,Site 15,Farming,136,0,0
+2024-01-01,Site 15,Liberal professions,41,0,1
+2024-01-01,Site 15,Trades & retail,100,0,0
+2024-01-01,Site 15,Winegrowing,13,0,0
+2024-01-01,Site 16,Business creators,30,0,0
+2024-01-01,Site 16,Farming,87,0,0
+2024-01-01,Site 16,Liberal professions,32,0,0
+2024-01-01,Site 16,Trades & retail,104,0,1
+2024-01-01,Site 16,Winegrowing,41,0,0
+2024-01-01,Site 17,Business creators,50,0,0
+2024-01-01,Site 17,Farming,85,0,0
+2024-01-01,Site 17,Liberal professions,56,0,0
+2024-01-01,Site 17,Trades & retail,132,0,0
+2024-01-01,Site 17,Winegrowing,54,0,0
+2024-01-01,Site 18,Business creators,31,0,0
+2024-01-01,Site 18,Farming,70,0,1
+2024-01-01,Site 18,Liberal professions,24,0,0
+2024-01-01,Site 18,Trades & retail,68,0,1
+2024-01-01,Site 18,Winegrowing,32,0,0
+2024-01-01,Site 19,Business creators,54,4,0
+2024-01-01,Site 19,Farming,102,1,0
+2024-01-01,Site 19,Liberal professions,65,0,1
+2024-01-01,Site 19,Trades & retail,170,2,1
+2024-01-01,Site 19,Winegrowing,71,0,1
+2024-02-01,Site 01,Business creators,101,1,0
+2024-02-01,Site 01,Farming,280,2,2
+2024-02-01,Site 01,Liberal professions,119,1,1
+2024-02-01,Site 01,Trades & retail,238,0,1
+2024-02-01,Site 01,Winegrowing,169,0,0
+2024-02-01,Site 02,Business creators,43,0,0
+2024-02-01,Site 02,Farming,111,0,0
+2024-02-01,Site 02,Liberal professions,59,0,0
+2024-02-01,Site 02,Trades & retail,98,0,1
+2024-02-01,Site 02,Winegrowing,73,0,0
+2024-02-01,Site 03,Business creators,71,2,0
+2024-02-01,Site 03,Farming,145,0,1
+2024-02-01,Site 03,Liberal professions,72,0,0
+2024-02-01,Site 03,Trades & retail,115,0,0
+2024-02-01,Site 03,Winegrowing,95,0,0
+2024-02-01,Site 04,Business creators,62,0,1
+2024-02-01,Site 04,Farming,137,1,2
+2024-02-01,Site 04,Liberal professions,57,1,0
+2024-02-01,Site 04,Trades & retail,103,0,1
+2024-02-01,Site 04,Winegrowing,87,0,2
+2024-02-01,Site 05,Business creators,35,0,0
+2024-02-01,Site 05,Farming,59,0,2
+2024-02-01,Site 05,Liberal professions,28,0,0
+2024-02-01,Site 05,Trades & retail,62,0,1
+2024-02-01,Site 05,Winegrowing,56,0,0
+2024-02-01,Site 06,Business creators,61,0,0
+2024-02-01,Site 06,Farming,157,2,1
+2024-02-01,Site 06,Liberal professions,69,0,0
+2024-02-01,Site 06,Trades & retail,125,0,0
+2024-02-01,Site 06,Winegrowing,110,1,0
+2024-02-01,Site 07,Business creators,47,0,2
+2024-02-01,Site 07,Farming,175,0,0
+2024-02-01,Site 07,Liberal professions,74,0,0
+2024-02-01,Site 07,Trades & retail,120,1,2
+2024-02-01,Site 07,Winegrowing,26,0,1
+2024-02-01,Site 08,Business creators,62,2,1
+2024-02-01,Site 08,Farming,191,0,0
+2024-02-01,Site 08,Liberal professions,58,1,1
+2024-02-01,Site 08,Trades & retail,139,1,0
+2024-02-01,Site 08,Winegrowing,26,0,0
+2024-02-01,Site 09,Business creators,27,2,0
+2024-02-01,Site 09,Farming,100,0,0
+2024-02-01,Site 09,Liberal professions,49,0,0
+2024-02-01,Site 09,Trades & retail,75,1,0
+2024-02-01,Site 09,Winegrowing,12,0,1
+2024-02-01,Site 10,Business creators,39,2,1
+2024-02-01,Site 10,Farming,130,0,1
+2024-02-01,Site 10,Liberal professions,58,0,0
+2024-02-01,Site 10,Trades & retail,106,0,1
+2024-02-01,Site 10,Winegrowing,26,0,0
+2024-02-01,Site 11,Business creators,44,1,0
+2024-02-01,Site 11,Farming,123,0,1
+2024-02-01,Site 11,Liberal professions,44,0,0
+2024-02-01,Site 11,Trades & retail,101,0,2
+2024-02-01,Site 11,Winegrowing,18,0,0
+2024-02-01,Site 12,Business creators,79,3,0
+2024-02-01,Site 12,Farming,212,1,2
+2024-02-01,Site 12,Liberal professions,71,0,0
+2024-02-01,Site 12,Trades & retail,140,0,0
+2024-02-01,Site 12,Winegrowing,17,0,0
+2024-02-01,Site 13,Business creators,50,1,0
+2024-02-01,Site 13,Farming,167,1,1
+2024-02-01,Site 13,Liberal professions,52,0,0
+2024-02-01,Site 13,Trades & retail,107,0,1
+2024-02-01,Site 13,Winegrowing,20,0,0
+2024-02-01,Site 14,Business creators,70,1,1
+2024-02-01,Site 14,Farming,187,0,1
+2024-02-01,Site 14,Liberal professions,64,0,0
+2024-02-01,Site 14,Trades & retail,122,0,1
+2024-02-01,Site 14,Winegrowing,12,0,0
+2024-02-01,Site 15,Business creators,51,1,1
+2024-02-01,Site 15,Farming,133,0,3
+2024-02-01,Site 15,Liberal professions,40,0,1
+2024-02-01,Site 15,Trades & retail,100,0,0
+2024-02-01,Site 15,Winegrowing,13,0,0
+2024-02-01,Site 16,Business creators,33,3,0
+2024-02-01,Site 16,Farming,87,0,0
+2024-02-01,Site 16,Liberal professions,32,0,0
+2024-02-01,Site 16,Trades & retail,104,0,0
+2024-02-01,Site 16,Winegrowing,43,2,0
+2024-02-01,Site 17,Business creators,50,0,0
+2024-02-01,Site 17,Farming,86,1,0
+2024-02-01,Site 17,Liberal professions,56,0,0
+2024-02-01,Site 17,Trades & retail,132,0,0
+2024-02-01,Site 17,Winegrowing,54,0,0
+2024-02-01,Site 18,Business creators,30,0,1
+2024-02-01,Site 18,Farming,70,0,0
+2024-02-01,Site 18,Liberal professions,24,0,0
+2024-02-01,Site 18,Trades & retail,68,0,0
+2024-02-01,Site 18,Winegrowing,32,0,0
+2024-02-01,Site 19,Business creators,54,0,0
+2024-02-01,Site 19,Farming,102,0,0
+2024-02-01,Site 19,Liberal professions,65,0,0
+2024-02-01,Site 19,Trades & retail,169,0,1
+2024-02-01,Site 19,Winegrowing,71,0,0
+2024-03-01,Site 01,Business creators,105,4,0
+2024-03-01,Site 01,Farming,279,0,1
+2024-03-01,Site 01,Liberal professions,119,0,0
+2024-03-01,Site 01,Trades & retail,240,2,0
+2024-03-01,Site 01,Winegrowing,169,1,1
+2024-03-01,Site 02,Business creators,45,2,0
+2024-03-01,Site 02,Farming,111,0,0
+2024-03-01,Site 02,Liberal professions,59,0,0
+2024-03-01,Site 02,Trades & retail,98,0,0
+2024-03-01,Site 02,Winegrowing,72,0,1
+2024-03-01,Site 03,Business creators,71,0,0
+2024-03-01,Site 03,Farming,145,0,0
+2024-03-01,Site 03,Liberal professions,72,0,0
+2024-03-01,Site 03,Trades & retail,115,0,0
+2024-03-01,Site 03,Winegrowing,95,1,1
+2024-03-01,Site 04,Business creators,62,2,2
+2024-03-01,Site 04,Farming,137,0,0
+2024-03-01,Site 04,Liberal professions,57,0,0
+2024-03-01,Site 04,Trades & retail,103,0,0
+2024-03-01,Site 04,Winegrowing,87,0,0
+2024-03-01,Site 05,Business creators,35,0,0
+2024-03-01,Site 05,Farming,60,1,0
+2024-03-01,Site 05,Liberal professions,28,0,0
+2024-03-01,Site 05,Trades & retail,61,0,1
+2024-03-01,Site 05,Winegrowing,56,0,0
+2024-03-01,Site 06,Business creators,64,3,0
+2024-03-01,Site 06,Farming,157,0,0
+2024-03-01,Site 06,Liberal professions,68,0,1
+2024-03-01,Site 06,Trades & retail,125,0,0
+2024-03-01,Site 06,Winegrowing,110,1,1
+2024-03-01,Site 07,Business creators,44,0,3
+2024-03-01,Site 07,Farming,173,0,2
+2024-03-01,Site 07,Liberal professions,74,0,0
+2024-03-01,Site 07,Trades & retail,119,0,1
+2024-03-01,Site 07,Winegrowing,26,0,0
+2024-03-01,Site 08,Business creators,65,3,0
+2024-03-01,Site 08,Farming,191,0,0
+2024-03-01,Site 08,Liberal professions,57,0,1
+2024-03-01,Site 08,Trades & retail,140,1,0
+2024-03-01,Site 08,Winegrowing,26,0,0
+2024-03-01,Site 09,Business creators,27,0,0
+2024-03-01,Site 09,Farming,100,0,0
+2024-03-01,Site 09,Liberal professions,49,0,0
+2024-03-01,Site 09,Trades & retail,75,0,0
+2024-03-01,Site 09,Winegrowing,12,0,0
+2024-03-01,Site 10,Business creators,39,0,0
+2024-03-01,Site 10,Farming,130,0,0
+2024-03-01,Site 10,Liberal professions,58,0,0
+2024-03-01,Site 10,Trades & retail,105,0,1
+2024-03-01,Site 10,Winegrowing,26,0,0
+2024-03-01,Site 11,Business creators,44,0,0
+2024-03-01,Site 11,Farming,123,0,0
+2024-03-01,Site 11,Liberal professions,44,0,0
+2024-03-01,Site 11,Trades & retail,101,0,0
+2024-03-01,Site 11,Winegrowing,18,0,0
+2024-03-01,Site 12,Business creators,79,2,2
+2024-03-01,Site 12,Farming,212,0,0
+2024-03-01,Site 12,Liberal professions,71,0,0
+2024-03-01,Site 12,Trades & retail,140,0,0
+2024-03-01,Site 12,Winegrowing,17,0,0
+2024-03-01,Site 13,Business creators,51,1,0
+2024-03-01,Site 13,Farming,167,0,0
+2024-03-01,Site 13,Liberal professions,52,0,0
+2024-03-01,Site 13,Trades & retail,107,0,0
+2024-03-01,Site 13,Winegrowing,20,0,0
+2024-03-01,Site 14,Business creators,70,1,1
+2024-03-01,Site 14,Farming,188,1,0
+2024-03-01,Site 14,Liberal professions,64,0,0
+2024-03-01,Site 14,Trades & retail,122,0,0
+2024-03-01,Site 14,Winegrowing,11,0,1
+2024-03-01,Site 15,Business creators,52,1,0
+2024-03-01,Site 15,Farming,133,0,0
+2024-03-01,Site 15,Liberal professions,40,0,0
+2024-03-01,Site 15,Trades & retail,100,0,0
+2024-03-01,Site 15,Winegrowing,13,0,0
+2024-03-01,Site 16,Business creators,33,0,0
+2024-03-01,Site 16,Farming,87,0,0
+2024-03-01,Site 16,Liberal professions,32,0,0
+2024-03-01,Site 16,Trades & retail,105,1,0
+2024-03-01,Site 16,Winegrowing,43,0,0
+2024-03-01,Site 17,Business creators,50,1,1
+2024-03-01,Site 17,Farming,85,0,1
+2024-03-01,Site 17,Liberal professions,56,0,0
+2024-03-01,Site 17,Trades & retail,132,0,0
+2024-03-01,Site 17,Winegrowing,54,0,0
+2024-03-01,Site 18,Business creators,30,0,0
+2024-03-01,Site 18,Farming,70,0,0
+2024-03-01,Site 18,Liberal professions,24,0,0
+2024-03-01,Site 18,Trades & retail,67,0,1
+2024-03-01,Site 18,Winegrowing,32,0,0
+2024-03-01,Site 19,Business creators,58,4,0
+2024-03-01,Site 19,Farming,102,0,0
+2024-03-01,Site 19,Liberal professions,64,0,1
+2024-03-01,Site 19,Trades & retail,168,0,1
+2024-03-01,Site 19,Winegrowing,70,0,1
+2024-04-01,Site 01,Business creators,109,5,1
+2024-04-01,Site 01,Farming,277,0,2
+2024-04-01,Site 01,Liberal professions,118,0,1
+2024-04-01,Site 01,Trades & retail,241,2,1
+2024-04-01,Site 01,Winegrowing,169,0,0
+2024-04-01,Site 02,Business creators,45,0,0
+2024-04-01,Site 02,Farming,110,0,1
+2024-04-01,Site 02,Liberal professions,59,0,0
+2024-04-01,Site 02,Trades & retail,97,0,1
+2024-04-01,Site 02,Winegrowing,71,0,1
+2024-04-01,Site 03,Business creators,72,1,0
+2024-04-01,Site 03,Farming,143,0,2
+2024-04-01,Site 03,Liberal professions,71,0,1
+2024-04-01,Site 03,Trades & retail,114,0,1
+2024-04-01,Site 03,Winegrowing,95,0,0
+2024-04-01,Site 04,Business creators,66,4,0
+2024-04-01,Site 04,Farming,137,0,0
+2024-04-01,Site 04,Liberal professions,57,0,0
+2024-04-01,Site 04,Trades & retail,102,0,1
+2024-04-01,Site 04,Winegrowing,87,0,0
+2024-04-01,Site 05,Business creators,34,0,1
+2024-04-01,Site 05,Farming,60,0,0
+2024-04-01,Site 05,Liberal professions,28,0,0
+2024-04-01,Site 05,Trades & retail,60,0,1
+2024-04-01,Site 05,Winegrowing,56,0,0
+2024-04-01,Site 06,Business creators,66,2,0
+2024-04-01,Site 06,Farming,157,0,0
+2024-04-01,Site 06,Liberal professions,68,0,0
+2024-04-01,Site 06,Trades & retail,125,0,0
+2024-04-01,Site 06,Winegrowing,110,0,0
+2024-04-01,Site 07,Business creators,43,0,1
+2024-04-01,Site 07,Farming,174,1,0
+2024-04-01,Site 07,Liberal professions,74,1,1
+2024-04-01,Site 07,Trades & retail,120,1,0
+2024-04-01,Site 07,Winegrowing,26,0,0
+2024-04-01,Site 08,Business creators,65,0,0
+2024-04-01,Site 08,Farming,191,0,0
+2024-04-01,Site 08,Liberal professions,57,0,0
+2024-04-01,Site 08,Trades & retail,138,0,2
+2024-04-01,Site 08,Winegrowing,26,0,0
+2024-04-01,Site 09,Business creators,28,1,0
+2024-04-01,Site 09,Farming,99,0,1
+2024-04-01,Site 09,Liberal professions,50,1,0
+2024-04-01,Site 09,Trades & retail,75,0,0
+2024-04-01,Site 09,Winegrowing,12,0,0
+2024-04-01,Site 10,Business creators,39,1,1
+2024-04-01,Site 10,Farming,130,0,0
+2024-04-01,Site 10,Liberal professions,58,0,0
+2024-04-01,Site 10,Trades & retail,106,1,0
+2024-04-01,Site 10,Winegrowing,26,0,0
+2024-04-01,Site 11,Business creators,47,3,0
+2024-04-01,Site 11,Farming,123,0,0
+2024-04-01,Site 11,Liberal professions,44,0,0
+2024-04-01,Site 11,Trades & retail,101,0,0
+2024-04-01,Site 11,Winegrowing,18,0,0
+2024-04-01,Site 12,Business creators,79,0,0
+2024-04-01,Site 12,Farming,212,0,0
+2024-04-01,Site 12,Liberal professions,71,0,0
+2024-04-01,Site 12,Trades & retail,140,1,1
+2024-04-01,Site 12,Winegrowing,17,0,0
+2024-04-01,Site 13,Business creators,51,1,1
+2024-04-01,Site 13,Farming,167,0,0
+2024-04-01,Site 13,Liberal professions,53,1,0
+2024-04-01,Site 13,Trades & retail,107,0,0
+2024-04-01,Site 13,Winegrowing,20,0,0
+2024-04-01,Site 14,Business creators,71,1,0
+2024-04-01,Site 14,Farming,189,2,1
+2024-04-01,Site 14,Liberal professions,64,0,0
+2024-04-01,Site 14,Trades & retail,121,0,1
+2024-04-01,Site 14,Winegrowing,11,0,0
+2024-04-01,Site 15,Business creators,51,0,1
+2024-04-01,Site 15,Farming,132,0,1
+2024-04-01,Site 15,Liberal professions,40,0,0
+2024-04-01,Site 15,Trades & retail,100,0,0
+2024-04-01,Site 15,Winegrowing,13,0,0
+2024-04-01,Site 16,Business creators,33,1,1
+2024-04-01,Site 16,Farming,87,0,0
+2024-04-01,Site 16,Liberal professions,32,0,0
+2024-04-01,Site 16,Trades & retail,103,0,2
+2024-04-01,Site 16,Winegrowing,43,0,0
+2024-04-01,Site 17,Business creators,49,0,1
+2024-04-01,Site 17,Farming,84,0,1
+2024-04-01,Site 17,Liberal professions,56,0,0
+2024-04-01,Site 17,Trades & retail,131,0,1
+2024-04-01,Site 17,Winegrowing,54,0,0
+2024-04-01,Site 18,Business creators,29,0,1
+2024-04-01,Site 18,Farming,70,0,0
+2024-04-01,Site 18,Liberal professions,24,0,0
+2024-04-01,Site 18,Trades & retail,67,0,0
+2024-04-01,Site 18,Winegrowing,32,0,0
+2024-04-01,Site 19,Business creators,58,1,1
+2024-04-01,Site 19,Farming,102,1,1
+2024-04-01,Site 19,Liberal professions,64,0,0
+2024-04-01,Site 19,Trades & retail,168,0,0
+2024-04-01,Site 19,Winegrowing,69,0,1
+2024-05-01,Site 01,Business creators,110,1,0
+2024-05-01,Site 01,Farming,275,0,2
+2024-05-01,Site 01,Liberal professions,119,1,0
+2024-05-01,Site 01,Trades & retail,241,1,1
+2024-05-01,Site 01,Winegrowing,167,0,2
+2024-05-01,Site 02,Business creators,46,1,0
+2024-05-01,Site 02,Farming,110,0,0
+2024-05-01,Site 02,Liberal professions,59,0,0
+2024-05-01,Site 02,Trades & retail,97,0,0
+2024-05-01,Site 02,Winegrowing,71,0,0
+2024-05-01,Site 03,Business creators,72,0,0
+2024-05-01,Site 03,Farming,143,1,1
+2024-05-01,Site 03,Liberal professions,71,0,0
+2024-05-01,Site 03,Trades & retail,113,0,1
+2024-05-01,Site 03,Winegrowing,95,0,0
+2024-05-01,Site 04,Business creators,67,1,0
+2024-05-01,Site 04,Farming,138,1,0
+2024-05-01,Site 04,Liberal professions,57,0,0
+2024-05-01,Site 04,Trades & retail,102,0,0
+2024-05-01,Site 04,Winegrowing,87,0,0
+2024-05-01,Site 05,Business creators,35,1,0
+2024-05-01,Site 05,Farming,60,0,0
+2024-05-01,Site 05,Liberal professions,28,0,0
+2024-05-01,Site 05,Trades & retail,60,0,0
+2024-05-01,Site 05,Winegrowing,56,0,0
+2024-05-01,Site 06,Business creators,66,0,0
+2024-05-01,Site 06,Farming,157,0,0
+2024-05-01,Site 06,Liberal professions,67,0,1
+2024-05-01,Site 06,Trades & retail,124,0,1
+2024-05-01,Site 06,Winegrowing,110,0,0
+2024-05-01,Site 07,Business creators,44,1,0
+2024-05-01,Site 07,Farming,174,0,0
+2024-05-01,Site 07,Liberal professions,74,0,0
+2024-05-01,Site 07,Trades & retail,120,0,0
+2024-05-01,Site 07,Winegrowing,26,0,0
+2024-05-01,Site 08,Business creators,65,0,0
+2024-05-01,Site 08,Farming,189,0,2
+2024-05-01,Site 08,Liberal professions,57,0,0
+2024-05-01,Site 08,Trades & retail,139,1,0
+2024-05-01,Site 08,Winegrowing,26,0,0
+2024-05-01,Site 09,Business creators,28,0,0
+2024-05-01,Site 09,Farming,99,0,0
+2024-05-01,Site 09,Liberal professions,50,0,0
+2024-05-01,Site 09,Trades & retail,74,0,1
+2024-05-01,Site 09,Winegrowing,12,0,0
+2024-05-01,Site 10,Business creators,38,0,1
+2024-05-01,Site 10,Farming,131,1,0
+2024-05-01,Site 10,Liberal professions,58,0,0
+2024-05-01,Site 10,Trades & retail,106,0,0
+2024-05-01,Site 10,Winegrowing,26,0,0
+2024-05-01,Site 11,Business creators,48,1,0
+2024-05-01,Site 11,Farming,121,0,2
+2024-05-01,Site 11,Liberal professions,44,0,0
+2024-05-01,Site 11,Trades & retail,101,0,0
+2024-05-01,Site 11,Winegrowing,18,0,0
+2024-05-01,Site 12,Business creators,81,2,0
+2024-05-01,Site 12,Farming,212,1,1
+2024-05-01,Site 12,Liberal professions,71,0,0
+2024-05-01,Site 12,Trades & retail,141,1,0
+2024-05-01,Site 12,Winegrowing,19,2,0
+2024-05-01,Site 13,Business creators,51,1,1
+2024-05-01,Site 13,Farming,167,0,0
+2024-05-01,Site 13,Liberal professions,53,0,0
+2024-05-01,Site 13,Trades & retail,106,0,1
+2024-05-01,Site 13,Winegrowing,20,0,0
+2024-05-01,Site 14,Business creators,72,1,0
+2024-05-01,Site 14,Farming,188,0,1
+2024-05-01,Site 14,Liberal professions,64,0,0
+2024-05-01,Site 14,Trades & retail,120,0,1
+2024-05-01,Site 14,Winegrowing,11,0,0
+2024-05-01,Site 15,Business creators,52,1,0
+2024-05-01,Site 15,Farming,132,1,1
+2024-05-01,Site 15,Liberal professions,40,0,0
+2024-05-01,Site 15,Trades & retail,100,0,0
+2024-05-01,Site 15,Winegrowing,13,0,0
+2024-05-01,Site 16,Business creators,33,0,0
+2024-05-01,Site 16,Farming,88,1,0
+2024-05-01,Site 16,Liberal professions,32,0,0
+2024-05-01,Site 16,Trades & retail,103,0,0
+2024-05-01,Site 16,Winegrowing,43,0,0
+2024-05-01,Site 17,Business creators,50,1,0
+2024-05-01,Site 17,Farming,83,0,1
+2024-05-01,Site 17,Liberal professions,56,0,0
+2024-05-01,Site 17,Trades & retail,130,0,1
+2024-05-01,Site 17,Winegrowing,55,1,0
+2024-05-01,Site 18,Business creators,32,3,0
+2024-05-01,Site 18,Farming,70,0,0
+2024-05-01,Site 18,Liberal professions,24,0,0
+2024-05-01,Site 18,Trades & retail,67,0,0
+2024-05-01,Site 18,Winegrowing,32,0,0
+2024-05-01,Site 19,Business creators,59,2,1
+2024-05-01,Site 19,Farming,102,0,0
+2024-05-01,Site 19,Liberal professions,64,0,0
+2024-05-01,Site 19,Trades & retail,168,0,0
+2024-05-01,Site 19,Winegrowing,69,0,0
+2024-06-01,Site 01,Business creators,115,5,0
+2024-06-01,Site 01,Farming,275,0,0
+2024-06-01,Site 01,Liberal professions,119,1,1
+2024-06-01,Site 01,Trades & retail,240,0,1
+2024-06-01,Site 01,Winegrowing,167,0,0
+2024-06-01,Site 02,Business creators,47,1,0
+2024-06-01,Site 02,Farming,110,0,0
+2024-06-01,Site 02,Liberal professions,58,0,1
+2024-06-01,Site 02,Trades & retail,97,0,0
+2024-06-01,Site 02,Winegrowing,71,0,0
+2024-06-01,Site 03,Business creators,74,2,0
+2024-06-01,Site 03,Farming,143,1,1
+2024-06-01,Site 03,Liberal professions,71,0,0
+2024-06-01,Site 03,Trades & retail,113,1,1
+2024-06-01,Site 03,Winegrowing,94,0,1
+2024-06-01,Site 04,Business creators,67,0,0
+2024-06-01,Site 04,Farming,137,0,1
+2024-06-01,Site 04,Liberal professions,59,2,0
+2024-06-01,Site 04,Trades & retail,103,1,0
+2024-06-01,Site 04,Winegrowing,86,0,1
+2024-06-01,Site 05,Business creators,35,0,0
+2024-06-01,Site 05,Farming,60,0,0
+2024-06-01,Site 05,Liberal professions,28,0,0
+2024-06-01,Site 05,Trades & retail,60,0,0
+2024-06-01,Site 05,Winegrowing,56,0,0
+2024-06-01,Site 06,Business creators,69,3,0
+2024-06-01,Site 06,Farming,157,0,0
+2024-06-01,Site 06,Liberal professions,67,0,0
+2024-06-01,Site 06,Trades & retail,124,0,0
+2024-06-01,Site 06,Winegrowing,110,0,0
+2024-06-01,Site 07,Business creators,44,1,1
+2024-06-01,Site 07,Farming,176,2,0
+2024-06-01,Site 07,Liberal professions,74,0,0
+2024-06-01,Site 07,Trades & retail,120,0,0
+2024-06-01,Site 07,Winegrowing,26,0,0
+2024-06-01,Site 08,Business creators,65,0,0
+2024-06-01,Site 08,Farming,190,1,0
+2024-06-01,Site 08,Liberal professions,58,1,0
+2024-06-01,Site 08,Trades & retail,139,0,0
+2024-06-01,Site 08,Winegrowing,26,0,0
+2024-06-01,Site 09,Business creators,28,0,0
+2024-06-01,Site 09,Farming,99,0,0
+2024-06-01,Site 09,Liberal professions,50,0,0
+2024-06-01,Site 09,Trades & retail,74,0,0
+2024-06-01,Site 09,Winegrowing,12,0,0
+2024-06-01,Site 10,Business creators,38,1,1
+2024-06-01,Site 10,Farming,130,0,1
+2024-06-01,Site 10,Liberal professions,57,0,1
+2024-06-01,Site 10,Trades & retail,107,1,0
+2024-06-01,Site 10,Winegrowing,26,0,0
+2024-06-01,Site 11,Business creators,48,0,0
+2024-06-01,Site 11,Farming,120,0,1
+2024-06-01,Site 11,Liberal professions,44,0,0
+2024-06-01,Site 11,Trades & retail,101,1,1
+2024-06-01,Site 11,Winegrowing,18,0,0
+2024-06-01,Site 12,Business creators,82,1,0
+2024-06-01,Site 12,Farming,211,0,1
+2024-06-01,Site 12,Liberal professions,71,0,0
+2024-06-01,Site 12,Trades & retail,141,0,0
+2024-06-01,Site 12,Winegrowing,19,0,0
+2024-06-01,Site 13,Business creators,53,2,0
+2024-06-01,Site 13,Farming,167,0,0
+2024-06-01,Site 13,Liberal professions,53,0,0
+2024-06-01,Site 13,Trades & retail,106,0,0
+2024-06-01,Site 13,Winegrowing,20,0,0
+2024-06-01,Site 14,Business creators,75,3,0
+2024-06-01,Site 14,Farming,188,1,1
+2024-06-01,Site 14,Liberal professions,64,0,0
+2024-06-01,Site 14,Trades & retail,119,0,1
+2024-06-01,Site 14,Winegrowing,11,0,0
+2024-06-01,Site 15,Business creators,55,3,0
+2024-06-01,Site 15,Farming,132,0,0
+2024-06-01,Site 15,Liberal professions,40,0,0
+2024-06-01,Site 15,Trades & retail,97,0,3
+2024-06-01,Site 15,Winegrowing,13,0,0
+2024-06-01,Site 16,Business creators,34,2,1
+2024-06-01,Site 16,Farming,87,0,1
+2024-06-01,Site 16,Liberal professions,32,0,0
+2024-06-01,Site 16,Trades & retail,102,0,1
+2024-06-01,Site 16,Winegrowing,43,0,0
+2024-06-01,Site 17,Business creators,51,1,0
+2024-06-01,Site 17,Farming,85,2,0
+2024-06-01,Site 17,Liberal professions,55,0,1
+2024-06-01,Site 17,Trades & retail,129,0,1
+2024-06-01,Site 17,Winegrowing,55,0,0
+2024-06-01,Site 18,Business creators,32,0,0
+2024-06-01,Site 18,Farming,71,1,0
+2024-06-01,Site 18,Liberal professions,24,0,0
+2024-06-01,Site 18,Trades & retail,67,0,0
+2024-06-01,Site 18,Winegrowing,33,1,0
+2024-06-01,Site 19,Business creators,59,0,0
+2024-06-01,Site 19,Farming,101,0,1
+2024-06-01,Site 19,Liberal professions,64,0,0
+2024-06-01,Site 19,Trades & retail,167,0,1
+2024-06-01,Site 19,Winegrowing,69,0,0
+2024-07-01,Site 01,Business creators,118,5,2
+2024-07-01,Site 01,Farming,275,0,0
+2024-07-01,Site 01,Liberal professions,118,0,1
+2024-07-01,Site 01,Trades & retail,240,1,1
+2024-07-01,Site 01,Winegrowing,166,0,1
+2024-07-01,Site 02,Business creators,50,3,0
+2024-07-01,Site 02,Farming,110,1,1
+2024-07-01,Site 02,Liberal professions,58,0,0
+2024-07-01,Site 02,Trades & retail,97,0,0
+2024-07-01,Site 02,Winegrowing,71,0,0
+2024-07-01,Site 03,Business creators,76,2,0
+2024-07-01,Site 03,Farming,143,0,0
+2024-07-01,Site 03,Liberal professions,70,0,1
+2024-07-01,Site 03,Trades & retail,113,0,0
+2024-07-01,Site 03,Winegrowing,94,0,0
+2024-07-01,Site 04,Business creators,67,0,0
+2024-07-01,Site 04,Farming,134,0,3
+2024-07-01,Site 04,Liberal professions,58,0,1
+2024-07-01,Site 04,Trades & retail,103,0,0
+2024-07-01,Site 04,Winegrowing,86,0,0
+2024-07-01,Site 05,Business creators,37,2,0
+2024-07-01,Site 05,Farming,60,0,0
+2024-07-01,Site 05,Liberal professions,28,0,0
+2024-07-01,Site 05,Trades & retail,60,0,0
+2024-07-01,Site 05,Winegrowing,56,0,0
+2024-07-01,Site 06,Business creators,70,1,0
+2024-07-01,Site 06,Farming,157,0,0
+2024-07-01,Site 06,Liberal professions,67,0,0
+2024-07-01,Site 06,Trades & retail,122,0,2
+2024-07-01,Site 06,Winegrowing,109,0,1
+2024-07-01,Site 07,Business creators,44,0,0
+2024-07-01,Site 07,Farming,175,0,1
+2024-07-01,Site 07,Liberal professions,74,0,0
+2024-07-01,Site 07,Trades & retail,120,0,0
+2024-07-01,Site 07,Winegrowing,27,1,0
+2024-07-01,Site 08,Business creators,64,0,1
+2024-07-01,Site 08,Farming,190,1,1
+2024-07-01,Site 08,Liberal professions,58,0,0
+2024-07-01,Site 08,Trades & retail,139,0,0
+2024-07-01,Site 08,Winegrowing,26,0,0
+2024-07-01,Site 09,Business creators,28,1,1
+2024-07-01,Site 09,Farming,99,0,0
+2024-07-01,Site 09,Liberal professions,49,0,1
+2024-07-01,Site 09,Trades & retail,74,0,0
+2024-07-01,Site 09,Winegrowing,12,0,0
+2024-07-01,Site 10,Business creators,37,0,1
+2024-07-01,Site 10,Farming,130,2,2
+2024-07-01,Site 10,Liberal professions,57,0,0
+2024-07-01,Site 10,Trades & retail,108,1,0
+2024-07-01,Site 10,Winegrowing,26,0,0
+2024-07-01,Site 11,Business creators,47,0,1
+2024-07-01,Site 11,Farming,120,0,0
+2024-07-01,Site 11,Liberal professions,44,0,0
+2024-07-01,Site 11,Trades & retail,101,0,0
+2024-07-01,Site 11,Winegrowing,18,0,0
+2024-07-01,Site 12,Business creators,80,0,2
+2024-07-01,Site 12,Farming,212,1,0
+2024-07-01,Site 12,Liberal professions,71,0,0
+2024-07-01,Site 12,Trades & retail,140,1,2
+2024-07-01,Site 12,Winegrowing,19,0,0
+2024-07-01,Site 13,Business creators,53,0,0
+2024-07-01,Site 13,Farming,166,0,1
+2024-07-01,Site 13,Liberal professions,53,0,0
+2024-07-01,Site 13,Trades & retail,106,0,0
+2024-07-01,Site 13,Winegrowing,20,0,0
+2024-07-01,Site 14,Business creators,75,0,0
+2024-07-01,Site 14,Farming,188,1,1
+2024-07-01,Site 14,Liberal professions,64,0,0
+2024-07-01,Site 14,Trades & retail,119,0,0
+2024-07-01,Site 14,Winegrowing,11,0,0
+2024-07-01,Site 15,Business creators,56,1,0
+2024-07-01,Site 15,Farming,131,0,1
+2024-07-01,Site 15,Liberal professions,40,0,0
+2024-07-01,Site 15,Trades & retail,97,0,0
+2024-07-01,Site 15,Winegrowing,14,1,0
+2024-07-01,Site 16,Business creators,35,1,0
+2024-07-01,Site 16,Farming,87,0,0
+2024-07-01,Site 16,Liberal professions,32,0,0
+2024-07-01,Site 16,Trades & retail,102,0,0
+2024-07-01,Site 16,Winegrowing,44,1,0
+2024-07-01,Site 17,Business creators,52,1,0
+2024-07-01,Site 17,Farming,84,0,1
+2024-07-01,Site 17,Liberal professions,55,0,0
+2024-07-01,Site 17,Trades & retail,129,0,0
+2024-07-01,Site 17,Winegrowing,55,0,0
+2024-07-01,Site 18,Business creators,32,0,0
+2024-07-01,Site 18,Farming,71,0,0
+2024-07-01,Site 18,Liberal professions,24,0,0
+2024-07-01,Site 18,Trades & retail,68,1,0
+2024-07-01,Site 18,Winegrowing,32,0,1
+2024-07-01,Site 19,Business creators,60,1,0
+2024-07-01,Site 19,Farming,101,0,0
+2024-07-01,Site 19,Liberal professions,65,1,0
+2024-07-01,Site 19,Trades & retail,169,2,0
+2024-07-01,Site 19,Winegrowing,70,1,0
+2024-08-01,Site 01,Business creators,119,2,1
+2024-08-01,Site 01,Farming,276,1,0
+2024-08-01,Site 01,Liberal professions,117,0,1
+2024-08-01,Site 01,Trades & retail,240,1,1
+2024-08-01,Site 01,Winegrowing,166,0,0
+2024-08-01,Site 02,Business creators,50,0,0
+2024-08-01,Site 02,Farming,110,0,0
+2024-08-01,Site 02,Liberal professions,58,0,0
+2024-08-01,Site 02,Trades & retail,97,0,0
+2024-08-01,Site 02,Winegrowing,71,0,0
+2024-08-01,Site 03,Business creators,79,3,0
+2024-08-01,Site 03,Farming,140,0,3
+2024-08-01,Site 03,Liberal professions,69,0,1
+2024-08-01,Site 03,Trades & retail,112,0,1
+2024-08-01,Site 03,Winegrowing,94,0,0
+2024-08-01,Site 04,Business creators,66,0,1
+2024-08-01,Site 04,Farming,133,1,2
+2024-08-01,Site 04,Liberal professions,58,0,0
+2024-08-01,Site 04,Trades & retail,103,0,0
+2024-08-01,Site 04,Winegrowing,86,0,0
+2024-08-01,Site 05,Business creators,37,0,0
+2024-08-01,Site 05,Farming,58,0,2
+2024-08-01,Site 05,Liberal professions,28,0,0
+2024-08-01,Site 05,Trades & retail,60,0,0
+2024-08-01,Site 05,Winegrowing,56,0,0
+2024-08-01,Site 06,Business creators,71,2,1
+2024-08-01,Site 06,Farming,157,1,1
+2024-08-01,Site 06,Liberal professions,66,0,1
+2024-08-01,Site 06,Trades & retail,121,0,1
+2024-08-01,Site 06,Winegrowing,109,1,1
+2024-08-01,Site 07,Business creators,49,5,0
+2024-08-01,Site 07,Farming,174,0,1
+2024-08-01,Site 07,Liberal professions,74,0,0
+2024-08-01,Site 07,Trades & retail,118,0,2
+2024-08-01,Site 07,Winegrowing,27,0,0
+2024-08-01,Site 08,Business creators,66,2,0
+2024-08-01,Site 08,Farming,190,0,0
+2024-08-01,Site 08,Liberal professions,57,0,1
+2024-08-01,Site 08,Trades & retail,137,0,2
+2024-08-01,Site 08,Winegrowing,26,0,0
+2024-08-01,Site 09,Business creators,29,1,0
+2024-08-01,Site 09,Farming,100,1,0
+2024-08-01,Site 09,Liberal professions,48,0,1
+2024-08-01,Site 09,Trades & retail,74,0,0
+2024-08-01,Site 09,Winegrowing,12,0,0
+2024-08-01,Site 10,Business creators,37,1,1
+2024-08-01,Site 10,Farming,128,0,2
+2024-08-01,Site 10,Liberal professions,57,0,0
+2024-08-01,Site 10,Trades & retail,108,0,0
+2024-08-01,Site 10,Winegrowing,26,0,0
+2024-08-01,Site 11,Business creators,47,0,0
+2024-08-01,Site 11,Farming,119,0,1
+2024-08-01,Site 11,Liberal professions,44,0,0
+2024-08-01,Site 11,Trades & retail,101,0,0
+2024-08-01,Site 11,Winegrowing,18,0,0
+2024-08-01,Site 12,Business creators,78,0,2
+2024-08-01,Site 12,Farming,209,0,3
+2024-08-01,Site 12,Liberal professions,72,1,0
+2024-08-01,Site 12,Trades & retail,140,0,0
+2024-08-01,Site 12,Winegrowing,19,0,0
+2024-08-01,Site 13,Business creators,52,0,1
+2024-08-01,Site 13,Farming,166,1,1
+2024-08-01,Site 13,Liberal professions,53,0,0
+2024-08-01,Site 13,Trades & retail,106,0,0
+2024-08-01,Site 13,Winegrowing,20,0,0
+2024-08-01,Site 14,Business creators,75,1,1
+2024-08-01,Site 14,Farming,189,1,0
+2024-08-01,Site 14,Liberal professions,65,1,0
+2024-08-01,Site 14,Trades & retail,118,0,1
+2024-08-01,Site 14,Winegrowing,11,0,0
+2024-08-01,Site 15,Business creators,58,2,0
+2024-08-01,Site 15,Farming,131,0,0
+2024-08-01,Site 15,Liberal professions,40,1,1
+2024-08-01,Site 15,Trades & retail,97,0,0
+2024-08-01,Site 15,Winegrowing,14,0,0
+2024-08-01,Site 16,Business creators,36,1,0
+2024-08-01,Site 16,Farming,88,1,0
+2024-08-01,Site 16,Liberal professions,32,0,0
+2024-08-01,Site 16,Trades & retail,102,0,0
+2024-08-01,Site 16,Winegrowing,44,0,0
+2024-08-01,Site 17,Business creators,55,3,0
+2024-08-01,Site 17,Farming,83,0,1
+2024-08-01,Site 17,Liberal professions,54,0,1
+2024-08-01,Site 17,Trades & retail,129,0,0
+2024-08-01,Site 17,Winegrowing,54,0,1
+2024-08-01,Site 18,Business creators,32,1,1
+2024-08-01,Site 18,Farming,70,0,1
+2024-08-01,Site 18,Liberal professions,24,0,0
+2024-08-01,Site 18,Trades & retail,67,0,1
+2024-08-01,Site 18,Winegrowing,32,0,0
+2024-08-01,Site 19,Business creators,61,1,0
+2024-08-01,Site 19,Farming,102,1,0
+2024-08-01,Site 19,Liberal professions,66,1,0
+2024-08-01,Site 19,Trades & retail,171,2,0
+2024-08-01,Site 19,Winegrowing,70,0,0
+2024-09-01,Site 01,Business creators,120,1,0
+2024-09-01,Site 01,Farming,277,2,1
+2024-09-01,Site 01,Liberal professions,117,0,0
+2024-09-01,Site 01,Trades & retail,239,0,1
+2024-09-01,Site 01,Winegrowing,167,1,0
+2024-09-01,Site 02,Business creators,49,0,1
+2024-09-01,Site 02,Farming,109,0,1
+2024-09-01,Site 02,Liberal professions,58,0,0
+2024-09-01,Site 02,Trades & retail,97,0,0
+2024-09-01,Site 02,Winegrowing,71,0,0
+2024-09-01,Site 03,Business creators,81,2,0
+2024-09-01,Site 03,Farming,138,0,2
+2024-09-01,Site 03,Liberal professions,69,0,0
+2024-09-01,Site 03,Trades & retail,112,0,0
+2024-09-01,Site 03,Winegrowing,94,0,0
+2024-09-01,Site 04,Business creators,65,0,1
+2024-09-01,Site 04,Farming,133,0,0
+2024-09-01,Site 04,Liberal professions,58,0,0
+2024-09-01,Site 04,Trades & retail,102,0,1
+2024-09-01,Site 04,Winegrowing,86,0,0
+2024-09-01,Site 05,Business creators,38,1,0
+2024-09-01,Site 05,Farming,57,0,1
+2024-09-01,Site 05,Liberal professions,28,0,0
+2024-09-01,Site 05,Trades & retail,60,0,0
+2024-09-01,Site 05,Winegrowing,55,0,1
+2024-09-01,Site 06,Business creators,71,1,1
+2024-09-01,Site 06,Farming,157,0,0
+2024-09-01,Site 06,Liberal professions,65,0,1
+2024-09-01,Site 06,Trades & retail,121,0,0
+2024-09-01,Site 06,Winegrowing,109,0,0
+2024-09-01,Site 07,Business creators,51,2,0
+2024-09-01,Site 07,Farming,174,0,0
+2024-09-01,Site 07,Liberal professions,74,0,0
+2024-09-01,Site 07,Trades & retail,118,0,0
+2024-09-01,Site 07,Winegrowing,26,0,1
+2024-09-01,Site 08,Business creators,67,1,0
+2024-09-01,Site 08,Farming,190,0,0
+2024-09-01,Site 08,Liberal professions,56,0,1
+2024-09-01,Site 08,Trades & retail,137,1,1
+2024-09-01,Site 08,Winegrowing,26,0,0
+2024-09-01,Site 09,Business creators,30,1,0
+2024-09-01,Site 09,Farming,100,0,0
+2024-09-01,Site 09,Liberal professions,47,0,1
+2024-09-01,Site 09,Trades & retail,75,2,1
+2024-09-01,Site 09,Winegrowing,12,0,0
+2024-09-01,Site 10,Business creators,36,0,1
+2024-09-01,Site 10,Farming,128,0,0
+2024-09-01,Site 10,Liberal professions,57,0,0
+2024-09-01,Site 10,Trades & retail,107,1,2
+2024-09-01,Site 10,Winegrowing,26,0,0
+2024-09-01,Site 11,Business creators,48,1,0
+2024-09-01,Site 11,Farming,119,0,0
+2024-09-01,Site 11,Liberal professions,45,1,0
+2024-09-01,Site 11,Trades & retail,101,0,0
+2024-09-01,Site 11,Winegrowing,18,0,0
+2024-09-01,Site 12,Business creators,78,0,0
+2024-09-01,Site 12,Farming,209,0,0
+2024-09-01,Site 12,Liberal professions,72,0,0
+2024-09-01,Site 12,Trades & retail,140,1,1
+2024-09-01,Site 12,Winegrowing,19,0,0
+2024-09-01,Site 13,Business creators,53,1,0
+2024-09-01,Site 13,Farming,166,0,0
+2024-09-01,Site 13,Liberal professions,53,0,0
+2024-09-01,Site 13,Trades & retail,105,0,1
+2024-09-01,Site 13,Winegrowing,20,0,0
+2024-09-01,Site 14,Business creators,75,0,0
+2024-09-01,Site 14,Farming,189,0,0
+2024-09-01,Site 14,Liberal professions,65,0,0
+2024-09-01,Site 14,Trades & retail,119,1,0
+2024-09-01,Site 14,Winegrowing,11,0,0
+2024-09-01,Site 15,Business creators,59,1,0
+2024-09-01,Site 15,Farming,131,0,0
+2024-09-01,Site 15,Liberal professions,40,0,0
+2024-09-01,Site 15,Trades & retail,98,1,0
+2024-09-01,Site 15,Winegrowing,14,0,0
+2024-09-01,Site 16,Business creators,37,1,0
+2024-09-01,Site 16,Farming,88,0,0
+2024-09-01,Site 16,Liberal professions,32,0,0
+2024-09-01,Site 16,Trades & retail,99,0,3
+2024-09-01,Site 16,Winegrowing,44,0,0
+2024-09-01,Site 17,Business creators,54,0,1
+2024-09-01,Site 17,Farming,83,0,0
+2024-09-01,Site 17,Liberal professions,54,0,0
+2024-09-01,Site 17,Trades & retail,126,0,3
+2024-09-01,Site 17,Winegrowing,54,0,0
+2024-09-01,Site 18,Business creators,32,0,0
+2024-09-01,Site 18,Farming,70,0,0
+2024-09-01,Site 18,Liberal professions,24,0,0
+2024-09-01,Site 18,Trades & retail,65,0,2
+2024-09-01,Site 18,Winegrowing,32,0,0
+2024-09-01,Site 19,Business creators,62,1,0
+2024-09-01,Site 19,Farming,102,0,0
+2024-09-01,Site 19,Liberal professions,67,1,0
+2024-09-01,Site 19,Trades & retail,171,0,0
+2024-09-01,Site 19,Winegrowing,70,0,0
+2024-10-01,Site 01,Business creators,123,3,0
+2024-10-01,Site 01,Farming,275,0,2
+2024-10-01,Site 01,Liberal professions,117,0,0
+2024-10-01,Site 01,Trades & retail,239,0,0
+2024-10-01,Site 01,Winegrowing,164,0,3
+2024-10-01,Site 02,Business creators,51,2,0
+2024-10-01,Site 02,Farming,108,0,1
+2024-10-01,Site 02,Liberal professions,58,0,0
+2024-10-01,Site 02,Trades & retail,97,0,0
+2024-10-01,Site 02,Winegrowing,71,0,0
+2024-10-01,Site 03,Business creators,81,0,0
+2024-10-01,Site 03,Farming,137,0,1
+2024-10-01,Site 03,Liberal professions,69,0,0
+2024-10-01,Site 03,Trades & retail,112,0,0
+2024-10-01,Site 03,Winegrowing,93,0,1
+2024-10-01,Site 04,Business creators,66,1,0
+2024-10-01,Site 04,Farming,132,0,1
+2024-10-01,Site 04,Liberal professions,57,0,1
+2024-10-01,Site 04,Trades & retail,102,0,0
+2024-10-01,Site 04,Winegrowing,86,0,0
+2024-10-01,Site 05,Business creators,39,1,0
+2024-10-01,Site 05,Farming,58,1,0
+2024-10-01,Site 05,Liberal professions,28,0,0
+2024-10-01,Site 05,Trades & retail,60,0,0
+2024-10-01,Site 05,Winegrowing,55,0,0
+2024-10-01,Site 06,Business creators,72,1,0
+2024-10-01,Site 06,Farming,157,1,1
+2024-10-01,Site 06,Liberal professions,64,0,1
+2024-10-01,Site 06,Trades & retail,122,1,0
+2024-10-01,Site 06,Winegrowing,108,0,1
+2024-10-01,Site 07,Business creators,48,0,3
+2024-10-01,Site 07,Farming,174,0,0
+2024-10-01,Site 07,Liberal professions,72,0,2
+2024-10-01,Site 07,Trades & retail,118,0,0
+2024-10-01,Site 07,Winegrowing,26,0,0
+2024-10-01,Site 08,Business creators,69,3,1
+2024-10-01,Site 08,Farming,189,0,1
+2024-10-01,Site 08,Liberal professions,56,0,0
+2024-10-01,Site 08,Trades & retail,136,0,1
+2024-10-01,Site 08,Winegrowing,26,0,0
+2024-10-01,Site 09,Business creators,31,1,0
+2024-10-01,Site 09,Farming,100,1,1
+2024-10-01,Site 09,Liberal professions,47,0,0
+2024-10-01,Site 09,Trades & retail,75,0,0
+2024-10-01,Site 09,Winegrowing,12,0,0
+2024-10-01,Site 10,Business creators,37,1,0
+2024-10-01,Site 10,Farming,128,0,0
+2024-10-01,Site 10,Liberal professions,57,0,0
+2024-10-01,Site 10,Trades & retail,107,0,0
+2024-10-01,Site 10,Winegrowing,26,0,0
+2024-10-01,Site 11,Business creators,50,2,0
+2024-10-01,Site 11,Farming,119,0,0
+2024-10-01,Site 11,Liberal professions,45,0,0
+2024-10-01,Site 11,Trades & retail,100,0,1
+2024-10-01,Site 11,Winegrowing,18,0,0
+2024-10-01,Site 12,Business creators,77,0,1
+2024-10-01,Site 12,Farming,210,1,0
+2024-10-01,Site 12,Liberal professions,72,0,0
+2024-10-01,Site 12,Trades & retail,140,2,2
+2024-10-01,Site 12,Winegrowing,19,0,0
+2024-10-01,Site 13,Business creators,54,1,0
+2024-10-01,Site 13,Farming,166,0,0
+2024-10-01,Site 13,Liberal professions,52,0,1
+2024-10-01,Site 13,Trades & retail,104,0,1
+2024-10-01,Site 13,Winegrowing,20,0,0
+2024-10-01,Site 14,Business creators,75,1,1
+2024-10-01,Site 14,Farming,188,0,1
+2024-10-01,Site 14,Liberal professions,65,0,0
+2024-10-01,Site 14,Trades & retail,119,0,0
+2024-10-01,Site 14,Winegrowing,11,0,0
+2024-10-01,Site 15,Business creators,59,0,0
+2024-10-01,Site 15,Farming,131,0,0
+2024-10-01,Site 15,Liberal professions,40,0,0
+2024-10-01,Site 15,Trades & retail,98,0,0
+2024-10-01,Site 15,Winegrowing,14,0,0
+2024-10-01,Site 16,Business creators,37,0,0
+2024-10-01,Site 16,Farming,88,0,0
+2024-10-01,Site 16,Liberal professions,32,0,0
+2024-10-01,Site 16,Trades & retail,98,0,1
+2024-10-01,Site 16,Winegrowing,44,0,0
+2024-10-01,Site 17,Business creators,54,0,0
+2024-10-01,Site 17,Farming,84,1,0
+2024-10-01,Site 17,Liberal professions,54,0,0
+2024-10-01,Site 17,Trades & retail,126,0,0
+2024-10-01,Site 17,Winegrowing,55,1,0
+2024-10-01,Site 18,Business creators,33,1,0
+2024-10-01,Site 18,Farming,70,0,0
+2024-10-01,Site 18,Liberal professions,24,0,0
+2024-10-01,Site 18,Trades & retail,66,1,0
+2024-10-01,Site 18,Winegrowing,32,0,0
+2024-10-01,Site 19,Business creators,63,1,0
+2024-10-01,Site 19,Farming,102,0,0
+2024-10-01,Site 19,Liberal professions,67,0,0
+2024-10-01,Site 19,Trades & retail,171,1,1
+2024-10-01,Site 19,Winegrowing,69,0,1
+2024-11-01,Site 01,Business creators,123,3,3
+2024-11-01,Site 01,Farming,274,0,1
+2024-11-01,Site 01,Liberal professions,117,0,0
+2024-11-01,Site 01,Trades & retail,239,0,0
+2024-11-01,Site 01,Winegrowing,163,0,1
+2024-11-01,Site 02,Business creators,51,0,0
+2024-11-01,Site 02,Farming,108,0,0
+2024-11-01,Site 02,Liberal professions,57,0,1
+2024-11-01,Site 02,Trades & retail,97,0,0
+2024-11-01,Site 02,Winegrowing,71,0,0
+2024-11-01,Site 03,Business creators,81,1,1
+2024-11-01,Site 03,Farming,138,1,0
+2024-11-01,Site 03,Liberal professions,69,0,0
+2024-11-01,Site 03,Trades & retail,111,0,1
+2024-11-01,Site 03,Winegrowing,93,0,0
+2024-11-01,Site 04,Business creators,67,1,0
+2024-11-01,Site 04,Farming,132,0,0
+2024-11-01,Site 04,Liberal professions,57,0,0
+2024-11-01,Site 04,Trades & retail,102,0,0
+2024-11-01,Site 04,Winegrowing,85,0,1
+2024-11-01,Site 05,Business creators,39,0,0
+2024-11-01,Site 05,Farming,58,0,0
+2024-11-01,Site 05,Liberal professions,28,0,0
+2024-11-01,Site 05,Trades & retail,61,1,0
+2024-11-01,Site 05,Winegrowing,56,1,0
+2024-11-01,Site 06,Business creators,76,4,0
+2024-11-01,Site 06,Farming,156,0,1
+2024-11-01,Site 06,Liberal professions,64,0,0
+2024-11-01,Site 06,Trades & retail,123,1,0
+2024-11-01,Site 06,Winegrowing,109,1,0
+2024-11-01,Site 07,Business creators,48,0,0
+2024-11-01,Site 07,Farming,173,1,2
+2024-11-01,Site 07,Liberal professions,72,0,0
+2024-11-01,Site 07,Trades & retail,119,1,0
+2024-11-01,Site 07,Winegrowing,26,0,0
+2024-11-01,Site 08,Business creators,70,1,0
+2024-11-01,Site 08,Farming,188,0,1
+2024-11-01,Site 08,Liberal professions,56,0,0
+2024-11-01,Site 08,Trades & retail,136,0,0
+2024-11-01,Site 08,Winegrowing,26,0,0
+2024-11-01,Site 09,Business creators,33,2,0
+2024-11-01,Site 09,Farming,97,0,3
+2024-11-01,Site 09,Liberal professions,47,0,0
+2024-11-01,Site 09,Trades & retail,76,1,0
+2024-11-01,Site 09,Winegrowing,12,0,0
+2024-11-01,Site 10,Business creators,38,1,0
+2024-11-01,Site 10,Farming,129,1,0
+2024-11-01,Site 10,Liberal professions,56,0,1
+2024-11-01,Site 10,Trades & retail,107,1,1
+2024-11-01,Site 10,Winegrowing,25,0,1
+2024-11-01,Site 11,Business creators,50,0,0
+2024-11-01,Site 11,Farming,119,0,0
+2024-11-01,Site 11,Liberal professions,45,0,0
+2024-11-01,Site 11,Trades & retail,102,2,0
+2024-11-01,Site 11,Winegrowing,18,0,0
+2024-11-01,Site 12,Business creators,78,2,1
+2024-11-01,Site 12,Farming,210,0,0
+2024-11-01,Site 12,Liberal professions,72,0,0
+2024-11-01,Site 12,Trades & retail,141,1,0
+2024-11-01,Site 12,Winegrowing,19,0,0
+2024-11-01,Site 13,Business creators,55,1,0
+2024-11-01,Site 13,Farming,164,1,3
+2024-11-01,Site 13,Liberal professions,52,0,0
+2024-11-01,Site 13,Trades & retail,104,0,0
+2024-11-01,Site 13,Winegrowing,20,0,0
+2024-11-01,Site 14,Business creators,77,2,0
+2024-11-01,Site 14,Farming,189,1,0
+2024-11-01,Site 14,Liberal professions,65,1,1
+2024-11-01,Site 14,Trades & retail,119,0,0
+2024-11-01,Site 14,Winegrowing,11,0,0
+2024-11-01,Site 15,Business creators,58,1,2
+2024-11-01,Site 15,Farming,131,0,0
+2024-11-01,Site 15,Liberal professions,40,0,0
+2024-11-01,Site 15,Trades & retail,98,0,0
+2024-11-01,Site 15,Winegrowing,14,0,0
+2024-11-01,Site 16,Business creators,36,1,2
+2024-11-01,Site 16,Farming,86,0,2
+2024-11-01,Site 16,Liberal professions,32,0,0
+2024-11-01,Site 16,Trades & retail,97,0,1
+2024-11-01,Site 16,Winegrowing,43,0,1
+2024-11-01,Site 17,Business creators,53,0,1
+2024-11-01,Site 17,Farming,84,0,0
+2024-11-01,Site 17,Liberal professions,55,1,0
+2024-11-01,Site 17,Trades & retail,126,0,0
+2024-11-01,Site 17,Winegrowing,55,0,0
+2024-11-01,Site 18,Business creators,33,1,1
+2024-11-01,Site 18,Farming,71,1,0
+2024-11-01,Site 18,Liberal professions,25,1,0
+2024-11-01,Site 18,Trades & retail,67,1,0
+2024-11-01,Site 18,Winegrowing,32,0,0
+2024-11-01,Site 19,Business creators,64,1,0
+2024-11-01,Site 19,Farming,101,0,1
+2024-11-01,Site 19,Liberal professions,67,1,1
+2024-11-01,Site 19,Trades & retail,172,1,0
+2024-11-01,Site 19,Winegrowing,69,0,0
+2024-12-01,Site 01,Business creators,124,1,0
+2024-12-01,Site 01,Farming,273,0,1
+2024-12-01,Site 01,Liberal professions,117,0,0
+2024-12-01,Site 01,Trades & retail,237,0,2
+2024-12-01,Site 01,Winegrowing,162,0,1
+2024-12-01,Site 02,Business creators,53,2,0
+2024-12-01,Site 02,Farming,107,0,1
+2024-12-01,Site 02,Liberal professions,57,0,0
+2024-12-01,Site 02,Trades & retail,96,0,1
+2024-12-01,Site 02,Winegrowing,71,0,0
+2024-12-01,Site 03,Business creators,83,3,1
+2024-12-01,Site 03,Farming,136,0,2
+2024-12-01,Site 03,Liberal professions,69,0,0
+2024-12-01,Site 03,Trades & retail,110,0,1
+2024-12-01,Site 03,Winegrowing,93,0,0
+2024-12-01,Site 04,Business creators,67,1,1
+2024-12-01,Site 04,Farming,131,0,1
+2024-12-01,Site 04,Liberal professions,57,0,0
+2024-12-01,Site 04,Trades & retail,102,0,0
+2024-12-01,Site 04,Winegrowing,85,0,0
+2024-12-01,Site 05,Business creators,39,0,0
+2024-12-01,Site 05,Farming,58,0,0
+2024-12-01,Site 05,Liberal professions,28,0,0
+2024-12-01,Site 05,Trades & retail,61,0,0
+2024-12-01,Site 05,Winegrowing,55,0,1
+2024-12-01,Site 06,Business creators,78,2,0
+2024-12-01,Site 06,Farming,156,0,0
+2024-12-01,Site 06,Liberal professions,64,0,0
+2024-12-01,Site 06,Trades & retail,123,0,0
+2024-12-01,Site 06,Winegrowing,107,0,2
+2024-12-01,Site 07,Business creators,48,0,0
+2024-12-01,Site 07,Farming,172,0,1
+2024-12-01,Site 07,Liberal professions,71,0,1
+2024-12-01,Site 07,Trades & retail,119,0,0
+2024-12-01,Site 07,Winegrowing,26,0,0
+2024-12-01,Site 08,Business creators,69,1,2
+2024-12-01,Site 08,Farming,188,0,0
+2024-12-01,Site 08,Liberal professions,56,0,0
+2024-12-01,Site 08,Trades & retail,135,0,1
+2024-12-01,Site 08,Winegrowing,26,0,0
+2024-12-01,Site 09,Business creators,33,0,0
+2024-12-01,Site 09,Farming,96,0,1
+2024-12-01,Site 09,Liberal professions,47,0,0
+2024-12-01,Site 09,Trades & retail,75,0,1
+2024-12-01,Site 09,Winegrowing,12,0,0
+2024-12-01,Site 10,Business creators,40,2,0
+2024-12-01,Site 10,Farming,130,1,0
+2024-12-01,Site 10,Liberal professions,56,0,0
+2024-12-01,Site 10,Trades & retail,107,0,0
+2024-12-01,Site 10,Winegrowing,25,0,0
+2024-12-01,Site 11,Business creators,50,0,0
+2024-12-01,Site 11,Farming,118,0,1
+2024-12-01,Site 11,Liberal professions,44,0,1
+2024-12-01,Site 11,Trades & retail,103,1,0
+2024-12-01,Site 11,Winegrowing,18,0,0
+2024-12-01,Site 12,Business creators,80,2,0
+2024-12-01,Site 12,Farming,209,0,1
+2024-12-01,Site 12,Liberal professions,72,0,0
+2024-12-01,Site 12,Trades & retail,141,0,0
+2024-12-01,Site 12,Winegrowing,19,0,0
+2024-12-01,Site 13,Business creators,56,1,0
+2024-12-01,Site 13,Farming,163,0,1
+2024-12-01,Site 13,Liberal professions,52,0,0
+2024-12-01,Site 13,Trades & retail,105,1,0
+2024-12-01,Site 13,Winegrowing,20,0,0
+2024-12-01,Site 14,Business creators,75,1,3
+2024-12-01,Site 14,Farming,188,1,2
+2024-12-01,Site 14,Liberal professions,65,0,0
+2024-12-01,Site 14,Trades & retail,120,1,0
+2024-12-01,Site 14,Winegrowing,11,0,0
+2024-12-01,Site 15,Business creators,59,1,0
+2024-12-01,Site 15,Farming,132,1,0
+2024-12-01,Site 15,Liberal professions,39,0,1
+2024-12-01,Site 15,Trades & retail,96,0,2
+2024-12-01,Site 15,Winegrowing,14,0,0
+2024-12-01,Site 16,Business creators,35,0,1
+2024-12-01,Site 16,Farming,86,0,0
+2024-12-01,Site 16,Liberal professions,32,0,0
+2024-12-01,Site 16,Trades & retail,96,0,1
+2024-12-01,Site 16,Winegrowing,43,0,0
+2024-12-01,Site 17,Business creators,54,1,0
+2024-12-01,Site 17,Farming,84,0,0
+2024-12-01,Site 17,Liberal professions,55,0,0
+2024-12-01,Site 17,Trades & retail,127,2,1
+2024-12-01,Site 17,Winegrowing,55,0,0
+2024-12-01,Site 18,Business creators,33,0,0
+2024-12-01,Site 18,Farming,71,0,0
+2024-12-01,Site 18,Liberal professions,25,0,0
+2024-12-01,Site 18,Trades & retail,66,0,1
+2024-12-01,Site 18,Winegrowing,32,0,0
+2024-12-01,Site 19,Business creators,67,3,0
+2024-12-01,Site 19,Farming,100,0,1
+2024-12-01,Site 19,Liberal professions,67,0,0
+2024-12-01,Site 19,Trades & retail,172,0,0
+2024-12-01,Site 19,Winegrowing,68,0,1
+2025-01-01,Site 01,Business creators,126,2,0
+2025-01-01,Site 01,Farming,272,1,2
+2025-01-01,Site 01,Liberal professions,118,1,0
+2025-01-01,Site 01,Trades & retail,237,0,0
+2025-01-01,Site 01,Winegrowing,162,0,0
+2025-01-01,Site 02,Business creators,53,0,0
+2025-01-01,Site 02,Farming,107,0,0
+2025-01-01,Site 02,Liberal professions,56,0,1
+2025-01-01,Site 02,Trades & retail,96,0,0
+2025-01-01,Site 02,Winegrowing,71,0,0
+2025-01-01,Site 03,Business creators,84,2,1
+2025-01-01,Site 03,Farming,135,1,2
+2025-01-01,Site 03,Liberal professions,69,0,0
+2025-01-01,Site 03,Trades & retail,109,0,1
+2025-01-01,Site 03,Winegrowing,93,0,0
+2025-01-01,Site 04,Business creators,67,0,0
+2025-01-01,Site 04,Farming,129,1,3
+2025-01-01,Site 04,Liberal professions,57,0,0
+2025-01-01,Site 04,Trades & retail,102,0,0
+2025-01-01,Site 04,Winegrowing,85,0,0
+2025-01-01,Site 05,Business creators,39,0,0
+2025-01-01,Site 05,Farming,58,0,0
+2025-01-01,Site 05,Liberal professions,28,0,0
+2025-01-01,Site 05,Trades & retail,61,0,0
+2025-01-01,Site 05,Winegrowing,55,0,0
+2025-01-01,Site 06,Business creators,79,1,0
+2025-01-01,Site 06,Farming,156,0,0
+2025-01-01,Site 06,Liberal professions,64,0,0
+2025-01-01,Site 06,Trades & retail,125,2,0
+2025-01-01,Site 06,Winegrowing,107,0,0
+2025-01-01,Site 07,Business creators,48,0,0
+2025-01-01,Site 07,Farming,172,0,0
+2025-01-01,Site 07,Liberal professions,71,0,0
+2025-01-01,Site 07,Trades & retail,119,0,0
+2025-01-01,Site 07,Winegrowing,26,0,0
+2025-01-01,Site 08,Business creators,68,0,1
+2025-01-01,Site 08,Farming,189,1,0
+2025-01-01,Site 08,Liberal professions,55,0,1
+2025-01-01,Site 08,Trades & retail,135,0,0
+2025-01-01,Site 08,Winegrowing,25,0,1
+2025-01-01,Site 09,Business creators,33,0,0
+2025-01-01,Site 09,Farming,97,1,0
+2025-01-01,Site 09,Liberal professions,47,0,0
+2025-01-01,Site 09,Trades & retail,74,0,1
+2025-01-01,Site 09,Winegrowing,12,0,0
+2025-01-01,Site 10,Business creators,40,0,0
+2025-01-01,Site 10,Farming,130,0,0
+2025-01-01,Site 10,Liberal professions,56,0,0
+2025-01-01,Site 10,Trades & retail,107,1,1
+2025-01-01,Site 10,Winegrowing,25,0,0
+2025-01-01,Site 11,Business creators,50,0,0
+2025-01-01,Site 11,Farming,117,0,1
+2025-01-01,Site 11,Liberal professions,44,0,0
+2025-01-01,Site 11,Trades & retail,104,1,0
+2025-01-01,Site 11,Winegrowing,18,0,0
+2025-01-01,Site 12,Business creators,80,1,1
+2025-01-01,Site 12,Farming,209,0,0
+2025-01-01,Site 12,Liberal professions,72,0,0
+2025-01-01,Site 12,Trades & retail,140,0,1
+2025-01-01,Site 12,Winegrowing,19,0,0
+2025-01-01,Site 13,Business creators,56,1,1
+2025-01-01,Site 13,Farming,163,0,0
+2025-01-01,Site 13,Liberal professions,52,0,0
+2025-01-01,Site 13,Trades & retail,106,1,0
+2025-01-01,Site 13,Winegrowing,19,0,1
+2025-01-01,Site 14,Business creators,75,1,1
+2025-01-01,Site 14,Farming,185,0,3
+2025-01-01,Site 14,Liberal professions,65,0,0
+2025-01-01,Site 14,Trades & retail,120,0,0
+2025-01-01,Site 14,Winegrowing,11,0,0
+2025-01-01,Site 15,Business creators,59,0,0
+2025-01-01,Site 15,Farming,132,1,1
+2025-01-01,Site 15,Liberal professions,39,0,0
+2025-01-01,Site 15,Trades & retail,98,2,0
+2025-01-01,Site 15,Winegrowing,14,0,0
+2025-01-01,Site 16,Business creators,35,0,0
+2025-01-01,Site 16,Farming,86,0,0
+2025-01-01,Site 16,Liberal professions,32,0,0
+2025-01-01,Site 16,Trades & retail,95,0,1
+2025-01-01,Site 16,Winegrowing,43,0,0
+2025-01-01,Site 17,Business creators,54,0,0
+2025-01-01,Site 17,Farming,83,0,1
+2025-01-01,Site 17,Liberal professions,55,0,0
+2025-01-01,Site 17,Trades & retail,127,1,1
+2025-01-01,Site 17,Winegrowing,54,0,1
+2025-01-01,Site 18,Business creators,34,1,0
+2025-01-01,Site 18,Farming,71,0,0
+2025-01-01,Site 18,Liberal professions,25,0,0
+2025-01-01,Site 18,Trades & retail,67,1,0
+2025-01-01,Site 18,Winegrowing,32,0,0
+2025-01-01,Site 19,Business creators,69,3,1
+2025-01-01,Site 19,Farming,100,0,0
+2025-01-01,Site 19,Liberal professions,67,0,0
+2025-01-01,Site 19,Trades & retail,172,0,0
+2025-01-01,Site 19,Winegrowing,67,0,1
+2025-02-01,Site 01,Business creators,126,1,1
+2025-02-01,Site 01,Farming,272,0,0
+2025-02-01,Site 01,Liberal professions,119,1,0
+2025-02-01,Site 01,Trades & retail,236,0,1
+2025-02-01,Site 01,Winegrowing,163,1,0
+2025-02-01,Site 02,Business creators,53,0,0
+2025-02-01,Site 02,Farming,107,0,0
+2025-02-01,Site 02,Liberal professions,55,0,1
+2025-02-01,Site 02,Trades & retail,95,0,1
+2025-02-01,Site 02,Winegrowing,71,0,0
+2025-02-01,Site 03,Business creators,86,2,0
+2025-02-01,Site 03,Farming,135,0,0
+2025-02-01,Site 03,Liberal professions,68,0,1
+2025-02-01,Site 03,Trades & retail,108,0,1
+2025-02-01,Site 03,Winegrowing,93,0,0
+2025-02-01,Site 04,Business creators,68,1,0
+2025-02-01,Site 04,Farming,128,0,1
+2025-02-01,Site 04,Liberal professions,58,1,0
+2025-02-01,Site 04,Trades & retail,102,0,0
+2025-02-01,Site 04,Winegrowing,85,0,0
+2025-02-01,Site 05,Business creators,39,1,1
+2025-02-01,Site 05,Farming,58,0,0
+2025-02-01,Site 05,Liberal professions,28,0,0
+2025-02-01,Site 05,Trades & retail,61,0,0
+2025-02-01,Site 05,Winegrowing,55,0,0
+2025-02-01,Site 06,Business creators,79,1,1
+2025-02-01,Site 06,Farming,155,1,2
+2025-02-01,Site 06,Liberal professions,64,0,0
+2025-02-01,Site 06,Trades & retail,126,1,0
+2025-02-01,Site 06,Winegrowing,107,0,0
+2025-02-01,Site 07,Business creators,49,1,0
+2025-02-01,Site 07,Farming,170,0,2
+2025-02-01,Site 07,Liberal professions,71,0,0
+2025-02-01,Site 07,Trades & retail,118,0,1
+2025-02-01,Site 07,Winegrowing,26,0,0
+2025-02-01,Site 08,Business creators,67,0,1
+2025-02-01,Site 08,Farming,188,0,1
+2025-02-01,Site 08,Liberal professions,55,0,0
+2025-02-01,Site 08,Trades & retail,134,0,1
+2025-02-01,Site 08,Winegrowing,25,0,0
+2025-02-01,Site 09,Business creators,33,1,1
+2025-02-01,Site 09,Farming,97,0,0
+2025-02-01,Site 09,Liberal professions,49,2,0
+2025-02-01,Site 09,Trades & retail,75,1,0
+2025-02-01,Site 09,Winegrowing,12,0,0
+2025-02-01,Site 10,Business creators,41,1,0
+2025-02-01,Site 10,Farming,130,1,1
+2025-02-01,Site 10,Liberal professions,54,0,2
+2025-02-01,Site 10,Trades & retail,106,0,1
+2025-02-01,Site 10,Winegrowing,25,0,0
+2025-02-01,Site 11,Business creators,50,0,0
+2025-02-01,Site 11,Farming,118,1,0
+2025-02-01,Site 11,Liberal professions,44,0,0
+2025-02-01,Site 11,Trades & retail,104,0,0
+2025-02-01,Site 11,Winegrowing,18,0,0
+2025-02-01,Site 12,Business creators,80,0,0
+2025-02-01,Site 12,Farming,209,1,1
+2025-02-01,Site 12,Liberal professions,73,1,0
+2025-02-01,Site 12,Trades & retail,141,1,0
+2025-02-01,Site 12,Winegrowing,19,0,0
+2025-02-01,Site 13,Business creators,55,0,1
+2025-02-01,Site 13,Farming,164,1,0
+2025-02-01,Site 13,Liberal professions,52,0,0
+2025-02-01,Site 13,Trades & retail,106,0,0
+2025-02-01,Site 13,Winegrowing,19,0,0
+2025-02-01,Site 14,Business creators,75,0,0
+2025-02-01,Site 14,Farming,184,0,1
+2025-02-01,Site 14,Liberal professions,65,0,0
+2025-02-01,Site 14,Trades & retail,120,0,0
+2025-02-01,Site 14,Winegrowing,11,0,0
+2025-02-01,Site 15,Business creators,59,0,0
+2025-02-01,Site 15,Farming,131,0,1
+2025-02-01,Site 15,Liberal professions,39,0,0
+2025-02-01,Site 15,Trades & retail,98,0,0
+2025-02-01,Site 15,Winegrowing,14,0,0
+2025-02-01,Site 16,Business creators,35,0,0
+2025-02-01,Site 16,Farming,87,1,0
+2025-02-01,Site 16,Liberal professions,32,0,0
+2025-02-01,Site 16,Trades & retail,95,0,0
+2025-02-01,Site 16,Winegrowing,43,0,0
+2025-02-01,Site 17,Business creators,55,1,0
+2025-02-01,Site 17,Farming,83,0,0
+2025-02-01,Site 17,Liberal professions,54,0,1
+2025-02-01,Site 17,Trades & retail,126,0,1
+2025-02-01,Site 17,Winegrowing,52,0,2
+2025-02-01,Site 18,Business creators,34,0,0
+2025-02-01,Site 18,Farming,71,0,0
+2025-02-01,Site 18,Liberal professions,25,0,0
+2025-02-01,Site 18,Trades & retail,67,0,0
+2025-02-01,Site 18,Winegrowing,32,0,0
+2025-02-01,Site 19,Business creators,70,1,0
+2025-02-01,Site 19,Farming,100,0,0
+2025-02-01,Site 19,Liberal professions,67,0,0
+2025-02-01,Site 19,Trades & retail,170,0,2
+2025-02-01,Site 19,Winegrowing,67,0,0
+2025-03-01,Site 01,Business creators,124,0,2
+2025-03-01,Site 01,Farming,270,0,2
+2025-03-01,Site 01,Liberal professions,119,0,0
+2025-03-01,Site 01,Trades & retail,237,1,0
+2025-03-01,Site 01,Winegrowing,162,1,2
+2025-03-01,Site 02,Business creators,54,1,0
+2025-03-01,Site 02,Farming,106,0,1
+2025-03-01,Site 02,Liberal professions,54,0,1
+2025-03-01,Site 02,Trades & retail,95,0,0
+2025-03-01,Site 02,Winegrowing,71,0,0
+2025-03-01,Site 03,Business creators,85,1,2
+2025-03-01,Site 03,Farming,134,0,1
+2025-03-01,Site 03,Liberal professions,68,0,0
+2025-03-01,Site 03,Trades & retail,106,0,2
+2025-03-01,Site 03,Winegrowing,93,0,0
+2025-03-01,Site 04,Business creators,69,1,0
+2025-03-01,Site 04,Farming,128,0,0
+2025-03-01,Site 04,Liberal professions,58,0,0
+2025-03-01,Site 04,Trades & retail,101,0,1
+2025-03-01,Site 04,Winegrowing,84,0,1
+2025-03-01,Site 05,Business creators,40,1,0
+2025-03-01,Site 05,Farming,57,0,1
+2025-03-01,Site 05,Liberal professions,28,0,0
+2025-03-01,Site 05,Trades & retail,60,0,1
+2025-03-01,Site 05,Winegrowing,55,0,0
+2025-03-01,Site 06,Business creators,78,0,1
+2025-03-01,Site 06,Farming,155,0,0
+2025-03-01,Site 06,Liberal professions,64,0,0
+2025-03-01,Site 06,Trades & retail,125,0,1
+2025-03-01,Site 06,Winegrowing,107,1,1
+2025-03-01,Site 07,Business creators,49,0,0
+2025-03-01,Site 07,Farming,169,0,1
+2025-03-01,Site 07,Liberal professions,71,0,0
+2025-03-01,Site 07,Trades & retail,117,0,1
+2025-03-01,Site 07,Winegrowing,26,0,0
+2025-03-01,Site 08,Business creators,69,2,0
+2025-03-01,Site 08,Farming,187,0,1
+2025-03-01,Site 08,Liberal professions,55,0,0
+2025-03-01,Site 08,Trades & retail,135,1,0
+2025-03-01,Site 08,Winegrowing,24,0,1
+2025-03-01,Site 09,Business creators,33,0,0
+2025-03-01,Site 09,Farming,95,1,3
+2025-03-01,Site 09,Liberal professions,49,0,0
+2025-03-01,Site 09,Trades & retail,75,0,0
+2025-03-01,Site 09,Winegrowing,12,0,0
+2025-03-01,Site 10,Business creators,41,0,0
+2025-03-01,Site 10,Farming,130,0,0
+2025-03-01,Site 10,Liberal professions,54,0,0
+2025-03-01,Site 10,Trades & retail,106,0,0
+2025-03-01,Site 10,Winegrowing,26,1,0
+2025-03-01,Site 11,Business creators,51,2,1
+2025-03-01,Site 11,Farming,118,0,0
+2025-03-01,Site 11,Liberal professions,44,0,0
+2025-03-01,Site 11,Trades & retail,102,0,2
+2025-03-01,Site 11,Winegrowing,18,0,0
+2025-03-01,Site 12,Business creators,81,1,0
+2025-03-01,Site 12,Farming,207,0,2
+2025-03-01,Site 12,Liberal professions,73,0,0
+2025-03-01,Site 12,Trades & retail,140,0,1
+2025-03-01,Site 12,Winegrowing,19,0,0
+2025-03-01,Site 13,Business creators,55,0,0
+2025-03-01,Site 13,Farming,164,0,0
+2025-03-01,Site 13,Liberal professions,52,0,0
+2025-03-01,Site 13,Trades & retail,105,0,1
+2025-03-01,Site 13,Winegrowing,19,0,0
+2025-03-01,Site 14,Business creators,75,0,0
+2025-03-01,Site 14,Farming,183,0,1
+2025-03-01,Site 14,Liberal professions,65,0,0
+2025-03-01,Site 14,Trades & retail,120,0,0
+2025-03-01,Site 14,Winegrowing,11,0,0
+2025-03-01,Site 15,Business creators,61,3,1
+2025-03-01,Site 15,Farming,131,0,0
+2025-03-01,Site 15,Liberal professions,39,0,0
+2025-03-01,Site 15,Trades & retail,98,0,0
+2025-03-01,Site 15,Winegrowing,14,0,0
+2025-03-01,Site 16,Business creators,35,0,0
+2025-03-01,Site 16,Farming,85,0,2
+2025-03-01,Site 16,Liberal professions,31,0,1
+2025-03-01,Site 16,Trades & retail,95,0,0
+2025-03-01,Site 16,Winegrowing,43,0,0
+2025-03-01,Site 17,Business creators,56,1,0
+2025-03-01,Site 17,Farming,83,0,0
+2025-03-01,Site 17,Liberal professions,54,0,0
+2025-03-01,Site 17,Trades & retail,126,1,1
+2025-03-01,Site 17,Winegrowing,53,1,0
+2025-03-01,Site 18,Business creators,34,0,0
+2025-03-01,Site 18,Farming,71,0,0
+2025-03-01,Site 18,Liberal professions,25,0,0
+2025-03-01,Site 18,Trades & retail,67,0,0
+2025-03-01,Site 18,Winegrowing,32,0,0
+2025-03-01,Site 19,Business creators,73,3,0
+2025-03-01,Site 19,Farming,100,0,0
+2025-03-01,Site 19,Liberal professions,67,0,0
+2025-03-01,Site 19,Trades & retail,168,0,2
+2025-03-01,Site 19,Winegrowing,67,0,0
+2025-04-01,Site 01,Business creators,124,1,1
+2025-04-01,Site 01,Farming,269,0,1
+2025-04-01,Site 01,Liberal professions,119,0,0
+2025-04-01,Site 01,Trades & retail,235,0,2
+2025-04-01,Site 01,Winegrowing,160,0,2
+2025-04-01,Site 02,Business creators,54,1,1
+2025-04-01,Site 02,Farming,106,0,0
+2025-04-01,Site 02,Liberal professions,54,0,0
+2025-04-01,Site 02,Trades & retail,95,0,0
+2025-04-01,Site 02,Winegrowing,71,0,0
+2025-04-01,Site 03,Business creators,85,1,1
+2025-04-01,Site 03,Farming,134,0,0
+2025-04-01,Site 03,Liberal professions,68,0,0
+2025-04-01,Site 03,Trades & retail,106,0,0
+2025-04-01,Site 03,Winegrowing,93,0,0
+2025-04-01,Site 04,Business creators,70,1,0
+2025-04-01,Site 04,Farming,126,0,2
+2025-04-01,Site 04,Liberal professions,58,0,0
+2025-04-01,Site 04,Trades & retail,101,1,1
+2025-04-01,Site 04,Winegrowing,84,0,0
+2025-04-01,Site 05,Business creators,39,0,1
+2025-04-01,Site 05,Farming,58,1,0
+2025-04-01,Site 05,Liberal professions,28,1,1
+2025-04-01,Site 05,Trades & retail,59,0,1
+2025-04-01,Site 05,Winegrowing,55,0,0
+2025-04-01,Site 06,Business creators,78,0,0
+2025-04-01,Site 06,Farming,155,0,0
+2025-04-01,Site 06,Liberal professions,65,1,0
+2025-04-01,Site 06,Trades & retail,124,0,1
+2025-04-01,Site 06,Winegrowing,106,0,1
+2025-04-01,Site 07,Business creators,50,2,1
+2025-04-01,Site 07,Farming,169,0,0
+2025-04-01,Site 07,Liberal professions,71,0,0
+2025-04-01,Site 07,Trades & retail,117,0,0
+2025-04-01,Site 07,Winegrowing,26,0,0
+2025-04-01,Site 08,Business creators,67,0,2
+2025-04-01,Site 08,Farming,186,0,1
+2025-04-01,Site 08,Liberal professions,54,1,2
+2025-04-01,Site 08,Trades & retail,135,0,0
+2025-04-01,Site 08,Winegrowing,24,0,0
+2025-04-01,Site 09,Business creators,35,2,0
+2025-04-01,Site 09,Farming,95,0,0
+2025-04-01,Site 09,Liberal professions,49,0,0
+2025-04-01,Site 09,Trades & retail,75,0,0
+2025-04-01,Site 09,Winegrowing,11,0,1
+2025-04-01,Site 10,Business creators,42,1,0
+2025-04-01,Site 10,Farming,130,0,0
+2025-04-01,Site 10,Liberal professions,54,0,0
+2025-04-01,Site 10,Trades & retail,106,0,0
+2025-04-01,Site 10,Winegrowing,26,0,0
+2025-04-01,Site 11,Business creators,51,0,0
+2025-04-01,Site 11,Farming,118,0,0
+2025-04-01,Site 11,Liberal professions,44,0,0
+2025-04-01,Site 11,Trades & retail,103,1,0
+2025-04-01,Site 11,Winegrowing,17,0,1
+2025-04-01,Site 12,Business creators,82,2,1
+2025-04-01,Site 12,Farming,207,0,0
+2025-04-01,Site 12,Liberal professions,73,0,0
+2025-04-01,Site 12,Trades & retail,139,0,1
+2025-04-01,Site 12,Winegrowing,18,0,1
+2025-04-01,Site 13,Business creators,55,0,0
+2025-04-01,Site 13,Farming,163,0,1
+2025-04-01,Site 13,Liberal professions,52,0,0
+2025-04-01,Site 13,Trades & retail,104,0,1
+2025-04-01,Site 13,Winegrowing,19,0,0
+2025-04-01,Site 14,Business creators,77,2,0
+2025-04-01,Site 14,Farming,183,1,1
+2025-04-01,Site 14,Liberal professions,65,0,0
+2025-04-01,Site 14,Trades & retail,120,0,0
+2025-04-01,Site 14,Winegrowing,11,0,0
+2025-04-01,Site 15,Business creators,63,2,0
+2025-04-01,Site 15,Farming,131,0,0
+2025-04-01,Site 15,Liberal professions,39,0,0
+2025-04-01,Site 15,Trades & retail,98,0,0
+2025-04-01,Site 15,Winegrowing,14,0,0
+2025-04-01,Site 16,Business creators,36,1,0
+2025-04-01,Site 16,Farming,85,0,0
+2025-04-01,Site 16,Liberal professions,31,0,0
+2025-04-01,Site 16,Trades & retail,95,0,0
+2025-04-01,Site 16,Winegrowing,43,0,0
+2025-04-01,Site 17,Business creators,57,2,1
+2025-04-01,Site 17,Farming,83,0,0
+2025-04-01,Site 17,Liberal professions,53,0,1
+2025-04-01,Site 17,Trades & retail,126,1,1
+2025-04-01,Site 17,Winegrowing,54,1,0
+2025-04-01,Site 18,Business creators,34,0,0
+2025-04-01,Site 18,Farming,71,0,0
+2025-04-01,Site 18,Liberal professions,24,0,1
+2025-04-01,Site 18,Trades & retail,68,1,0
+2025-04-01,Site 18,Winegrowing,32,0,0
+2025-04-01,Site 19,Business creators,74,1,0
+2025-04-01,Site 19,Farming,99,0,1
+2025-04-01,Site 19,Liberal professions,67,0,0
+2025-04-01,Site 19,Trades & retail,169,1,0
+2025-04-01,Site 19,Winegrowing,67,0,0
+2025-05-01,Site 01,Business creators,123,1,2
+2025-05-01,Site 01,Farming,269,0,0
+2025-05-01,Site 01,Liberal professions,118,0,1
+2025-05-01,Site 01,Trades & retail,238,3,0
+2025-05-01,Site 01,Winegrowing,161,1,0
+2025-05-01,Site 02,Business creators,56,2,0
+2025-05-01,Site 02,Farming,106,0,0
+2025-05-01,Site 02,Liberal professions,54,0,0
+2025-05-01,Site 02,Trades & retail,95,0,0
+2025-05-01,Site 02,Winegrowing,70,0,1
+2025-05-01,Site 03,Business creators,87,2,0
+2025-05-01,Site 03,Farming,135,1,0
+2025-05-01,Site 03,Liberal professions,69,1,0
+2025-05-01,Site 03,Trades & retail,106,0,0
+2025-05-01,Site 03,Winegrowing,91,0,2
+2025-05-01,Site 04,Business creators,69,1,2
+2025-05-01,Site 04,Farming,125,0,1
+2025-05-01,Site 04,Liberal professions,58,0,0
+2025-05-01,Site 04,Trades & retail,101,0,0
+2025-05-01,Site 04,Winegrowing,84,0,0
+2025-05-01,Site 05,Business creators,39,0,0
+2025-05-01,Site 05,Farming,57,0,1
+2025-05-01,Site 05,Liberal professions,28,0,0
+2025-05-01,Site 05,Trades & retail,58,0,1
+2025-05-01,Site 05,Winegrowing,55,0,0
+2025-05-01,Site 06,Business creators,80,2,0
+2025-05-01,Site 06,Farming,155,0,0
+2025-05-01,Site 06,Liberal professions,65,0,0
+2025-05-01,Site 06,Trades & retail,124,0,0
+2025-05-01,Site 06,Winegrowing,106,0,0
+2025-05-01,Site 07,Business creators,51,1,0
+2025-05-01,Site 07,Farming,170,1,0
+2025-05-01,Site 07,Liberal professions,71,0,0
+2025-05-01,Site 07,Trades & retail,117,0,0
+2025-05-01,Site 07,Winegrowing,25,0,1
+2025-05-01,Site 08,Business creators,68,1,0
+2025-05-01,Site 08,Farming,185,0,1
+2025-05-01,Site 08,Liberal professions,54,0,0
+2025-05-01,Site 08,Trades & retail,134,0,1
+2025-05-01,Site 08,Winegrowing,24,0,0
+2025-05-01,Site 09,Business creators,35,0,0
+2025-05-01,Site 09,Farming,95,0,0
+2025-05-01,Site 09,Liberal professions,49,0,0
+2025-05-01,Site 09,Trades & retail,76,1,0
+2025-05-01,Site 09,Winegrowing,11,0,0
+2025-05-01,Site 10,Business creators,44,2,0
+2025-05-01,Site 10,Farming,127,0,3
+2025-05-01,Site 10,Liberal professions,54,0,0
+2025-05-01,Site 10,Trades & retail,106,0,0
+2025-05-01,Site 10,Winegrowing,26,0,0
+2025-05-01,Site 11,Business creators,51,0,0
+2025-05-01,Site 11,Farming,118,0,0
+2025-05-01,Site 11,Liberal professions,44,0,0
+2025-05-01,Site 11,Trades & retail,103,0,0
+2025-05-01,Site 11,Winegrowing,17,0,0
+2025-05-01,Site 12,Business creators,83,1,0
+2025-05-01,Site 12,Farming,207,0,0
+2025-05-01,Site 12,Liberal professions,72,0,1
+2025-05-01,Site 12,Trades & retail,140,1,0
+2025-05-01,Site 12,Winegrowing,18,0,0
+2025-05-01,Site 13,Business creators,55,0,0
+2025-05-01,Site 13,Farming,163,0,0
+2025-05-01,Site 13,Liberal professions,52,0,0
+2025-05-01,Site 13,Trades & retail,104,0,0
+2025-05-01,Site 13,Winegrowing,19,0,0
+2025-05-01,Site 14,Business creators,79,2,0
+2025-05-01,Site 14,Farming,182,0,1
+2025-05-01,Site 14,Liberal professions,65,0,0
+2025-05-01,Site 14,Trades & retail,120,1,1
+2025-05-01,Site 14,Winegrowing,11,0,0
+2025-05-01,Site 15,Business creators,64,2,1
+2025-05-01,Site 15,Farming,130,0,1
+2025-05-01,Site 15,Liberal professions,39,0,0
+2025-05-01,Site 15,Trades & retail,98,0,0
+2025-05-01,Site 15,Winegrowing,14,0,0
+2025-05-01,Site 16,Business creators,36,0,0
+2025-05-01,Site 16,Farming,85,1,1
+2025-05-01,Site 16,Liberal professions,30,0,1
+2025-05-01,Site 16,Trades & retail,95,0,0
+2025-05-01,Site 16,Winegrowing,43,0,0
+2025-05-01,Site 17,Business creators,57,1,1
+2025-05-01,Site 17,Farming,81,0,2
+2025-05-01,Site 17,Liberal professions,53,0,0
+2025-05-01,Site 17,Trades & retail,126,0,0
+2025-05-01,Site 17,Winegrowing,54,1,1
+2025-05-01,Site 18,Business creators,34,0,0
+2025-05-01,Site 18,Farming,70,0,1
+2025-05-01,Site 18,Liberal professions,23,0,1
+2025-05-01,Site 18,Trades & retail,68,0,0
+2025-05-01,Site 18,Winegrowing,32,0,0
+2025-05-01,Site 19,Business creators,74,0,0
+2025-05-01,Site 19,Farming,98,0,1
+2025-05-01,Site 19,Liberal professions,67,0,0
+2025-05-01,Site 19,Trades & retail,169,0,0
+2025-05-01,Site 19,Winegrowing,67,0,0
+2025-06-01,Site 01,Business creators,125,2,0
+2025-06-01,Site 01,Farming,267,2,4
+2025-06-01,Site 01,Liberal professions,118,0,0
+2025-06-01,Site 01,Trades & retail,238,0,0
+2025-06-01,Site 01,Winegrowing,160,1,2
+2025-06-01,Site 02,Business creators,52,0,4
+2025-06-01,Site 02,Farming,107,1,0
+2025-06-01,Site 02,Liberal professions,54,0,0
+2025-06-01,Site 02,Trades & retail,94,0,1
+2025-06-01,Site 02,Winegrowing,70,0,0
+2025-06-01,Site 03,Business creators,88,1,0
+2025-06-01,Site 03,Farming,135,0,0
+2025-06-01,Site 03,Liberal professions,68,0,1
+2025-06-01,Site 03,Trades & retail,106,0,0
+2025-06-01,Site 03,Winegrowing,91,0,0
+2025-06-01,Site 04,Business creators,68,0,1
+2025-06-01,Site 04,Farming,125,0,0
+2025-06-01,Site 04,Liberal professions,58,0,0
+2025-06-01,Site 04,Trades & retail,101,0,0
+2025-06-01,Site 04,Winegrowing,83,0,1
+2025-06-01,Site 05,Business creators,40,1,0
+2025-06-01,Site 05,Farming,57,0,0
+2025-06-01,Site 05,Liberal professions,27,0,1
+2025-06-01,Site 05,Trades & retail,58,0,0
+2025-06-01,Site 05,Winegrowing,54,0,1
+2025-06-01,Site 06,Business creators,81,1,0
+2025-06-01,Site 06,Farming,154,1,2
+2025-06-01,Site 06,Liberal professions,65,0,0
+2025-06-01,Site 06,Trades & retail,124,0,0
+2025-06-01,Site 06,Winegrowing,106,0,0
+2025-06-01,Site 07,Business creators,51,0,0
+2025-06-01,Site 07,Farming,171,1,0
+2025-06-01,Site 07,Liberal professions,71,0,0
+2025-06-01,Site 07,Trades & retail,117,0,0
+2025-06-01,Site 07,Winegrowing,25,0,0
+2025-06-01,Site 08,Business creators,71,3,0
+2025-06-01,Site 08,Farming,185,0,0
+2025-06-01,Site 08,Liberal professions,54,0,0
+2025-06-01,Site 08,Trades & retail,135,1,0
+2025-06-01,Site 08,Winegrowing,24,0,0
+2025-06-01,Site 09,Business creators,36,1,0
+2025-06-01,Site 09,Farming,95,0,0
+2025-06-01,Site 09,Liberal professions,49,0,0
+2025-06-01,Site 09,Trades & retail,76,0,0
+2025-06-01,Site 09,Winegrowing,11,0,0
+2025-06-01,Site 10,Business creators,45,1,0
+2025-06-01,Site 10,Farming,126,0,1
+2025-06-01,Site 10,Liberal professions,55,1,0
+2025-06-01,Site 10,Trades & retail,105,0,1
+2025-06-01,Site 10,Winegrowing,26,0,0
+2025-06-01,Site 11,Business creators,51,1,1
+2025-06-01,Site 11,Farming,118,0,0
+2025-06-01,Site 11,Liberal professions,44,0,0
+2025-06-01,Site 11,Trades & retail,102,0,1
+2025-06-01,Site 11,Winegrowing,17,0,0
+2025-06-01,Site 12,Business creators,84,1,0
+2025-06-01,Site 12,Farming,206,0,1
+2025-06-01,Site 12,Liberal professions,71,0,1
+2025-06-01,Site 12,Trades & retail,141,1,0
+2025-06-01,Site 12,Winegrowing,18,0,0
+2025-06-01,Site 13,Business creators,54,0,1
+2025-06-01,Site 13,Farming,161,0,2
+2025-06-01,Site 13,Liberal professions,51,0,1
+2025-06-01,Site 13,Trades & retail,104,0,0
+2025-06-01,Site 13,Winegrowing,19,0,0
+2025-06-01,Site 14,Business creators,80,1,0
+2025-06-01,Site 14,Farming,181,0,1
+2025-06-01,Site 14,Liberal professions,65,0,0
+2025-06-01,Site 14,Trades & retail,120,0,0
+2025-06-01,Site 14,Winegrowing,11,0,0
+2025-06-01,Site 15,Business creators,64,0,0
+2025-06-01,Site 15,Farming,132,2,0
+2025-06-01,Site 15,Liberal professions,39,0,0
+2025-06-01,Site 15,Trades & retail,96,0,2
+2025-06-01,Site 15,Winegrowing,14,0,0
+2025-06-01,Site 16,Business creators,36,0,0
+2025-06-01,Site 16,Farming,85,0,0
+2025-06-01,Site 16,Liberal professions,30,0,0
+2025-06-01,Site 16,Trades & retail,95,0,0
+2025-06-01,Site 16,Winegrowing,43,0,0
+2025-06-01,Site 17,Business creators,57,0,0
+2025-06-01,Site 17,Farming,80,0,1
+2025-06-01,Site 17,Liberal professions,53,0,0
+2025-06-01,Site 17,Trades & retail,124,0,2
+2025-06-01,Site 17,Winegrowing,53,0,1
+2025-06-01,Site 18,Business creators,34,0,0
+2025-06-01,Site 18,Farming,71,1,0
+2025-06-01,Site 18,Liberal professions,23,0,0
+2025-06-01,Site 18,Trades & retail,69,1,0
+2025-06-01,Site 18,Winegrowing,32,0,0
+2025-06-01,Site 19,Business creators,76,2,0
+2025-06-01,Site 19,Farming,98,0,0
+2025-06-01,Site 19,Liberal professions,67,0,0
+2025-06-01,Site 19,Trades & retail,168,0,1
+2025-06-01,Site 19,Winegrowing,68,1,0
+2025-07-01,Site 01,Business creators,128,3,0
+2025-07-01,Site 01,Farming,267,1,1
+2025-07-01,Site 01,Liberal professions,118,0,0
+2025-07-01,Site 01,Trades & retail,239,1,0
+2025-07-01,Site 01,Winegrowing,159,0,1
+2025-07-01,Site 02,Business creators,51,0,1
+2025-07-01,Site 02,Farming,107,0,0
+2025-07-01,Site 02,Liberal professions,54,0,0
+2025-07-01,Site 02,Trades & retail,94,0,0
+2025-07-01,Site 02,Winegrowing,70,0,0
+2025-07-01,Site 03,Business creators,88,0,0
+2025-07-01,Site 03,Farming,135,0,0
+2025-07-01,Site 03,Liberal professions,68,0,0
+2025-07-01,Site 03,Trades & retail,106,0,0
+2025-07-01,Site 03,Winegrowing,92,1,0
+2025-07-01,Site 04,Business creators,68,0,0
+2025-07-01,Site 04,Farming,126,1,0
+2025-07-01,Site 04,Liberal professions,57,0,1
+2025-07-01,Site 04,Trades & retail,101,0,0
+2025-07-01,Site 04,Winegrowing,82,0,1
+2025-07-01,Site 05,Business creators,40,0,0
+2025-07-01,Site 05,Farming,57,0,0
+2025-07-01,Site 05,Liberal professions,27,0,0
+2025-07-01,Site 05,Trades & retail,58,0,0
+2025-07-01,Site 05,Winegrowing,54,0,0
+2025-07-01,Site 06,Business creators,82,1,0
+2025-07-01,Site 06,Farming,154,0,0
+2025-07-01,Site 06,Liberal professions,65,0,0
+2025-07-01,Site 06,Trades & retail,123,0,1
+2025-07-01,Site 06,Winegrowing,106,0,0
+2025-07-01,Site 07,Business creators,51,0,0
+2025-07-01,Site 07,Farming,171,0,0
+2025-07-01,Site 07,Liberal professions,71,0,0
+2025-07-01,Site 07,Trades & retail,117,0,0
+2025-07-01,Site 07,Winegrowing,25,0,0
+2025-07-01,Site 08,Business creators,72,1,0
+2025-07-01,Site 08,Farming,183,0,2
+2025-07-01,Site 08,Liberal professions,54,0,0
+2025-07-01,Site 08,Trades & retail,131,0,4
+2025-07-01,Site 08,Winegrowing,24,0,0
+2025-07-01,Site 09,Business creators,36,0,0
+2025-07-01,Site 09,Farming,95,0,0
+2025-07-01,Site 09,Liberal professions,49,0,0
+2025-07-01,Site 09,Trades & retail,76,0,0
+2025-07-01,Site 09,Winegrowing,11,0,0
+2025-07-01,Site 10,Business creators,45,1,1
+2025-07-01,Site 10,Farming,126,1,1
+2025-07-01,Site 10,Liberal professions,56,1,0
+2025-07-01,Site 10,Trades & retail,105,0,0
+2025-07-01,Site 10,Winegrowing,25,0,1
+2025-07-01,Site 11,Business creators,51,1,1
+2025-07-01,Site 11,Farming,118,0,0
+2025-07-01,Site 11,Liberal professions,44,0,0
+2025-07-01,Site 11,Trades & retail,101,0,1
+2025-07-01,Site 11,Winegrowing,17,0,0
+2025-07-01,Site 12,Business creators,84,0,0
+2025-07-01,Site 12,Farming,208,2,0
+2025-07-01,Site 12,Liberal professions,71,0,0
+2025-07-01,Site 12,Trades & retail,141,0,0
+2025-07-01,Site 12,Winegrowing,18,0,0
+2025-07-01,Site 13,Business creators,54,0,0
+2025-07-01,Site 13,Farming,163,2,0
+2025-07-01,Site 13,Liberal professions,50,0,1
+2025-07-01,Site 13,Trades & retail,104,0,0
+2025-07-01,Site 13,Winegrowing,19,0,0
+2025-07-01,Site 14,Business creators,81,2,1
+2025-07-01,Site 14,Farming,179,0,2
+2025-07-01,Site 14,Liberal professions,65,0,0
+2025-07-01,Site 14,Trades & retail,120,0,0
+2025-07-01,Site 14,Winegrowing,11,0,0
+2025-07-01,Site 15,Business creators,65,1,0
+2025-07-01,Site 15,Farming,132,0,0
+2025-07-01,Site 15,Liberal professions,39,1,1
+2025-07-01,Site 15,Trades & retail,96,1,1
+2025-07-01,Site 15,Winegrowing,14,0,0
+2025-07-01,Site 16,Business creators,37,1,0
+2025-07-01,Site 16,Farming,85,0,0
+2025-07-01,Site 16,Liberal professions,30,0,0
+2025-07-01,Site 16,Trades & retail,95,0,0
+2025-07-01,Site 16,Winegrowing,43,0,0
+2025-07-01,Site 17,Business creators,57,0,0
+2025-07-01,Site 17,Farming,80,0,0
+2025-07-01,Site 17,Liberal professions,53,0,0
+2025-07-01,Site 17,Trades & retail,124,0,0
+2025-07-01,Site 17,Winegrowing,53,0,0
+2025-07-01,Site 18,Business creators,34,0,0
+2025-07-01,Site 18,Farming,71,0,0
+2025-07-01,Site 18,Liberal professions,24,1,0
+2025-07-01,Site 18,Trades & retail,68,0,1
+2025-07-01,Site 18,Winegrowing,32,0,0
+2025-07-01,Site 19,Business creators,75,0,1
+2025-07-01,Site 19,Farming,98,0,0
+2025-07-01,Site 19,Liberal professions,67,0,0
+2025-07-01,Site 19,Trades & retail,168,0,0
+2025-07-01,Site 19,Winegrowing,67,0,1
+2025-08-01,Site 01,Business creators,128,1,1
+2025-08-01,Site 01,Farming,267,0,0
+2025-08-01,Site 01,Liberal professions,118,1,1
+2025-08-01,Site 01,Trades & retail,239,1,1
+2025-08-01,Site 01,Winegrowing,159,0,0
+2025-08-01,Site 02,Business creators,50,0,1
+2025-08-01,Site 02,Farming,107,1,1
+2025-08-01,Site 02,Liberal professions,54,0,0
+2025-08-01,Site 02,Trades & retail,94,0,0
+2025-08-01,Site 02,Winegrowing,70,0,0
+2025-08-01,Site 03,Business creators,89,1,0
+2025-08-01,Site 03,Farming,136,1,0
+2025-08-01,Site 03,Liberal professions,67,0,1
+2025-08-01,Site 03,Trades & retail,107,1,0
+2025-08-01,Site 03,Winegrowing,92,0,0
+2025-08-01,Site 04,Business creators,69,1,0
+2025-08-01,Site 04,Farming,126,0,0
+2025-08-01,Site 04,Liberal professions,57,0,0
+2025-08-01,Site 04,Trades & retail,99,0,2
+2025-08-01,Site 04,Winegrowing,82,0,0
+2025-08-01,Site 05,Business creators,39,0,1
+2025-08-01,Site 05,Farming,56,0,1
+2025-08-01,Site 05,Liberal professions,27,0,0
+2025-08-01,Site 05,Trades & retail,58,0,0
+2025-08-01,Site 05,Winegrowing,55,1,0
+2025-08-01,Site 06,Business creators,84,2,0
+2025-08-01,Site 06,Farming,154,1,1
+2025-08-01,Site 06,Liberal professions,65,0,0
+2025-08-01,Site 06,Trades & retail,125,2,0
+2025-08-01,Site 06,Winegrowing,107,1,0
+2025-08-01,Site 07,Business creators,54,3,0
+2025-08-01,Site 07,Farming,171,1,1
+2025-08-01,Site 07,Liberal professions,71,0,0
+2025-08-01,Site 07,Trades & retail,117,0,0
+2025-08-01,Site 07,Winegrowing,26,1,0
+2025-08-01,Site 08,Business creators,72,1,1
+2025-08-01,Site 08,Farming,182,0,1
+2025-08-01,Site 08,Liberal professions,54,0,0
+2025-08-01,Site 08,Trades & retail,131,1,1
+2025-08-01,Site 08,Winegrowing,24,0,0
+2025-08-01,Site 09,Business creators,38,2,0
+2025-08-01,Site 09,Farming,95,0,0
+2025-08-01,Site 09,Liberal professions,50,1,0
+2025-08-01,Site 09,Trades & retail,76,0,0
+2025-08-01,Site 09,Winegrowing,11,0,0
+2025-08-01,Site 10,Business creators,47,2,0
+2025-08-01,Site 10,Farming,127,1,0
+2025-08-01,Site 10,Liberal professions,56,0,0
+2025-08-01,Site 10,Trades & retail,105,0,0
+2025-08-01,Site 10,Winegrowing,25,0,0
+2025-08-01,Site 11,Business creators,52,1,0
+2025-08-01,Site 11,Farming,117,0,1
+2025-08-01,Site 11,Liberal professions,44,0,0
+2025-08-01,Site 11,Trades & retail,101,0,0
+2025-08-01,Site 11,Winegrowing,17,0,0
+2025-08-01,Site 12,Business creators,83,0,1
+2025-08-01,Site 12,Farming,207,0,1
+2025-08-01,Site 12,Liberal professions,71,0,0
+2025-08-01,Site 12,Trades & retail,141,0,0
+2025-08-01,Site 12,Winegrowing,18,0,0
+2025-08-01,Site 13,Business creators,52,0,2
+2025-08-01,Site 13,Farming,163,0,0
+2025-08-01,Site 13,Liberal professions,50,0,0
+2025-08-01,Site 13,Trades & retail,103,0,1
+2025-08-01,Site 13,Winegrowing,19,0,0
+2025-08-01,Site 14,Business creators,81,0,0
+2025-08-01,Site 14,Farming,179,0,0
+2025-08-01,Site 14,Liberal professions,65,0,0
+2025-08-01,Site 14,Trades & retail,120,0,0
+2025-08-01,Site 14,Winegrowing,11,0,0
+2025-08-01,Site 15,Business creators,65,0,0
+2025-08-01,Site 15,Farming,133,1,0
+2025-08-01,Site 15,Liberal professions,39,0,0
+2025-08-01,Site 15,Trades & retail,96,0,0
+2025-08-01,Site 15,Winegrowing,14,0,0
+2025-08-01,Site 16,Business creators,37,0,0
+2025-08-01,Site 16,Farming,86,1,0
+2025-08-01,Site 16,Liberal professions,30,0,0
+2025-08-01,Site 16,Trades & retail,95,1,1
+2025-08-01,Site 16,Winegrowing,43,0,0
+2025-08-01,Site 17,Business creators,57,0,0
+2025-08-01,Site 17,Farming,80,0,0
+2025-08-01,Site 17,Liberal professions,53,0,0
+2025-08-01,Site 17,Trades & retail,124,0,0
+2025-08-01,Site 17,Winegrowing,53,0,0
+2025-08-01,Site 18,Business creators,33,0,1
+2025-08-01,Site 18,Farming,71,0,0
+2025-08-01,Site 18,Liberal professions,24,0,0
+2025-08-01,Site 18,Trades & retail,68,0,0
+2025-08-01,Site 18,Winegrowing,32,0,0
+2025-08-01,Site 19,Business creators,76,1,0
+2025-08-01,Site 19,Farming,99,1,0
+2025-08-01,Site 19,Liberal professions,68,2,1
+2025-08-01,Site 19,Trades & retail,168,0,0
+2025-08-01,Site 19,Winegrowing,67,0,0
+2025-09-01,Site 01,Business creators,128,1,1
+2025-09-01,Site 01,Farming,267,0,0
+2025-09-01,Site 01,Liberal professions,117,0,1
+2025-09-01,Site 01,Trades & retail,239,1,1
+2025-09-01,Site 01,Winegrowing,159,1,1
+2025-09-01,Site 02,Business creators,50,0,0
+2025-09-01,Site 02,Farming,107,0,0
+2025-09-01,Site 02,Liberal professions,54,0,0
+2025-09-01,Site 02,Trades & retail,94,0,0
+2025-09-01,Site 02,Winegrowing,70,0,0
+2025-09-01,Site 03,Business creators,89,1,1
+2025-09-01,Site 03,Farming,137,1,0
+2025-09-01,Site 03,Liberal professions,67,0,0
+2025-09-01,Site 03,Trades & retail,107,0,0
+2025-09-01,Site 03,Winegrowing,92,1,1
+2025-09-01,Site 04,Business creators,69,0,0
+2025-09-01,Site 04,Farming,126,0,0
+2025-09-01,Site 04,Liberal professions,57,0,0
+2025-09-01,Site 04,Trades & retail,98,0,1
+2025-09-01,Site 04,Winegrowing,82,0,0
+2025-09-01,Site 05,Business creators,38,1,2
+2025-09-01,Site 05,Farming,56,0,0
+2025-09-01,Site 05,Liberal professions,27,0,0
+2025-09-01,Site 05,Trades & retail,58,0,0
+2025-09-01,Site 05,Winegrowing,55,0,0
+2025-09-01,Site 06,Business creators,85,1,0
+2025-09-01,Site 06,Farming,154,0,0
+2025-09-01,Site 06,Liberal professions,65,0,0
+2025-09-01,Site 06,Trades & retail,125,0,0
+2025-09-01,Site 06,Winegrowing,107,0,0
+2025-09-01,Site 07,Business creators,55,2,1
+2025-09-01,Site 07,Farming,171,0,0
+2025-09-01,Site 07,Liberal professions,72,1,0
+2025-09-01,Site 07,Trades & retail,117,0,0
+2025-09-01,Site 07,Winegrowing,25,0,1
+2025-09-01,Site 08,Business creators,71,0,1
+2025-09-01,Site 08,Farming,182,0,0
+2025-09-01,Site 08,Liberal professions,54,0,0
+2025-09-01,Site 08,Trades & retail,131,0,0
+2025-09-01,Site 08,Winegrowing,24,0,0
+2025-09-01,Site 09,Business creators,39,1,0
+2025-09-01,Site 09,Farming,94,0,1
+2025-09-01,Site 09,Liberal professions,51,1,0
+2025-09-01,Site 09,Trades & retail,76,0,0
+2025-09-01,Site 09,Winegrowing,11,0,0
+2025-09-01,Site 10,Business creators,47,0,0
+2025-09-01,Site 10,Farming,128,1,0
+2025-09-01,Site 10,Liberal professions,56,0,0
+2025-09-01,Site 10,Trades & retail,105,0,0
+2025-09-01,Site 10,Winegrowing,25,0,0
+2025-09-01,Site 11,Business creators,52,0,0
+2025-09-01,Site 11,Farming,117,0,0
+2025-09-01,Site 11,Liberal professions,44,0,0
+2025-09-01,Site 11,Trades & retail,101,0,0
+2025-09-01,Site 11,Winegrowing,18,1,0
+2025-09-01,Site 12,Business creators,86,3,0
+2025-09-01,Site 12,Farming,207,0,0
+2025-09-01,Site 12,Liberal professions,70,0,1
+2025-09-01,Site 12,Trades & retail,142,2,1
+2025-09-01,Site 12,Winegrowing,18,0,0
+2025-09-01,Site 13,Business creators,53,1,0
+2025-09-01,Site 13,Farming,162,0,1
+2025-09-01,Site 13,Liberal professions,49,0,1
+2025-09-01,Site 13,Trades & retail,103,0,0
+2025-09-01,Site 13,Winegrowing,19,0,0
+2025-09-01,Site 14,Business creators,81,1,1
+2025-09-01,Site 14,Farming,179,0,0
+2025-09-01,Site 14,Liberal professions,65,0,0
+2025-09-01,Site 14,Trades & retail,118,0,2
+2025-09-01,Site 14,Winegrowing,11,0,0
+2025-09-01,Site 15,Business creators,65,0,0
+2025-09-01,Site 15,Farming,133,1,1
+2025-09-01,Site 15,Liberal professions,39,0,0
+2025-09-01,Site 15,Trades & retail,96,0,0
+2025-09-01,Site 15,Winegrowing,14,0,0
+2025-09-01,Site 16,Business creators,37,1,1
+2025-09-01,Site 16,Farming,86,0,0
+2025-09-01,Site 16,Liberal professions,31,1,0
+2025-09-01,Site 16,Trades & retail,96,1,0
+2025-09-01,Site 16,Winegrowing,43,0,0
+2025-09-01,Site 17,Business creators,58,2,1
+2025-09-01,Site 17,Farming,81,1,0
+2025-09-01,Site 17,Liberal professions,52,0,1
+2025-09-01,Site 17,Trades & retail,124,0,0
+2025-09-01,Site 17,Winegrowing,53,0,0
+2025-09-01,Site 18,Business creators,33,0,0
+2025-09-01,Site 18,Farming,71,0,0
+2025-09-01,Site 18,Liberal professions,24,0,0
+2025-09-01,Site 18,Trades & retail,69,1,0
+2025-09-01,Site 18,Winegrowing,32,0,0
+2025-09-01,Site 19,Business creators,77,1,0
+2025-09-01,Site 19,Farming,99,0,0
+2025-09-01,Site 19,Liberal professions,68,0,0
+2025-09-01,Site 19,Trades & retail,168,0,0
+2025-09-01,Site 19,Winegrowing,67,0,0
+2025-10-01,Site 01,Business creators,128,2,2
+2025-10-01,Site 01,Farming,265,1,3
+2025-10-01,Site 01,Liberal professions,118,1,0
+2025-10-01,Site 01,Trades & retail,237,0,2
+2025-10-01,Site 01,Winegrowing,157,0,2
+2025-10-01,Site 02,Business creators,51,1,0
+2025-10-01,Site 02,Farming,107,0,0
+2025-10-01,Site 02,Liberal professions,54,0,0
+2025-10-01,Site 02,Trades & retail,94,0,0
+2025-10-01,Site 02,Winegrowing,70,0,0
+2025-10-01,Site 03,Business creators,93,4,0
+2025-10-01,Site 03,Farming,137,0,0
+2025-10-01,Site 03,Liberal professions,66,0,1
+2025-10-01,Site 03,Trades & retail,107,0,0
+2025-10-01,Site 03,Winegrowing,92,0,0
+2025-10-01,Site 04,Business creators,71,2,0
+2025-10-01,Site 04,Farming,125,0,1
+2025-10-01,Site 04,Liberal professions,57,0,0
+2025-10-01,Site 04,Trades & retail,98,0,0
+2025-10-01,Site 04,Winegrowing,82,1,1
+2025-10-01,Site 05,Business creators,38,0,0
+2025-10-01,Site 05,Farming,56,0,0
+2025-10-01,Site 05,Liberal professions,27,0,0
+2025-10-01,Site 05,Trades & retail,58,0,0
+2025-10-01,Site 05,Winegrowing,55,0,0
+2025-10-01,Site 06,Business creators,86,2,1
+2025-10-01,Site 06,Farming,153,0,1
+2025-10-01,Site 06,Liberal professions,62,0,3
+2025-10-01,Site 06,Trades & retail,125,1,1
+2025-10-01,Site 06,Winegrowing,107,0,0
+2025-10-01,Site 07,Business creators,57,2,0
+2025-10-01,Site 07,Farming,170,0,1
+2025-10-01,Site 07,Liberal professions,73,1,0
+2025-10-01,Site 07,Trades & retail,117,0,0
+2025-10-01,Site 07,Winegrowing,25,0,0
+2025-10-01,Site 08,Business creators,71,0,0
+2025-10-01,Site 08,Farming,182,0,0
+2025-10-01,Site 08,Liberal professions,53,0,1
+2025-10-01,Site 08,Trades & retail,130,0,1
+2025-10-01,Site 08,Winegrowing,24,0,0
+2025-10-01,Site 09,Business creators,39,0,0
+2025-10-01,Site 09,Farming,94,0,0
+2025-10-01,Site 09,Liberal professions,50,0,1
+2025-10-01,Site 09,Trades & retail,76,0,0
+2025-10-01,Site 09,Winegrowing,11,0,0
+2025-10-01,Site 10,Business creators,46,0,1
+2025-10-01,Site 10,Farming,128,0,0
+2025-10-01,Site 10,Liberal professions,56,0,0
+2025-10-01,Site 10,Trades & retail,104,0,1
+2025-10-01,Site 10,Winegrowing,25,0,0
+2025-10-01,Site 11,Business creators,52,1,1
+2025-10-01,Site 11,Farming,119,3,1
+2025-10-01,Site 11,Liberal professions,44,0,0
+2025-10-01,Site 11,Trades & retail,100,0,1
+2025-10-01,Site 11,Winegrowing,18,0,0
+2025-10-01,Site 12,Business creators,86,0,0
+2025-10-01,Site 12,Farming,208,1,0
+2025-10-01,Site 12,Liberal professions,70,0,0
+2025-10-01,Site 12,Trades & retail,141,0,1
+2025-10-01,Site 12,Winegrowing,17,0,1
+2025-10-01,Site 13,Business creators,53,1,1
+2025-10-01,Site 13,Farming,161,0,1
+2025-10-01,Site 13,Liberal professions,48,0,1
+2025-10-01,Site 13,Trades & retail,103,0,0
+2025-10-01,Site 13,Winegrowing,19,0,0
+2025-10-01,Site 14,Business creators,82,1,0
+2025-10-01,Site 14,Farming,180,1,0
+2025-10-01,Site 14,Liberal professions,65,0,0
+2025-10-01,Site 14,Trades & retail,118,1,1
+2025-10-01,Site 14,Winegrowing,11,0,0
+2025-10-01,Site 15,Business creators,66,1,0
+2025-10-01,Site 15,Farming,132,1,2
+2025-10-01,Site 15,Liberal professions,39,1,1
+2025-10-01,Site 15,Trades & retail,96,0,0
+2025-10-01,Site 15,Winegrowing,14,0,0
+2025-10-01,Site 16,Business creators,37,1,1
+2025-10-01,Site 16,Farming,86,0,0
+2025-10-01,Site 16,Liberal professions,32,1,0
+2025-10-01,Site 16,Trades & retail,95,0,1
+2025-10-01,Site 16,Winegrowing,43,0,0
+2025-10-01,Site 17,Business creators,58,1,1
+2025-10-01,Site 17,Farming,80,0,1
+2025-10-01,Site 17,Liberal professions,52,0,0
+2025-10-01,Site 17,Trades & retail,124,0,0
+2025-10-01,Site 17,Winegrowing,53,0,0
+2025-10-01,Site 18,Business creators,33,0,0
+2025-10-01,Site 18,Farming,71,0,0
+2025-10-01,Site 18,Liberal professions,24,0,0
+2025-10-01,Site 18,Trades & retail,69,0,0
+2025-10-01,Site 18,Winegrowing,32,0,0
+2025-10-01,Site 19,Business creators,77,0,0
+2025-10-01,Site 19,Farming,100,1,0
+2025-10-01,Site 19,Liberal professions,69,1,0
+2025-10-01,Site 19,Trades & retail,169,1,0
+2025-10-01,Site 19,Winegrowing,67,0,0
+2025-11-01,Site 01,Business creators,129,1,0
+2025-11-01,Site 01,Farming,263,0,2
+2025-11-01,Site 01,Liberal professions,117,0,1
+2025-11-01,Site 01,Trades & retail,238,1,0
+2025-11-01,Site 01,Winegrowing,156,0,1
+2025-11-01,Site 02,Business creators,52,1,0
+2025-11-01,Site 02,Farming,106,0,1
+2025-11-01,Site 02,Liberal professions,54,0,0
+2025-11-01,Site 02,Trades & retail,92,0,2
+2025-11-01,Site 02,Winegrowing,69,0,1
+2025-11-01,Site 03,Business creators,95,2,0
+2025-11-01,Site 03,Farming,137,0,0
+2025-11-01,Site 03,Liberal professions,67,1,0
+2025-11-01,Site 03,Trades & retail,108,1,0
+2025-11-01,Site 03,Winegrowing,92,0,0
+2025-11-01,Site 04,Business creators,70,0,1
+2025-11-01,Site 04,Farming,124,0,1
+2025-11-01,Site 04,Liberal professions,58,1,0
+2025-11-01,Site 04,Trades & retail,99,2,1
+2025-11-01,Site 04,Winegrowing,82,0,0
+2025-11-01,Site 05,Business creators,37,0,1
+2025-11-01,Site 05,Farming,56,0,0
+2025-11-01,Site 05,Liberal professions,27,0,0
+2025-11-01,Site 05,Trades & retail,58,0,0
+2025-11-01,Site 05,Winegrowing,54,0,1
+2025-11-01,Site 06,Business creators,85,1,2
+2025-11-01,Site 06,Farming,152,0,1
+2025-11-01,Site 06,Liberal professions,63,1,0
+2025-11-01,Site 06,Trades & retail,124,0,1
+2025-11-01,Site 06,Winegrowing,106,0,1
+2025-11-01,Site 07,Business creators,57,1,1
+2025-11-01,Site 07,Farming,169,0,1
+2025-11-01,Site 07,Liberal professions,73,0,0
+2025-11-01,Site 07,Trades & retail,117,0,0
+2025-11-01,Site 07,Winegrowing,24,0,1
+2025-11-01,Site 08,Business creators,71,0,0
+2025-11-01,Site 08,Farming,181,0,1
+2025-11-01,Site 08,Liberal professions,53,0,0
+2025-11-01,Site 08,Trades & retail,129,0,1
+2025-11-01,Site 08,Winegrowing,24,0,0
+2025-11-01,Site 09,Business creators,39,0,0
+2025-11-01,Site 09,Farming,94,0,0
+2025-11-01,Site 09,Liberal professions,50,0,0
+2025-11-01,Site 09,Trades & retail,75,0,1
+2025-11-01,Site 09,Winegrowing,11,0,0
+2025-11-01,Site 10,Business creators,46,0,0
+2025-11-01,Site 10,Farming,127,0,1
+2025-11-01,Site 10,Liberal professions,56,0,0
+2025-11-01,Site 10,Trades & retail,104,0,0
+2025-11-01,Site 10,Winegrowing,25,0,0
+2025-11-01,Site 11,Business creators,50,0,2
+2025-11-01,Site 11,Farming,119,1,1
+2025-11-01,Site 11,Liberal professions,45,1,0
+2025-11-01,Site 11,Trades & retail,102,2,0
+2025-11-01,Site 11,Winegrowing,18,0,0
+2025-11-01,Site 12,Business creators,86,0,0
+2025-11-01,Site 12,Farming,208,1,1
+2025-11-01,Site 12,Liberal professions,68,0,2
+2025-11-01,Site 12,Trades & retail,141,0,0
+2025-11-01,Site 12,Winegrowing,17,0,0
+2025-11-01,Site 13,Business creators,53,0,0
+2025-11-01,Site 13,Farming,162,2,1
+2025-11-01,Site 13,Liberal professions,48,0,0
+2025-11-01,Site 13,Trades & retail,103,0,0
+2025-11-01,Site 13,Winegrowing,19,0,0
+2025-11-01,Site 14,Business creators,83,1,0
+2025-11-01,Site 14,Farming,181,1,0
+2025-11-01,Site 14,Liberal professions,64,0,1
+2025-11-01,Site 14,Trades & retail,118,0,0
+2025-11-01,Site 14,Winegrowing,11,0,0
+2025-11-01,Site 15,Business creators,67,1,0
+2025-11-01,Site 15,Farming,132,0,0
+2025-11-01,Site 15,Liberal professions,39,0,0
+2025-11-01,Site 15,Trades & retail,96,0,0
+2025-11-01,Site 15,Winegrowing,14,0,0
+2025-11-01,Site 16,Business creators,37,1,1
+2025-11-01,Site 16,Farming,86,0,0
+2025-11-01,Site 16,Liberal professions,32,0,0
+2025-11-01,Site 16,Trades & retail,95,0,0
+2025-11-01,Site 16,Winegrowing,43,0,0
+2025-11-01,Site 17,Business creators,59,1,0
+2025-11-01,Site 17,Farming,80,0,0
+2025-11-01,Site 17,Liberal professions,52,0,0
+2025-11-01,Site 17,Trades & retail,124,0,0
+2025-11-01,Site 17,Winegrowing,53,0,0
+2025-11-01,Site 18,Business creators,35,2,0
+2025-11-01,Site 18,Farming,71,0,0
+2025-11-01,Site 18,Liberal professions,25,1,0
+2025-11-01,Site 18,Trades & retail,69,0,0
+2025-11-01,Site 18,Winegrowing,33,1,0
+2025-11-01,Site 19,Business creators,77,0,0
+2025-11-01,Site 19,Farming,99,0,1
+2025-11-01,Site 19,Liberal professions,69,0,0
+2025-11-01,Site 19,Trades & retail,169,1,1
+2025-11-01,Site 19,Winegrowing,67,0,0
+2025-12-01,Site 01,Business creators,133,5,1
+2025-12-01,Site 01,Farming,261,0,2
+2025-12-01,Site 01,Liberal professions,117,0,0
+2025-12-01,Site 01,Trades & retail,238,0,0
+2025-12-01,Site 01,Winegrowing,157,1,0
+2025-12-01,Site 02,Business creators,52,0,0
+2025-12-01,Site 02,Farming,106,0,0
+2025-12-01,Site 02,Liberal professions,54,0,0
+2025-12-01,Site 02,Trades & retail,92,0,0
+2025-12-01,Site 02,Winegrowing,69,0,0
+2025-12-01,Site 03,Business creators,96,1,0
+2025-12-01,Site 03,Farming,137,0,0
+2025-12-01,Site 03,Liberal professions,67,0,0
+2025-12-01,Site 03,Trades & retail,107,0,1
+2025-12-01,Site 03,Winegrowing,92,0,0
+2025-12-01,Site 04,Business creators,71,1,0
+2025-12-01,Site 04,Farming,124,0,0
+2025-12-01,Site 04,Liberal professions,58,0,0
+2025-12-01,Site 04,Trades & retail,99,0,0
+2025-12-01,Site 04,Winegrowing,82,1,1
+2025-12-01,Site 05,Business creators,37,0,0
+2025-12-01,Site 05,Farming,56,0,0
+2025-12-01,Site 05,Liberal professions,27,0,0
+2025-12-01,Site 05,Trades & retail,59,1,0
+2025-12-01,Site 05,Winegrowing,54,0,0
+2025-12-01,Site 06,Business creators,88,4,1
+2025-12-01,Site 06,Farming,152,0,0
+2025-12-01,Site 06,Liberal professions,64,1,0
+2025-12-01,Site 06,Trades & retail,124,0,0
+2025-12-01,Site 06,Winegrowing,106,0,0
+2025-12-01,Site 07,Business creators,58,2,1
+2025-12-01,Site 07,Farming,168,0,1
+2025-12-01,Site 07,Liberal professions,73,0,0
+2025-12-01,Site 07,Trades & retail,118,1,0
+2025-12-01,Site 07,Winegrowing,24,0,0
+2025-12-01,Site 08,Business creators,71,1,1
+2025-12-01,Site 08,Farming,180,0,1
+2025-12-01,Site 08,Liberal professions,53,0,0
+2025-12-01,Site 08,Trades & retail,130,1,0
+2025-12-01,Site 08,Winegrowing,24,0,0
+2025-12-01,Site 09,Business creators,39,0,0
+2025-12-01,Site 09,Farming,93,0,1
+2025-12-01,Site 09,Liberal professions,50,0,0
+2025-12-01,Site 09,Trades & retail,73,0,2
+2025-12-01,Site 09,Winegrowing,11,0,0
+2025-12-01,Site 10,Business creators,43,0,3
+2025-12-01,Site 10,Farming,125,0,2
+2025-12-01,Site 10,Liberal professions,56,0,0
+2025-12-01,Site 10,Trades & retail,104,0,0
+2025-12-01,Site 10,Winegrowing,25,0,0
+2025-12-01,Site 11,Business creators,51,1,0
+2025-12-01,Site 11,Farming,119,1,1
+2025-12-01,Site 11,Liberal professions,46,1,0
+2025-12-01,Site 11,Trades & retail,102,0,0
+2025-12-01,Site 11,Winegrowing,18,0,0
+2025-12-01,Site 12,Business creators,87,1,0
+2025-12-01,Site 12,Farming,208,0,0
+2025-12-01,Site 12,Liberal professions,68,0,0
+2025-12-01,Site 12,Trades & retail,144,3,0
+2025-12-01,Site 12,Winegrowing,17,0,0
+2025-12-01,Site 13,Business creators,52,0,1
+2025-12-01,Site 13,Farming,162,1,1
+2025-12-01,Site 13,Liberal professions,47,0,1
+2025-12-01,Site 13,Trades & retail,103,0,0
+2025-12-01,Site 13,Winegrowing,19,0,0
+2025-12-01,Site 14,Business creators,85,2,0
+2025-12-01,Site 14,Farming,184,3,0
+2025-12-01,Site 14,Liberal professions,64,0,0
+2025-12-01,Site 14,Trades & retail,118,0,0
+2025-12-01,Site 14,Winegrowing,11,0,0
+2025-12-01,Site 15,Business creators,66,0,1
+2025-12-01,Site 15,Farming,132,1,1
+2025-12-01,Site 15,Liberal professions,39,0,0
+2025-12-01,Site 15,Trades & retail,95,0,1
+2025-12-01,Site 15,Winegrowing,14,0,0
+2025-12-01,Site 16,Business creators,37,0,0
+2025-12-01,Site 16,Farming,86,0,0
+2025-12-01,Site 16,Liberal professions,31,0,1
+2025-12-01,Site 16,Trades & retail,95,0,0
+2025-12-01,Site 16,Winegrowing,43,0,0
+2025-12-01,Site 17,Business creators,59,0,0
+2025-12-01,Site 17,Farming,80,1,1
+2025-12-01,Site 17,Liberal professions,52,0,0
+2025-12-01,Site 17,Trades & retail,124,0,0
+2025-12-01,Site 17,Winegrowing,53,0,0
+2025-12-01,Site 18,Business creators,34,0,1
+2025-12-01,Site 18,Farming,71,0,0
+2025-12-01,Site 18,Liberal professions,25,0,0
+2025-12-01,Site 18,Trades & retail,68,0,1
+2025-12-01,Site 18,Winegrowing,33,0,0
+2025-12-01,Site 19,Business creators,79,2,0
+2025-12-01,Site 19,Farming,98,0,1
+2025-12-01,Site 19,Liberal professions,69,0,0
+2025-12-01,Site 19,Trades & retail,169,0,0
+2025-12-01,Site 19,Winegrowing,67,0,0
+2026-01-01,Site 01,Business creators,137,4,0
+2026-01-01,Site 01,Farming,260,0,1
+2026-01-01,Site 01,Liberal professions,116,0,1
+2026-01-01,Site 01,Trades & retail,237,1,2
+2026-01-01,Site 01,Winegrowing,157,0,0
+2026-01-01,Site 02,Business creators,53,1,0
+2026-01-01,Site 02,Farming,106,0,0
+2026-01-01,Site 02,Liberal professions,55,1,0
+2026-01-01,Site 02,Trades & retail,92,0,0
+2026-01-01,Site 02,Winegrowing,69,0,0
+2026-01-01,Site 03,Business creators,98,2,0
+2026-01-01,Site 03,Farming,136,0,1
+2026-01-01,Site 03,Liberal professions,67,0,0
+2026-01-01,Site 03,Trades & retail,107,0,0
+2026-01-01,Site 03,Winegrowing,92,0,0
+2026-01-01,Site 04,Business creators,71,0,0
+2026-01-01,Site 04,Farming,124,0,0
+2026-01-01,Site 04,Liberal professions,58,0,0
+2026-01-01,Site 04,Trades & retail,99,0,0
+2026-01-01,Site 04,Winegrowing,80,0,2
+2026-01-01,Site 05,Business creators,37,1,1
+2026-01-01,Site 05,Farming,57,1,0
+2026-01-01,Site 05,Liberal professions,27,0,0
+2026-01-01,Site 05,Trades & retail,59,0,0
+2026-01-01,Site 05,Winegrowing,54,0,0
+2026-01-01,Site 06,Business creators,89,1,0
+2026-01-01,Site 06,Farming,151,0,1
+2026-01-01,Site 06,Liberal professions,63,0,1
+2026-01-01,Site 06,Trades & retail,124,0,0
+2026-01-01,Site 06,Winegrowing,106,0,0
+2026-01-01,Site 07,Business creators,58,1,1
+2026-01-01,Site 07,Farming,165,0,3
+2026-01-01,Site 07,Liberal professions,72,0,1
+2026-01-01,Site 07,Trades & retail,117,0,1
+2026-01-01,Site 07,Winegrowing,24,0,0
+2026-01-01,Site 08,Business creators,73,2,0
+2026-01-01,Site 08,Farming,180,0,0
+2026-01-01,Site 08,Liberal professions,53,0,0
+2026-01-01,Site 08,Trades & retail,132,2,0
+2026-01-01,Site 08,Winegrowing,24,0,0
+2026-01-01,Site 09,Business creators,39,0,0
+2026-01-01,Site 09,Farming,93,0,0
+2026-01-01,Site 09,Liberal professions,51,1,0
+2026-01-01,Site 09,Trades & retail,73,0,0
+2026-01-01,Site 09,Winegrowing,11,0,0
+2026-01-01,Site 10,Business creators,44,1,0
+2026-01-01,Site 10,Farming,124,0,1
+2026-01-01,Site 10,Liberal professions,57,1,0
+2026-01-01,Site 10,Trades & retail,103,0,1
+2026-01-01,Site 10,Winegrowing,25,0,0
+2026-01-01,Site 11,Business creators,50,0,1
+2026-01-01,Site 11,Farming,120,1,0
+2026-01-01,Site 11,Liberal professions,46,0,0
+2026-01-01,Site 11,Trades & retail,101,0,1
+2026-01-01,Site 11,Winegrowing,18,0,0
+2026-01-01,Site 12,Business creators,88,1,0
+2026-01-01,Site 12,Farming,206,0,2
+2026-01-01,Site 12,Liberal professions,67,0,1
+2026-01-01,Site 12,Trades & retail,144,0,0
+2026-01-01,Site 12,Winegrowing,16,0,1
+2026-01-01,Site 13,Business creators,52,0,0
+2026-01-01,Site 13,Farming,162,0,0
+2026-01-01,Site 13,Liberal professions,47,0,0
+2026-01-01,Site 13,Trades & retail,102,0,1
+2026-01-01,Site 13,Winegrowing,19,0,0
+2026-01-01,Site 14,Business creators,86,1,0
+2026-01-01,Site 14,Farming,185,1,0
+2026-01-01,Site 14,Liberal professions,64,0,0
+2026-01-01,Site 14,Trades & retail,118,1,1
+2026-01-01,Site 14,Winegrowing,11,0,0
+2026-01-01,Site 15,Business creators,66,0,0
+2026-01-01,Site 15,Farming,132,0,0
+2026-01-01,Site 15,Liberal professions,39,0,0
+2026-01-01,Site 15,Trades & retail,94,0,1
+2026-01-01,Site 15,Winegrowing,14,0,0
+2026-01-01,Site 16,Business creators,37,0,0
+2026-01-01,Site 16,Farming,86,0,0
+2026-01-01,Site 16,Liberal professions,31,0,0
+2026-01-01,Site 16,Trades & retail,96,1,0
+2026-01-01,Site 16,Winegrowing,43,0,0
+2026-01-01,Site 17,Business creators,59,0,0
+2026-01-01,Site 17,Farming,80,1,1
+2026-01-01,Site 17,Liberal professions,52,0,0
+2026-01-01,Site 17,Trades & retail,124,1,1
+2026-01-01,Site 17,Winegrowing,53,0,0
+2026-01-01,Site 18,Business creators,35,2,1
+2026-01-01,Site 18,Farming,71,0,0
+2026-01-01,Site 18,Liberal professions,25,0,0
+2026-01-01,Site 18,Trades & retail,68,0,0
+2026-01-01,Site 18,Winegrowing,32,0,1
+2026-01-01,Site 19,Business creators,78,0,1
+2026-01-01,Site 19,Farming,98,0,0
+2026-01-01,Site 19,Liberal professions,69,0,0
+2026-01-01,Site 19,Trades & retail,169,0,0
+2026-01-01,Site 19,Winegrowing,67,0,0
+2026-02-01,Site 01,Business creators,138,3,2
+2026-02-01,Site 01,Farming,259,0,1
+2026-02-01,Site 01,Liberal professions,116,0,0
+2026-02-01,Site 01,Trades & retail,236,0,1
+2026-02-01,Site 01,Winegrowing,156,0,1
+2026-02-01,Site 02,Business creators,53,1,1
+2026-02-01,Site 02,Farming,106,0,0
+2026-02-01,Site 02,Liberal professions,55,0,0
+2026-02-01,Site 02,Trades & retail,91,0,1
+2026-02-01,Site 02,Winegrowing,69,0,0
+2026-02-01,Site 03,Business creators,97,1,2
+2026-02-01,Site 03,Farming,137,1,0
+2026-02-01,Site 03,Liberal professions,67,0,0
+2026-02-01,Site 03,Trades & retail,108,1,0
+2026-02-01,Site 03,Winegrowing,92,0,0
+2026-02-01,Site 04,Business creators,71,0,0
+2026-02-01,Site 04,Farming,126,2,0
+2026-02-01,Site 04,Liberal professions,58,0,0
+2026-02-01,Site 04,Trades & retail,98,0,1
+2026-02-01,Site 04,Winegrowing,80,1,1
+2026-02-01,Site 05,Business creators,38,1,0
+2026-02-01,Site 05,Farming,57,0,0
+2026-02-01,Site 05,Liberal professions,27,0,0
+2026-02-01,Site 05,Trades & retail,59,0,0
+2026-02-01,Site 05,Winegrowing,53,0,1
+2026-02-01,Site 06,Business creators,90,1,0
+2026-02-01,Site 06,Farming,152,1,0
+2026-02-01,Site 06,Liberal professions,63,0,0
+2026-02-01,Site 06,Trades & retail,124,0,0
+2026-02-01,Site 06,Winegrowing,106,0,0
+2026-02-01,Site 07,Business creators,58,0,0
+2026-02-01,Site 07,Farming,164,0,1
+2026-02-01,Site 07,Liberal professions,72,0,0
+2026-02-01,Site 07,Trades & retail,118,1,0
+2026-02-01,Site 07,Winegrowing,24,0,0
+2026-02-01,Site 08,Business creators,73,1,1
+2026-02-01,Site 08,Farming,179,0,1
+2026-02-01,Site 08,Liberal professions,52,0,1
+2026-02-01,Site 08,Trades & retail,133,1,0
+2026-02-01,Site 08,Winegrowing,24,0,0
+2026-02-01,Site 09,Business creators,40,1,0
+2026-02-01,Site 09,Farming,93,0,0
+2026-02-01,Site 09,Liberal professions,51,0,0
+2026-02-01,Site 09,Trades & retail,72,0,1
+2026-02-01,Site 09,Winegrowing,11,0,0
+2026-02-01,Site 10,Business creators,45,1,0
+2026-02-01,Site 10,Farming,125,1,0
+2026-02-01,Site 10,Liberal professions,57,0,0
+2026-02-01,Site 10,Trades & retail,103,0,0
+2026-02-01,Site 10,Winegrowing,24,0,1
+2026-02-01,Site 11,Business creators,50,1,1
+2026-02-01,Site 11,Farming,120,0,0
+2026-02-01,Site 11,Liberal professions,46,0,0
+2026-02-01,Site 11,Trades & retail,102,1,0
+2026-02-01,Site 11,Winegrowing,18,0,0
+2026-02-01,Site 12,Business creators,87,0,1
+2026-02-01,Site 12,Farming,206,0,0
+2026-02-01,Site 12,Liberal professions,67,0,0
+2026-02-01,Site 12,Trades & retail,144,0,0
+2026-02-01,Site 12,Winegrowing,16,0,0
+2026-02-01,Site 13,Business creators,51,0,1
+2026-02-01,Site 13,Farming,162,0,0
+2026-02-01,Site 13,Liberal professions,48,1,0
+2026-02-01,Site 13,Trades & retail,102,0,0
+2026-02-01,Site 13,Winegrowing,19,0,0
+2026-02-01,Site 14,Business creators,87,2,1
+2026-02-01,Site 14,Farming,186,1,0
+2026-02-01,Site 14,Liberal professions,65,1,0
+2026-02-01,Site 14,Trades & retail,117,0,1
+2026-02-01,Site 14,Winegrowing,11,0,0
+2026-02-01,Site 15,Business creators,68,2,0
+2026-02-01,Site 15,Farming,132,1,1
+2026-02-01,Site 15,Liberal professions,40,1,0
+2026-02-01,Site 15,Trades & retail,94,1,1
+2026-02-01,Site 15,Winegrowing,14,0,0
+2026-02-01,Site 16,Business creators,39,2,0
+2026-02-01,Site 16,Farming,86,0,0
+2026-02-01,Site 16,Liberal professions,31,0,0
+2026-02-01,Site 16,Trades & retail,96,0,0
+2026-02-01,Site 16,Winegrowing,43,0,0
+2026-02-01,Site 17,Business creators,60,1,0
+2026-02-01,Site 17,Farming,80,0,0
+2026-02-01,Site 17,Liberal professions,52,0,0
+2026-02-01,Site 17,Trades & retail,124,0,0
+2026-02-01,Site 17,Winegrowing,53,0,0
+2026-02-01,Site 18,Business creators,35,0,0
+2026-02-01,Site 18,Farming,70,0,1
+2026-02-01,Site 18,Liberal professions,25,0,0
+2026-02-01,Site 18,Trades & retail,68,0,0
+2026-02-01,Site 18,Winegrowing,32,0,0
+2026-02-01,Site 19,Business creators,79,1,0
+2026-02-01,Site 19,Farming,98,0,0
+2026-02-01,Site 19,Liberal professions,69,0,0
+2026-02-01,Site 19,Trades & retail,169,0,0
+2026-02-01,Site 19,Winegrowing,67,0,0
+2026-03-01,Site 01,Business creators,139,2,1
+2026-03-01,Site 01,Farming,258,0,1
+2026-03-01,Site 01,Liberal professions,116,0,0
+2026-03-01,Site 01,Trades & retail,234,0,2
+2026-03-01,Site 01,Winegrowing,156,0,0
+2026-03-01,Site 02,Business creators,53,0,0
+2026-03-01,Site 02,Farming,106,0,0
+2026-03-01,Site 02,Liberal professions,55,0,0
+2026-03-01,Site 02,Trades & retail,90,0,1
+2026-03-01,Site 02,Winegrowing,69,0,0
+2026-03-01,Site 03,Business creators,97,0,0
+2026-03-01,Site 03,Farming,138,1,0
+2026-03-01,Site 03,Liberal professions,68,1,0
+2026-03-01,Site 03,Trades & retail,107,0,1
+2026-03-01,Site 03,Winegrowing,92,0,0
+2026-03-01,Site 04,Business creators,71,1,1
+2026-03-01,Site 04,Farming,126,0,0
+2026-03-01,Site 04,Liberal professions,57,0,1
+2026-03-01,Site 04,Trades & retail,98,0,0
+2026-03-01,Site 04,Winegrowing,80,0,0
+2026-03-01,Site 05,Business creators,38,0,0
+2026-03-01,Site 05,Farming,57,0,0
+2026-03-01,Site 05,Liberal professions,27,0,0
+2026-03-01,Site 05,Trades & retail,59,0,0
+2026-03-01,Site 05,Winegrowing,53,0,0
+2026-03-01,Site 06,Business creators,92,3,1
+2026-03-01,Site 06,Farming,150,0,2
+2026-03-01,Site 06,Liberal professions,62,0,1
+2026-03-01,Site 06,Trades & retail,123,0,1
+2026-03-01,Site 06,Winegrowing,106,0,0
+2026-03-01,Site 07,Business creators,59,1,0
+2026-03-01,Site 07,Farming,161,0,3
+2026-03-01,Site 07,Liberal professions,73,1,0
+2026-03-01,Site 07,Trades & retail,118,0,0
+2026-03-01,Site 07,Winegrowing,24,0,0
+2026-03-01,Site 08,Business creators,74,2,1
+2026-03-01,Site 08,Farming,180,1,0
+2026-03-01,Site 08,Liberal professions,52,0,0
+2026-03-01,Site 08,Trades & retail,132,1,2
+2026-03-01,Site 08,Winegrowing,24,0,0
+2026-03-01,Site 09,Business creators,41,1,0
+2026-03-01,Site 09,Farming,93,0,0
+2026-03-01,Site 09,Liberal professions,50,0,1
+2026-03-01,Site 09,Trades & retail,72,1,1
+2026-03-01,Site 09,Winegrowing,11,0,0
+2026-03-01,Site 10,Business creators,46,1,0
+2026-03-01,Site 10,Farming,127,2,0
+2026-03-01,Site 10,Liberal professions,56,0,1
+2026-03-01,Site 10,Trades & retail,103,0,0
+2026-03-01,Site 10,Winegrowing,24,0,0
+2026-03-01,Site 11,Business creators,50,0,0
+2026-03-01,Site 11,Farming,120,0,0
+2026-03-01,Site 11,Liberal professions,46,0,0
+2026-03-01,Site 11,Trades & retail,102,0,0
+2026-03-01,Site 11,Winegrowing,18,0,0
+2026-03-01,Site 12,Business creators,87,1,1
+2026-03-01,Site 12,Farming,206,0,0
+2026-03-01,Site 12,Liberal professions,67,0,0
+2026-03-01,Site 12,Trades & retail,144,0,0
+2026-03-01,Site 12,Winegrowing,16,0,0
+2026-03-01,Site 13,Business creators,51,0,0
+2026-03-01,Site 13,Farming,162,0,0
+2026-03-01,Site 13,Liberal professions,48,0,0
+2026-03-01,Site 13,Trades & retail,102,0,0
+2026-03-01,Site 13,Winegrowing,19,0,0
+2026-03-01,Site 14,Business creators,88,1,0
+2026-03-01,Site 14,Farming,187,1,0
+2026-03-01,Site 14,Liberal professions,65,0,0
+2026-03-01,Site 14,Trades & retail,118,1,0
+2026-03-01,Site 14,Winegrowing,11,0,0
+2026-03-01,Site 15,Business creators,69,1,0
+2026-03-01,Site 15,Farming,131,0,1
+2026-03-01,Site 15,Liberal professions,40,0,0
+2026-03-01,Site 15,Trades & retail,95,1,0
+2026-03-01,Site 15,Winegrowing,14,0,0
+2026-03-01,Site 16,Business creators,39,0,0
+2026-03-01,Site 16,Farming,87,1,0
+2026-03-01,Site 16,Liberal professions,32,1,0
+2026-03-01,Site 16,Trades & retail,97,1,0
+2026-03-01,Site 16,Winegrowing,43,0,0
+2026-03-01,Site 17,Business creators,62,2,0
+2026-03-01,Site 17,Farming,80,0,0
+2026-03-01,Site 17,Liberal professions,52,0,0
+2026-03-01,Site 17,Trades & retail,123,0,1
+2026-03-01,Site 17,Winegrowing,53,0,0
+2026-03-01,Site 18,Business creators,37,2,0
+2026-03-01,Site 18,Farming,70,0,0
+2026-03-01,Site 18,Liberal professions,25,0,0
+2026-03-01,Site 18,Trades & retail,68,0,0
+2026-03-01,Site 18,Winegrowing,32,0,0
+2026-03-01,Site 19,Business creators,81,2,0
+2026-03-01,Site 19,Farming,98,0,0
+2026-03-01,Site 19,Liberal professions,70,1,0
+2026-03-01,Site 19,Trades & retail,169,0,0
+2026-03-01,Site 19,Winegrowing,68,1,0
+2026-04-01,Site 01,Business creators,140,3,2
+2026-04-01,Site 01,Farming,258,0,0
+2026-04-01,Site 01,Liberal professions,116,0,0
+2026-04-01,Site 01,Trades & retail,234,0,0
+2026-04-01,Site 01,Winegrowing,156,0,0
+2026-04-01,Site 02,Business creators,54,1,0
+2026-04-01,Site 02,Farming,106,0,0
+2026-04-01,Site 02,Liberal professions,56,1,0
+2026-04-01,Site 02,Trades & retail,90,0,0
+2026-04-01,Site 02,Winegrowing,69,0,0
+2026-04-01,Site 03,Business creators,96,2,3
+2026-04-01,Site 03,Farming,139,1,0
+2026-04-01,Site 03,Liberal professions,68,0,0
+2026-04-01,Site 03,Trades & retail,107,0,0
+2026-04-01,Site 03,Winegrowing,92,0,0
+2026-04-01,Site 04,Business creators,72,1,0
+2026-04-01,Site 04,Farming,126,0,0
+2026-04-01,Site 04,Liberal professions,57,0,0
+2026-04-01,Site 04,Trades & retail,98,0,0
+2026-04-01,Site 04,Winegrowing,81,1,0
+2026-04-01,Site 05,Business creators,38,0,0
+2026-04-01,Site 05,Farming,57,0,0
+2026-04-01,Site 05,Liberal professions,27,0,0
+2026-04-01,Site 05,Trades & retail,59,0,0
+2026-04-01,Site 05,Winegrowing,53,0,0
+2026-04-01,Site 06,Business creators,89,0,3
+2026-04-01,Site 06,Farming,148,0,2
+2026-04-01,Site 06,Liberal professions,61,0,1
+2026-04-01,Site 06,Trades & retail,124,1,0
+2026-04-01,Site 06,Winegrowing,106,0,0
+2026-04-01,Site 07,Business creators,59,1,1
+2026-04-01,Site 07,Farming,162,1,0
+2026-04-01,Site 07,Liberal professions,74,1,0
+2026-04-01,Site 07,Trades & retail,118,0,0
+2026-04-01,Site 07,Winegrowing,24,0,0
+2026-04-01,Site 08,Business creators,76,2,0
+2026-04-01,Site 08,Farming,180,0,0
+2026-04-01,Site 08,Liberal professions,52,0,0
+2026-04-01,Site 08,Trades & retail,131,0,1
+2026-04-01,Site 08,Winegrowing,24,0,0
+2026-04-01,Site 09,Business creators,42,1,0
+2026-04-01,Site 09,Farming,90,0,3
+2026-04-01,Site 09,Liberal professions,50,0,0
+2026-04-01,Site 09,Trades & retail,72,0,0
+2026-04-01,Site 09,Winegrowing,11,0,0
+2026-04-01,Site 10,Business creators,46,0,0
+2026-04-01,Site 10,Farming,127,0,0
+2026-04-01,Site 10,Liberal professions,56,0,0
+2026-04-01,Site 10,Trades & retail,103,0,0
+2026-04-01,Site 10,Winegrowing,23,0,1
+2026-04-01,Site 11,Business creators,52,2,0
+2026-04-01,Site 11,Farming,120,0,0
+2026-04-01,Site 11,Liberal professions,46,0,0
+2026-04-01,Site 11,Trades & retail,102,0,0
+2026-04-01,Site 11,Winegrowing,18,0,0
+2026-04-01,Site 12,Business creators,88,1,0
+2026-04-01,Site 12,Farming,207,1,0
+2026-04-01,Site 12,Liberal professions,67,0,0
+2026-04-01,Site 12,Trades & retail,143,0,1
+2026-04-01,Site 12,Winegrowing,16,0,0
+2026-04-01,Site 13,Business creators,52,1,0
+2026-04-01,Site 13,Farming,161,0,1
+2026-04-01,Site 13,Liberal professions,49,1,0
+2026-04-01,Site 13,Trades & retail,101,0,1
+2026-04-01,Site 13,Winegrowing,19,0,0
+2026-04-01,Site 14,Business creators,86,0,2
+2026-04-01,Site 14,Farming,188,1,0
+2026-04-01,Site 14,Liberal professions,65,0,0
+2026-04-01,Site 14,Trades & retail,118,0,0
+2026-04-01,Site 14,Winegrowing,11,0,0
+2026-04-01,Site 15,Business creators,69,0,0
+2026-04-01,Site 15,Farming,130,0,1
+2026-04-01,Site 15,Liberal professions,40,0,0
+2026-04-01,Site 15,Trades & retail,94,0,1
+2026-04-01,Site 15,Winegrowing,14,0,0
+2026-04-01,Site 16,Business creators,40,1,0
+2026-04-01,Site 16,Farming,86,0,1
+2026-04-01,Site 16,Liberal professions,32,0,0
+2026-04-01,Site 16,Trades & retail,98,1,0
+2026-04-01,Site 16,Winegrowing,43,0,0
+2026-04-01,Site 17,Business creators,63,1,0
+2026-04-01,Site 17,Farming,80,0,0
+2026-04-01,Site 17,Liberal professions,52,0,0
+2026-04-01,Site 17,Trades & retail,121,0,2
+2026-04-01,Site 17,Winegrowing,53,0,0
+2026-04-01,Site 18,Business creators,38,1,0
+2026-04-01,Site 18,Farming,70,0,0
+2026-04-01,Site 18,Liberal professions,26,1,0
+2026-04-01,Site 18,Trades & retail,68,0,0
+2026-04-01,Site 18,Winegrowing,32,0,0
+2026-04-01,Site 19,Business creators,81,1,1
+2026-04-01,Site 19,Farming,98,0,0
+2026-04-01,Site 19,Liberal professions,71,1,0
+2026-04-01,Site 19,Trades & retail,166,0,3
+2026-04-01,Site 19,Winegrowing,68,0,0
+2026-05-01,Site 01,Business creators,142,2,0
+2026-05-01,Site 01,Farming,259,1,0
+2026-05-01,Site 01,Liberal professions,116,0,0
+2026-05-01,Site 01,Trades & retail,235,1,0
+2026-05-01,Site 01,Winegrowing,156,0,0
+2026-05-01,Site 02,Business creators,56,3,1
+2026-05-01,Site 02,Farming,106,0,0
+2026-05-01,Site 02,Liberal professions,56,0,0
+2026-05-01,Site 02,Trades & retail,90,0,0
+2026-05-01,Site 02,Winegrowing,69,0,0
+2026-05-01,Site 03,Business creators,98,3,1
+2026-05-01,Site 03,Farming,138,0,1
+2026-05-01,Site 03,Liberal professions,67,0,1
+2026-05-01,Site 03,Trades & retail,106,0,1
+2026-05-01,Site 03,Winegrowing,93,1,0
+2026-05-01,Site 04,Business creators,71,0,1
+2026-05-01,Site 04,Farming,126,0,0
+2026-05-01,Site 04,Liberal professions,57,0,0
+2026-05-01,Site 04,Trades & retail,100,2,0
+2026-05-01,Site 04,Winegrowing,81,0,0
+2026-05-01,Site 05,Business creators,38,0,0
+2026-05-01,Site 05,Farming,57,0,0
+2026-05-01,Site 05,Liberal professions,27,0,0
+2026-05-01,Site 05,Trades & retail,59,0,0
+2026-05-01,Site 05,Winegrowing,53,0,0
+2026-05-01,Site 06,Business creators,89,0,0
+2026-05-01,Site 06,Farming,148,0,0
+2026-05-01,Site 06,Liberal professions,61,0,0
+2026-05-01,Site 06,Trades & retail,125,1,0
+2026-05-01,Site 06,Winegrowing,106,0,0
+2026-05-01,Site 07,Business creators,59,0,0
+2026-05-01,Site 07,Farming,162,1,1
+2026-05-01,Site 07,Liberal professions,74,0,0
+2026-05-01,Site 07,Trades & retail,117,0,1
+2026-05-01,Site 07,Winegrowing,24,0,0
+2026-05-01,Site 08,Business creators,79,3,0
+2026-05-01,Site 08,Farming,180,0,0
+2026-05-01,Site 08,Liberal professions,52,0,0
+2026-05-01,Site 08,Trades & retail,130,0,1
+2026-05-01,Site 08,Winegrowing,24,0,0
+2026-05-01,Site 09,Business creators,43,1,0
+2026-05-01,Site 09,Farming,89,0,1
+2026-05-01,Site 09,Liberal professions,50,0,0
+2026-05-01,Site 09,Trades & retail,71,0,1
+2026-05-01,Site 09,Winegrowing,12,1,0
+2026-05-01,Site 10,Business creators,45,0,1
+2026-05-01,Site 10,Farming,127,1,1
+2026-05-01,Site 10,Liberal professions,57,1,0
+2026-05-01,Site 10,Trades & retail,103,0,0
+2026-05-01,Site 10,Winegrowing,23,0,0
+2026-05-01,Site 11,Business creators,52,0,0
+2026-05-01,Site 11,Farming,120,0,0
+2026-05-01,Site 11,Liberal professions,46,0,0
+2026-05-01,Site 11,Trades & retail,102,0,0
+2026-05-01,Site 11,Winegrowing,18,0,0
+2026-05-01,Site 12,Business creators,89,1,0
+2026-05-01,Site 12,Farming,206,0,1
+2026-05-01,Site 12,Liberal professions,67,0,0
+2026-05-01,Site 12,Trades & retail,143,0,0
+2026-05-01,Site 12,Winegrowing,16,0,0
+2026-05-01,Site 13,Business creators,52,0,0
+2026-05-01,Site 13,Farming,161,0,0
+2026-05-01,Site 13,Liberal professions,49,0,0
+2026-05-01,Site 13,Trades & retail,101,1,1
+2026-05-01,Site 13,Winegrowing,19,0,0
+2026-05-01,Site 14,Business creators,89,3,0
+2026-05-01,Site 14,Farming,188,0,0
+2026-05-01,Site 14,Liberal professions,65,0,0
+2026-05-01,Site 14,Trades & retail,118,0,0
+2026-05-01,Site 14,Winegrowing,11,0,0
+2026-05-01,Site 15,Business creators,70,2,1
+2026-05-01,Site 15,Farming,130,0,0
+2026-05-01,Site 15,Liberal professions,41,1,0
+2026-05-01,Site 15,Trades & retail,92,0,2
+2026-05-01,Site 15,Winegrowing,14,0,0
+2026-05-01,Site 16,Business creators,39,0,1
+2026-05-01,Site 16,Farming,85,0,1
+2026-05-01,Site 16,Liberal professions,32,0,0
+2026-05-01,Site 16,Trades & retail,97,0,1
+2026-05-01,Site 16,Winegrowing,42,0,1
+2026-05-01,Site 17,Business creators,63,1,1
+2026-05-01,Site 17,Farming,80,0,0
+2026-05-01,Site 17,Liberal professions,52,0,0
+2026-05-01,Site 17,Trades & retail,119,0,2
+2026-05-01,Site 17,Winegrowing,52,0,1
+2026-05-01,Site 18,Business creators,40,3,1
+2026-05-01,Site 18,Farming,70,1,1
+2026-05-01,Site 18,Liberal professions,26,0,0
+2026-05-01,Site 18,Trades & retail,68,0,0
+2026-05-01,Site 18,Winegrowing,32,0,0
+2026-05-01,Site 19,Business creators,81,1,1
+2026-05-01,Site 19,Farming,98,0,0
+2026-05-01,Site 19,Liberal professions,71,0,0
+2026-05-01,Site 19,Trades & retail,165,0,1
+2026-05-01,Site 19,Winegrowing,68,0,0
+2026-06-01,Site 01,Business creators,142,1,1
+2026-06-01,Site 01,Farming,259,1,1
+2026-06-01,Site 01,Liberal professions,116,0,0
+2026-06-01,Site 01,Trades & retail,236,1,0
+2026-06-01,Site 01,Winegrowing,158,2,0
+2026-06-01,Site 02,Business creators,56,1,1
+2026-06-01,Site 02,Farming,106,0,0
+2026-06-01,Site 02,Liberal professions,56,0,0
+2026-06-01,Site 02,Trades & retail,92,2,0
+2026-06-01,Site 02,Winegrowing,70,1,0
+2026-06-01,Site 03,Business creators,102,4,0
+2026-06-01,Site 03,Farming,137,0,1
+2026-06-01,Site 03,Liberal professions,67,0,0
+2026-06-01,Site 03,Trades & retail,105,0,1
+2026-06-01,Site 03,Winegrowing,93,0,0
+2026-06-01,Site 04,Business creators,72,1,0
+2026-06-01,Site 04,Farming,126,0,0
+2026-06-01,Site 04,Liberal professions,57,0,0
+2026-06-01,Site 04,Trades & retail,99,0,1
+2026-06-01,Site 04,Winegrowing,81,0,0
+2026-06-01,Site 05,Business creators,38,0,0
+2026-06-01,Site 05,Farming,57,0,0
+2026-06-01,Site 05,Liberal professions,27,0,0
+2026-06-01,Site 05,Trades & retail,58,0,1
+2026-06-01,Site 05,Winegrowing,53,0,0
+2026-06-01,Site 06,Business creators,92,3,0
+2026-06-01,Site 06,Farming,147,1,2
+2026-06-01,Site 06,Liberal professions,61,0,0
+2026-06-01,Site 06,Trades & retail,124,0,1
+2026-06-01,Site 06,Winegrowing,106,0,0
+2026-06-01,Site 07,Business creators,60,2,1
+2026-06-01,Site 07,Farming,164,2,0
+2026-06-01,Site 07,Liberal professions,74,0,0
+2026-06-01,Site 07,Trades & retail,116,0,1
+2026-06-01,Site 07,Winegrowing,24,0,0
+2026-06-01,Site 08,Business creators,79,0,0
+2026-06-01,Site 08,Farming,181,1,0
+2026-06-01,Site 08,Liberal professions,53,1,0
+2026-06-01,Site 08,Trades & retail,130,0,0
+2026-06-01,Site 08,Winegrowing,24,0,0
+2026-06-01,Site 09,Business creators,41,0,2
+2026-06-01,Site 09,Farming,89,0,0
+2026-06-01,Site 09,Liberal professions,49,0,1
+2026-06-01,Site 09,Trades & retail,72,1,0
+2026-06-01,Site 09,Winegrowing,12,0,0
+2026-06-01,Site 10,Business creators,46,1,0
+2026-06-01,Site 10,Farming,127,0,0
+2026-06-01,Site 10,Liberal professions,57,0,0
+2026-06-01,Site 10,Trades & retail,103,0,0
+2026-06-01,Site 10,Winegrowing,23,0,0
+2026-06-01,Site 11,Business creators,53,1,0
+2026-06-01,Site 11,Farming,120,0,0
+2026-06-01,Site 11,Liberal professions,46,0,0
+2026-06-01,Site 11,Trades & retail,102,0,0
+2026-06-01,Site 11,Winegrowing,18,0,0
+2026-06-01,Site 12,Business creators,90,1,0
+2026-06-01,Site 12,Farming,206,1,1
+2026-06-01,Site 12,Liberal professions,66,0,1
+2026-06-01,Site 12,Trades & retail,142,0,1
+2026-06-01,Site 12,Winegrowing,16,0,0
+2026-06-01,Site 13,Business creators,52,0,0
+2026-06-01,Site 13,Farming,163,2,0
+2026-06-01,Site 13,Liberal professions,49,0,0
+2026-06-01,Site 13,Trades & retail,101,0,0
+2026-06-01,Site 13,Winegrowing,19,0,0
+2026-06-01,Site 14,Business creators,89,1,1
+2026-06-01,Site 14,Farming,188,0,0
+2026-06-01,Site 14,Liberal professions,65,0,0
+2026-06-01,Site 14,Trades & retail,118,0,0
+2026-06-01,Site 14,Winegrowing,11,0,0
+2026-06-01,Site 15,Business creators,71,1,0
+2026-06-01,Site 15,Farming,130,0,0
+2026-06-01,Site 15,Liberal professions,41,0,0
+2026-06-01,Site 15,Trades & retail,92,0,0
+2026-06-01,Site 15,Winegrowing,14,0,0
+2026-06-01,Site 16,Business creators,39,0,0
+2026-06-01,Site 16,Farming,84,0,1
+2026-06-01,Site 16,Liberal professions,32,0,0
+2026-06-01,Site 16,Trades & retail,96,0,1
+2026-06-01,Site 16,Winegrowing,42,0,0
+2026-06-01,Site 17,Business creators,63,0,0
+2026-06-01,Site 17,Farming,80,0,0
+2026-06-01,Site 17,Liberal professions,51,0,1
+2026-06-01,Site 17,Trades & retail,118,0,1
+2026-06-01,Site 17,Winegrowing,52,0,0
+2026-06-01,Site 18,Business creators,39,0,1
+2026-06-01,Site 18,Farming,70,0,0
+2026-06-01,Site 18,Liberal professions,26,0,0
+2026-06-01,Site 18,Trades & retail,68,0,0
+2026-06-01,Site 18,Winegrowing,32,0,0
+2026-06-01,Site 19,Business creators,81,0,0
+2026-06-01,Site 19,Farming,98,0,0
+2026-06-01,Site 19,Liberal professions,69,0,2
+2026-06-01,Site 19,Trades & retail,165,1,1
+2026-06-01,Site 19,Winegrowing,68,0,0
+2026-07-01,Site 01,Business creators,143,2,1
+2026-07-01,Site 01,Farming,259,0,0
+2026-07-01,Site 01,Liberal professions,114,0,2
+2026-07-01,Site 01,Trades & retail,235,0,1
+2026-07-01,Site 01,Winegrowing,157,0,1
+2026-07-01,Site 02,Business creators,58,2,0
+2026-07-01,Site 02,Farming,107,2,1
+2026-07-01,Site 02,Liberal professions,56,0,0
+2026-07-01,Site 02,Trades & retail,92,0,0
+2026-07-01,Site 02,Winegrowing,70,0,0
+2026-07-01,Site 03,Business creators,102,0,0
+2026-07-01,Site 03,Farming,136,0,1
+2026-07-01,Site 03,Liberal professions,68,1,0
+2026-07-01,Site 03,Trades & retail,104,0,1
+2026-07-01,Site 03,Winegrowing,92,0,1
+2026-07-01,Site 04,Business creators,74,2,0
+2026-07-01,Site 04,Farming,125,0,1
+2026-07-01,Site 04,Liberal professions,57,0,0
+2026-07-01,Site 04,Trades & retail,98,0,1
+2026-07-01,Site 04,Winegrowing,81,0,0
+2026-07-01,Site 05,Business creators,39,1,0
+2026-07-01,Site 05,Farming,56,0,1
+2026-07-01,Site 05,Liberal professions,26,0,1
+2026-07-01,Site 05,Trades & retail,58,1,1
+2026-07-01,Site 05,Winegrowing,52,0,1
+2026-07-01,Site 06,Business creators,95,3,0
+2026-07-01,Site 06,Farming,146,0,1
+2026-07-01,Site 06,Liberal professions,61,0,0
+2026-07-01,Site 06,Trades & retail,124,0,0
+2026-07-01,Site 06,Winegrowing,106,0,0
+2026-07-01,Site 07,Business creators,60,1,1
+2026-07-01,Site 07,Farming,164,1,1
+2026-07-01,Site 07,Liberal professions,73,0,1
+2026-07-01,Site 07,Trades & retail,117,1,0
+2026-07-01,Site 07,Winegrowing,24,0,0
+2026-07-01,Site 08,Business creators,80,1,0
+2026-07-01,Site 08,Farming,181,0,0
+2026-07-01,Site 08,Liberal professions,54,1,0
+2026-07-01,Site 08,Trades & retail,131,1,0
+2026-07-01,Site 08,Winegrowing,24,0,0
+2026-07-01,Site 09,Business creators,41,0,0
+2026-07-01,Site 09,Farming,89,0,0
+2026-07-01,Site 09,Liberal professions,49,0,0
+2026-07-01,Site 09,Trades & retail,72,0,0
+2026-07-01,Site 09,Winegrowing,11,0,1
+2026-07-01,Site 10,Business creators,46,0,0
+2026-07-01,Site 10,Farming,127,0,0
+2026-07-01,Site 10,Liberal professions,57,0,0
+2026-07-01,Site 10,Trades & retail,101,0,2
+2026-07-01,Site 10,Winegrowing,23,0,0
+2026-07-01,Site 11,Business creators,53,0,0
+2026-07-01,Site 11,Farming,119,0,1
+2026-07-01,Site 11,Liberal professions,46,0,0
+2026-07-01,Site 11,Trades & retail,101,0,1
+2026-07-01,Site 11,Winegrowing,18,0,0
+2026-07-01,Site 12,Business creators,91,1,0
+2026-07-01,Site 12,Farming,205,0,1
+2026-07-01,Site 12,Liberal professions,66,0,0
+2026-07-01,Site 12,Trades & retail,141,0,1
+2026-07-01,Site 12,Winegrowing,16,0,0
+2026-07-01,Site 13,Business creators,50,0,2
+2026-07-01,Site 13,Farming,162,0,1
+2026-07-01,Site 13,Liberal professions,51,2,0
+2026-07-01,Site 13,Trades & retail,101,0,0
+2026-07-01,Site 13,Winegrowing,18,0,1
+2026-07-01,Site 14,Business creators,90,1,0
+2026-07-01,Site 14,Farming,189,1,0
+2026-07-01,Site 14,Liberal professions,66,1,0
+2026-07-01,Site 14,Trades & retail,118,0,0
+2026-07-01,Site 14,Winegrowing,11,0,0
+2026-07-01,Site 15,Business creators,72,1,0
+2026-07-01,Site 15,Farming,131,1,0
+2026-07-01,Site 15,Liberal professions,40,0,1
+2026-07-01,Site 15,Trades & retail,92,0,0
+2026-07-01,Site 15,Winegrowing,14,0,0
+2026-07-01,Site 16,Business creators,41,2,0
+2026-07-01,Site 16,Farming,84,0,0
+2026-07-01,Site 16,Liberal professions,32,0,0
+2026-07-01,Site 16,Trades & retail,96,0,0
+2026-07-01,Site 16,Winegrowing,43,1,0
+2026-07-01,Site 17,Business creators,63,0,0
+2026-07-01,Site 17,Farming,81,1,0
+2026-07-01,Site 17,Liberal professions,51,0,0
+2026-07-01,Site 17,Trades & retail,118,0,0
+2026-07-01,Site 17,Winegrowing,53,1,0
+2026-07-01,Site 18,Business creators,41,2,0
+2026-07-01,Site 18,Farming,70,0,0
+2026-07-01,Site 18,Liberal professions,26,0,0
+2026-07-01,Site 18,Trades & retail,67,0,1
+2026-07-01,Site 18,Winegrowing,32,0,0
+2026-07-01,Site 19,Business creators,82,1,0
+2026-07-01,Site 19,Farming,97,0,1
+2026-07-01,Site 19,Liberal professions,69,0,0
+2026-07-01,Site 19,Trades & retail,165,0,0
+2026-07-01,Site 19,Winegrowing,67,0,1
+2026-08-01,Site 01,Business creators,145,2,0
+2026-08-01,Site 01,Farming,261,2,0
+2026-08-01,Site 01,Liberal professions,114,0,0
+2026-08-01,Site 01,Trades & retail,233,0,2
+2026-08-01,Site 01,Winegrowing,157,0,0
+2026-08-01,Site 02,Business creators,58,0,0
+2026-08-01,Site 02,Farming,107,1,1
+2026-08-01,Site 02,Liberal professions,56,0,0
+2026-08-01,Site 02,Trades & retail,92,0,0
+2026-08-01,Site 02,Winegrowing,70,0,0
+2026-08-01,Site 03,Business creators,102,1,1
+2026-08-01,Site 03,Farming,136,0,0
+2026-08-01,Site 03,Liberal professions,67,0,1
+2026-08-01,Site 03,Trades & retail,104,0,0
+2026-08-01,Site 03,Winegrowing,91,0,1
+2026-08-01,Site 04,Business creators,74,1,1
+2026-08-01,Site 04,Farming,127,3,1
+2026-08-01,Site 04,Liberal professions,56,0,1
+2026-08-01,Site 04,Trades & retail,97,0,1
+2026-08-01,Site 04,Winegrowing,81,0,0
+2026-08-01,Site 05,Business creators,40,1,0
+2026-08-01,Site 05,Farming,56,0,0
+2026-08-01,Site 05,Liberal professions,26,0,0
+2026-08-01,Site 05,Trades & retail,58,0,0
+2026-08-01,Site 05,Winegrowing,53,1,0
+2026-08-01,Site 06,Business creators,95,0,0
+2026-08-01,Site 06,Farming,144,0,2
+2026-08-01,Site 06,Liberal professions,61,0,0
+2026-08-01,Site 06,Trades & retail,125,1,0
+2026-08-01,Site 06,Winegrowing,106,0,0
+2026-08-01,Site 07,Business creators,61,2,1
+2026-08-01,Site 07,Farming,164,0,0
+2026-08-01,Site 07,Liberal professions,73,0,0
+2026-08-01,Site 07,Trades & retail,117,0,0
+2026-08-01,Site 07,Winegrowing,24,0,0
+2026-08-01,Site 08,Business creators,80,1,1
+2026-08-01,Site 08,Farming,180,0,1
+2026-08-01,Site 08,Liberal professions,54,0,0
+2026-08-01,Site 08,Trades & retail,131,0,0
+2026-08-01,Site 08,Winegrowing,24,0,0
+2026-08-01,Site 09,Business creators,41,0,0
+2026-08-01,Site 09,Farming,89,0,0
+2026-08-01,Site 09,Liberal professions,49,0,0
+2026-08-01,Site 09,Trades & retail,72,0,0
+2026-08-01,Site 09,Winegrowing,11,0,0
+2026-08-01,Site 10,Business creators,47,1,0
+2026-08-01,Site 10,Farming,127,1,1
+2026-08-01,Site 10,Liberal professions,57,0,0
+2026-08-01,Site 10,Trades & retail,100,0,1
+2026-08-01,Site 10,Winegrowing,22,0,1
+2026-08-01,Site 11,Business creators,54,1,0
+2026-08-01,Site 11,Farming,119,0,0
+2026-08-01,Site 11,Liberal professions,46,0,0
+2026-08-01,Site 11,Trades & retail,101,0,0
+2026-08-01,Site 11,Winegrowing,18,0,0
+2026-08-01,Site 12,Business creators,92,1,0
+2026-08-01,Site 12,Farming,203,0,2
+2026-08-01,Site 12,Liberal professions,65,0,1
+2026-08-01,Site 12,Trades & retail,140,0,1
+2026-08-01,Site 12,Winegrowing,16,0,0
+2026-08-01,Site 13,Business creators,50,0,0
+2026-08-01,Site 13,Farming,159,0,3
+2026-08-01,Site 13,Liberal professions,51,0,0
+2026-08-01,Site 13,Trades & retail,101,0,0
+2026-08-01,Site 13,Winegrowing,18,0,0
+2026-08-01,Site 14,Business creators,89,0,1
+2026-08-01,Site 14,Farming,188,0,1
+2026-08-01,Site 14,Liberal professions,66,0,0
+2026-08-01,Site 14,Trades & retail,118,1,1
+2026-08-01,Site 14,Winegrowing,11,0,0
+2026-08-01,Site 15,Business creators,72,1,1
+2026-08-01,Site 15,Farming,131,0,0
+2026-08-01,Site 15,Liberal professions,40,0,0
+2026-08-01,Site 15,Trades & retail,93,1,0
+2026-08-01,Site 15,Winegrowing,14,0,0
+2026-08-01,Site 16,Business creators,45,4,0
+2026-08-01,Site 16,Farming,84,0,0
+2026-08-01,Site 16,Liberal professions,32,0,0
+2026-08-01,Site 16,Trades & retail,96,0,0
+2026-08-01,Site 16,Winegrowing,43,0,0
+2026-08-01,Site 17,Business creators,65,2,0
+2026-08-01,Site 17,Farming,81,0,0
+2026-08-01,Site 17,Liberal professions,51,0,0
+2026-08-01,Site 17,Trades & retail,118,0,0
+2026-08-01,Site 17,Winegrowing,53,0,0
+2026-08-01,Site 18,Business creators,41,1,1
+2026-08-01,Site 18,Farming,70,0,0
+2026-08-01,Site 18,Liberal professions,26,0,0
+2026-08-01,Site 18,Trades & retail,68,2,1
+2026-08-01,Site 18,Winegrowing,32,0,0
+2026-08-01,Site 19,Business creators,81,0,1
+2026-08-01,Site 19,Farming,95,0,2
+2026-08-01,Site 19,Liberal professions,69,0,0
+2026-08-01,Site 19,Trades & retail,165,0,0
+2026-08-01,Site 19,Winegrowing,67,0,0
+2026-09-01,Site 01,Business creators,146,3,2
+2026-09-01,Site 01,Farming,260,1,2
+2026-09-01,Site 01,Liberal professions,115,1,0
+2026-09-01,Site 01,Trades & retail,231,0,2
+2026-09-01,Site 01,Winegrowing,158,1,0
+2026-09-01,Site 02,Business creators,57,0,1
+2026-09-01,Site 02,Farming,108,1,0
+2026-09-01,Site 02,Liberal professions,56,0,0
+2026-09-01,Site 02,Trades & retail,93,1,0
+2026-09-01,Site 02,Winegrowing,70,0,0
+2026-09-01,Site 03,Business creators,101,1,2
+2026-09-01,Site 03,Farming,136,0,0
+2026-09-01,Site 03,Liberal professions,67,0,0
+2026-09-01,Site 03,Trades & retail,105,2,1
+2026-09-01,Site 03,Winegrowing,91,0,0
+2026-09-01,Site 04,Business creators,75,1,0
+2026-09-01,Site 04,Farming,128,1,0
+2026-09-01,Site 04,Liberal professions,56,0,0
+2026-09-01,Site 04,Trades & retail,97,1,1
+2026-09-01,Site 04,Winegrowing,81,0,0
+2026-09-01,Site 05,Business creators,41,1,0
+2026-09-01,Site 05,Farming,55,0,1
+2026-09-01,Site 05,Liberal professions,27,1,0
+2026-09-01,Site 05,Trades & retail,59,1,0
+2026-09-01,Site 05,Winegrowing,53,0,0
+2026-09-01,Site 06,Business creators,95,0,0
+2026-09-01,Site 06,Farming,144,1,1
+2026-09-01,Site 06,Liberal professions,61,0,0
+2026-09-01,Site 06,Trades & retail,125,0,0
+2026-09-01,Site 06,Winegrowing,106,0,0
+2026-09-01,Site 07,Business creators,60,0,1
+2026-09-01,Site 07,Farming,163,0,1
+2026-09-01,Site 07,Liberal professions,74,1,0
+2026-09-01,Site 07,Trades & retail,117,1,1
+2026-09-01,Site 07,Winegrowing,24,0,0
+2026-09-01,Site 08,Business creators,81,1,0
+2026-09-01,Site 08,Farming,180,0,0
+2026-09-01,Site 08,Liberal professions,54,0,0
+2026-09-01,Site 08,Trades & retail,130,0,1
+2026-09-01,Site 08,Winegrowing,24,0,0
+2026-09-01,Site 09,Business creators,41,0,0
+2026-09-01,Site 09,Farming,89,0,0
+2026-09-01,Site 09,Liberal professions,48,0,1
+2026-09-01,Site 09,Trades & retail,71,0,1
+2026-09-01,Site 09,Winegrowing,11,0,0
+2026-09-01,Site 10,Business creators,47,0,0
+2026-09-01,Site 10,Farming,127,0,0
+2026-09-01,Site 10,Liberal professions,57,0,0
+2026-09-01,Site 10,Trades & retail,101,1,0
+2026-09-01,Site 10,Winegrowing,22,0,0
+2026-09-01,Site 11,Business creators,54,0,0
+2026-09-01,Site 11,Farming,118,0,1
+2026-09-01,Site 11,Liberal professions,46,0,0
+2026-09-01,Site 11,Trades & retail,101,0,0
+2026-09-01,Site 11,Winegrowing,18,0,0
+2026-09-01,Site 12,Business creators,93,1,0
+2026-09-01,Site 12,Farming,204,2,1
+2026-09-01,Site 12,Liberal professions,65,0,0
+2026-09-01,Site 12,Trades & retail,139,0,1
+2026-09-01,Site 12,Winegrowing,16,0,0
+2026-09-01,Site 13,Business creators,50,1,1
+2026-09-01,Site 13,Farming,160,1,0
+2026-09-01,Site 13,Liberal professions,51,0,0
+2026-09-01,Site 13,Trades & retail,100,0,1
+2026-09-01,Site 13,Winegrowing,18,0,0
+2026-09-01,Site 14,Business creators,88,0,1
+2026-09-01,Site 14,Farming,187,0,1
+2026-09-01,Site 14,Liberal professions,66,0,0
+2026-09-01,Site 14,Trades & retail,119,1,0
+2026-09-01,Site 14,Winegrowing,12,1,0
+2026-09-01,Site 15,Business creators,72,1,1
+2026-09-01,Site 15,Farming,130,1,2
+2026-09-01,Site 15,Liberal professions,40,0,0
+2026-09-01,Site 15,Trades & retail,93,0,0
+2026-09-01,Site 15,Winegrowing,14,0,0
+2026-09-01,Site 16,Business creators,45,0,0
+2026-09-01,Site 16,Farming,83,0,1
+2026-09-01,Site 16,Liberal professions,32,0,0
+2026-09-01,Site 16,Trades & retail,96,0,0
+2026-09-01,Site 16,Winegrowing,44,1,0
+2026-09-01,Site 17,Business creators,64,0,1
+2026-09-01,Site 17,Farming,81,0,0
+2026-09-01,Site 17,Liberal professions,50,0,1
+2026-09-01,Site 17,Trades & retail,118,0,0
+2026-09-01,Site 17,Winegrowing,53,0,0
+2026-09-01,Site 18,Business creators,41,0,0
+2026-09-01,Site 18,Farming,70,0,0
+2026-09-01,Site 18,Liberal professions,26,0,0
+2026-09-01,Site 18,Trades & retail,68,0,0
+2026-09-01,Site 18,Winegrowing,32,0,0
+2026-09-01,Site 19,Business creators,81,0,0
+2026-09-01,Site 19,Farming,95,0,0
+2026-09-01,Site 19,Liberal professions,69,0,0
+2026-09-01,Site 19,Trades & retail,165,0,0
+2026-09-01,Site 19,Winegrowing,67,0,0
+2026-10-01,Site 01,Business creators,146,1,1
+2026-10-01,Site 01,Farming,261,2,1
+2026-10-01,Site 01,Liberal professions,114,0,1
+2026-10-01,Site 01,Trades & retail,231,0,0
+2026-10-01,Site 01,Winegrowing,158,0,0
+2026-10-01,Site 02,Business creators,57,0,0
+2026-10-01,Site 02,Farming,108,0,0
+2026-10-01,Site 02,Liberal professions,56,0,0
+2026-10-01,Site 02,Trades & retail,93,1,1
+2026-10-01,Site 02,Winegrowing,70,0,0
+2026-10-01,Site 03,Business creators,103,3,1
+2026-10-01,Site 03,Farming,136,0,0
+2026-10-01,Site 03,Liberal professions,67,0,0
+2026-10-01,Site 03,Trades & retail,105,0,0
+2026-10-01,Site 03,Winegrowing,91,0,0
+2026-10-01,Site 04,Business creators,77,2,0
+2026-10-01,Site 04,Farming,129,1,0
+2026-10-01,Site 04,Liberal professions,56,0,0
+2026-10-01,Site 04,Trades & retail,97,0,0
+2026-10-01,Site 04,Winegrowing,81,0,0
+2026-10-01,Site 05,Business creators,42,1,0
+2026-10-01,Site 05,Farming,55,0,0
+2026-10-01,Site 05,Liberal professions,27,0,0
+2026-10-01,Site 05,Trades & retail,59,0,0
+2026-10-01,Site 05,Winegrowing,52,0,1
+2026-10-01,Site 06,Business creators,97,2,0
+2026-10-01,Site 06,Farming,144,0,0
+2026-10-01,Site 06,Liberal professions,63,2,0
+2026-10-01,Site 06,Trades & retail,125,0,0
+2026-10-01,Site 06,Winegrowing,106,0,0
+2026-10-01,Site 07,Business creators,61,1,0
+2026-10-01,Site 07,Farming,163,0,0
+2026-10-01,Site 07,Liberal professions,74,0,0
+2026-10-01,Site 07,Trades & retail,117,0,0
+2026-10-01,Site 07,Winegrowing,24,0,0
+2026-10-01,Site 08,Business creators,81,0,0
+2026-10-01,Site 08,Farming,180,0,0
+2026-10-01,Site 08,Liberal professions,55,1,0
+2026-10-01,Site 08,Trades & retail,130,0,0
+2026-10-01,Site 08,Winegrowing,24,0,0
+2026-10-01,Site 09,Business creators,42,1,0
+2026-10-01,Site 09,Farming,88,0,1
+2026-10-01,Site 09,Liberal professions,48,0,0
+2026-10-01,Site 09,Trades & retail,71,0,0
+2026-10-01,Site 09,Winegrowing,11,0,0
+2026-10-01,Site 10,Business creators,48,1,0
+2026-10-01,Site 10,Farming,127,0,0
+2026-10-01,Site 10,Liberal professions,57,0,0
+2026-10-01,Site 10,Trades & retail,101,0,0
+2026-10-01,Site 10,Winegrowing,22,0,0
+2026-10-01,Site 11,Business creators,54,0,0
+2026-10-01,Site 11,Farming,118,0,0
+2026-10-01,Site 11,Liberal professions,46,0,0
+2026-10-01,Site 11,Trades & retail,101,0,0
+2026-10-01,Site 11,Winegrowing,18,0,0
+2026-10-01,Site 12,Business creators,93,1,1
+2026-10-01,Site 12,Farming,201,0,3
+2026-10-01,Site 12,Liberal professions,66,1,0
+2026-10-01,Site 12,Trades & retail,139,1,1
+2026-10-01,Site 12,Winegrowing,16,0,0
+2026-10-01,Site 13,Business creators,51,1,0
+2026-10-01,Site 13,Farming,160,0,0
+2026-10-01,Site 13,Liberal professions,51,0,0
+2026-10-01,Site 13,Trades & retail,100,0,0
+2026-10-01,Site 13,Winegrowing,18,0,0
+2026-10-01,Site 14,Business creators,90,2,0
+2026-10-01,Site 14,Farming,187,0,0
+2026-10-01,Site 14,Liberal professions,66,0,0
+2026-10-01,Site 14,Trades & retail,119,0,0
+2026-10-01,Site 14,Winegrowing,12,0,0
+2026-10-01,Site 15,Business creators,72,0,0
+2026-10-01,Site 15,Farming,130,1,1
+2026-10-01,Site 15,Liberal professions,40,0,0
+2026-10-01,Site 15,Trades & retail,94,1,0
+2026-10-01,Site 15,Winegrowing,14,0,0
+2026-10-01,Site 16,Business creators,46,1,0
+2026-10-01,Site 16,Farming,82,0,1
+2026-10-01,Site 16,Liberal professions,32,0,0
+2026-10-01,Site 16,Trades & retail,97,1,0
+2026-10-01,Site 16,Winegrowing,44,0,0
+2026-10-01,Site 17,Business creators,66,2,0
+2026-10-01,Site 17,Farming,81,0,0
+2026-10-01,Site 17,Liberal professions,50,0,0
+2026-10-01,Site 17,Trades & retail,117,1,2
+2026-10-01,Site 17,Winegrowing,53,0,0
+2026-10-01,Site 18,Business creators,43,2,0
+2026-10-01,Site 18,Farming,70,0,0
+2026-10-01,Site 18,Liberal professions,26,0,0
+2026-10-01,Site 18,Trades & retail,69,1,0
+2026-10-01,Site 18,Winegrowing,32,0,0
+2026-10-01,Site 19,Business creators,81,1,1
+2026-10-01,Site 19,Farming,95,0,0
+2026-10-01,Site 19,Liberal professions,69,0,0
+2026-10-01,Site 19,Trades & retail,166,1,0
+2026-10-01,Site 19,Winegrowing,67,0,0

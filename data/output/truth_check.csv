@@ -1,0 +1,9 @@
+event_id,event,classification,found,evidence
+E1,WIP build-up,escalate,True,"WIP flagged: ['Site 07'], max 63 days"
+E2,December billing peak,not escalated,True,"Dec 2025 MoM +38.0%, classified not escalated"
+E3,Duplicate client IDs after database merge,data fix,True,310 clients under two IDs
+E4,Simpson's paradox in realisation,explain,True,"total +0.60 pt, lines AA -0.61, ADV -0.60, BK -0.57, PAY -0.23, LEG -0.58"
+E5,Target leakage in churn score,fix model,True,"AUC 1.000 with the leaking field, 0.587 without"
+E6,Fee indexation not applied,escalate,True,"Farming indexation not applied: Site 03, Site 06, Site 11, Site 14"
+E7,Winegrowing payment delays,escalate,True,DSO increase flagged: ['Winegrowing'] (+13.0 days)
+E8,Low adoption then coaching,explain,True,Zone C weekly views x3.6 after coaching (others <= x1.0)

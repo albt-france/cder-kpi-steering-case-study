@@ -1,0 +1,96 @@
+site,segment,engagements,median_change_2026,indexation
+Site 01,Business creators,407,0.030000252042444053,applied
+Site 01,Farming,738,0.030000228748137014,applied
+Site 01,Liberal professions,326,0.03000030808554066,applied
+Site 01,Trades & retail,660,0.030000242993522996,applied
+Site 01,Winegrowing,447,0.030000385252533013,applied
+Site 02,Business creators,147,0.03000039069367655,applied
+Site 02,Farming,300,0.030000198412954315,applied
+Site 02,Liberal professions,151,0.030000395653091205,applied
+Site 02,Trades & retail,251,0.030000251820804458,applied
+Site 02,Winegrowing,196,0.03000026959202695,applied
+Site 03,Business creators,279,0.03000029722306241,applied
+Site 03,Farming,383,0.0,not applied
+Site 03,Liberal professions,170,0.03000025868948819,applied
+Site 03,Trades & retail,291,0.030000297253378605,applied
+Site 03,Winegrowing,256,0.03000014415111396,applied
+Site 04,Business creators,207,0.030000177894792923,applied
+Site 04,Farming,337,0.03000025125838568,applied
+Site 04,Liberal professions,156,0.030000196917217004,applied
+Site 04,Trades & retail,284,0.03000037053816218,applied
+Site 04,Winegrowing,211,0.030000311691550152,applied
+Site 05,Business creators,102,0.030000046165153726,applied
+Site 05,Farming,150,0.030000570618320732,applied
+Site 05,Liberal professions,85,0.03000048961275903,applied
+Site 05,Trades & retail,160,0.03000024285689762,applied
+Site 05,Winegrowing,142,0.030000206190830325,applied
+Site 06,Business creators,255,0.030000354718944244,applied
+Site 06,Farming,419,0.0,not applied
+Site 06,Liberal professions,177,0.03000017407803912,applied
+Site 06,Trades & retail,342,0.03000022836264149,applied
+Site 06,Winegrowing,288,0.030000193393159846,applied
+Site 07,Business creators,173,0.030000112507453824,applied
+Site 07,Farming,482,0.03000031683516735,applied
+Site 07,Liberal professions,186,0.030000241036159503,applied
+Site 07,Trades & retail,320,0.030000122341036772,applied
+Site 07,Winegrowing,68,0.030000267352975674,applied
+Site 08,Business creators,219,0.03000041604507553,applied
+Site 08,Farming,497,0.030000333591867046,applied
+Site 08,Liberal professions,147,0.030000450762879938,applied
+Site 08,Trades & retail,374,0.030000435155080107,applied
+Site 08,Winegrowing,64,0.030000181439215234,applied
+Site 09,Business creators,120,0.030000203563658734,applied
+Site 09,Farming,246,0.03000033306139749,applied
+Site 09,Liberal professions,133,0.030000214222816624,applied
+Site 09,Trades & retail,206,0.030000217133633322,applied
+Site 09,Winegrowing,38,0.030000108265521352,applied
+Site 10,Business creators,127,0.030000194698092786,applied
+Site 10,Farming,357,0.030000310626533633,applied
+Site 10,Liberal professions,164,0.030000430028023772,applied
+Site 10,Trades & retail,283,0.030000494969372182,applied
+Site 10,Winegrowing,70,0.030000272694169938,applied
+Site 11,Business creators,143,0.029999940676407544,applied
+Site 11,Farming,329,0.0,not applied
+Site 11,Liberal professions,129,0.03000042995958374,applied
+Site 11,Trades & retail,274,0.030000257176668765,applied
+Site 11,Winegrowing,55,0.030000566611098956,applied
+Site 12,Business creators,256,0.030000137429221807,applied
+Site 12,Farming,594,0.030000242922121667,applied
+Site 12,Liberal professions,182,0.030000259661810746,applied
+Site 12,Trades & retail,398,0.030000212857107633,applied
+Site 12,Winegrowing,49,0.0300004299175729,applied
+Site 13,Business creators,148,0.0300003764639567,applied
+Site 13,Farming,466,0.030000388216852247,applied
+Site 13,Liberal professions,123,0.03000016344409384,applied
+Site 13,Trades & retail,279,0.03000033480318498,applied
+Site 13,Winegrowing,65,0.030000920868330505,applied
+Site 14,Business creators,253,0.030000419334934803,applied
+Site 14,Farming,481,0.0,not applied
+Site 14,Liberal professions,183,0.030000405489164716,applied
+Site 14,Trades & retail,342,0.030000310017038068,applied
+Site 14,Winegrowing,27,0.030000362860417074,applied
+Site 15,Business creators,200,0.03000039056301229,applied
+Site 15,Farming,376,0.030000173190007362,applied
+Site 15,Liberal professions,113,0.03000038733851551,applied
+Site 15,Trades & retail,271,0.030000308645150575,applied
+Site 15,Winegrowing,42,0.03000036648942228,applied
+Site 16,Business creators,107,0.030000426818657777,applied
+Site 16,Farming,235,0.030000202130455067,applied
+Site 16,Liberal professions,94,0.03000011965202609,applied
+Site 16,Trades & retail,258,0.03000027668954408,applied
+Site 16,Winegrowing,107,0.03000022748987674,applied
+Site 17,Business creators,176,0.030000346982838266,applied
+Site 17,Farming,219,0.030000382524872693,applied
+Site 17,Liberal professions,148,0.030000287568947348,applied
+Site 17,Trades & retail,348,0.030000270102021775,applied
+Site 17,Winegrowing,136,0.030000212182713426,applied
+Site 18,Business creators,86,0.030000258719248052,applied
+Site 18,Farming,204,0.030000338590615128,applied
+Site 18,Liberal professions,66,0.030000286742447813,applied
+Site 18,Trades & retail,177,0.030000209938488176,applied
+Site 18,Winegrowing,83,0.03000046975824522,applied
+Site 19,Business creators,223,0.030000184858259837,applied
+Site 19,Farming,273,0.030000213714790558,applied
+Site 19,Liberal professions,186,0.03000026940373679,applied
+Site 19,Trades & retail,472,0.03000021221770155,applied
+Site 19,Winegrowing,184,0.03000037705910097,applied

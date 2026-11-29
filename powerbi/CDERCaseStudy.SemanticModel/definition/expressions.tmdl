@@ -1,0 +1,4 @@
+expression DataFolder = "C:\case-study-cder\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 43381dd3-e814-5376-a6ae-aacd1839ade8
+
+	annotation PBI_ResultType = Text

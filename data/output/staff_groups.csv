@@ -1,0 +1,1837 @@
+month_start,site,role_group,headcount,fte,leavers
+2024-01-01,Site 01,Accounting production,47,45.6,0
+2024-01-01,Site 01,Chartered accountants & managers,7,6.8,1
+2024-01-01,Site 01,Legal & advisory,8,8.0,0
+2024-01-01,Site 01,Payroll,7,7.0,0
+2024-01-01,Site 01,Support,9,8.399999999999999,0
+2024-01-01,Site 02,Accounting production,20,19.4,0
+2024-01-01,Site 02,Other,7,6.8,0
+2024-01-01,Site 02,Support,7,7.0,0
+2024-01-01,Site 03,Accounting production,28,27.0,0
+2024-01-01,Site 03,Other,10,9.6,0
+2024-01-01,Site 03,Payroll,6,6.0,0
+2024-01-01,Site 04,Accounting production,28,27.0,1
+2024-01-01,Site 04,Other,6,5.8,0
+2024-01-01,Site 04,Payroll,5,4.4,0
+2024-01-01,Site 05,Accounting production,16,15.8,0
+2024-01-01,Site 05,Other,6,6.0,0
+2024-01-01,Site 06,Accounting production,30,29.200000000000003,0
+2024-01-01,Site 06,Other,16,15.600000000000001,0
+2024-01-01,Site 07,Accounting production,25,24.2,0
+2024-01-01,Site 07,Chartered accountants & managers,5,4.8,1
+2024-01-01,Site 07,Other,8,7.8,0
+2024-01-01,Site 08,Accounting production,25,24.6,0
+2024-01-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-01-01,Site 08,Other,10,9.8,0
+2024-01-01,Site 09,Accounting production,13,12.8,0
+2024-01-01,Site 09,Other,10,9.8,0
+2024-01-01,Site 10,Accounting production,19,18.6,0
+2024-01-01,Site 10,Other,13,12.2,0
+2024-01-01,Site 11,Accounting production,16,15.6,0
+2024-01-01,Site 11,Other,7,6.3999999999999995,1
+2024-01-01,Site 11,Support,5,5.0,0
+2024-01-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-01-01,Site 12,Chartered accountants & managers,5,5.0,1
+2024-01-01,Site 12,Legal & advisory,6,6.0,0
+2024-01-01,Site 12,Payroll,7,7.0,0
+2024-01-01,Site 13,Accounting production,19,18.8,1
+2024-01-01,Site 13,Other,10,10.0,0
+2024-01-01,Site 13,Payroll,5,4.8,0
+2024-01-01,Site 14,Accounting production,29,28.200000000000003,0
+2024-01-01,Site 14,Other,11,10.8,0
+2024-01-01,Site 15,Accounting production,18,17.8,1
+2024-01-01,Site 15,Other,11,11.0,0
+2024-01-01,Site 16,Accounting production,17,16.6,0
+2024-01-01,Site 16,Other,9,8.8,0
+2024-01-01,Site 17,Accounting production,15,14.4,0
+2024-01-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-01-01,Site 17,Other,6,5.8,0
+2024-01-01,Site 17,Payroll,6,5.3999999999999995,0
+2024-01-01,Site 18,Accounting production,14,13.8,0
+2024-01-01,Site 18,Other,6,5.6,0
+2024-01-01,Site 19,Accounting production,21,20.8,0
+2024-01-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-01-01,Site 19,Other,5,5.0,1
+2024-01-01,Site 19,Payroll,7,6.8,0
+2024-02-01,Site 01,Accounting production,47,45.6,0
+2024-02-01,Site 01,Chartered accountants & managers,7,6.8,0
+2024-02-01,Site 01,Legal & advisory,8,8.0,0
+2024-02-01,Site 01,Payroll,7,7.0,0
+2024-02-01,Site 01,Support,9,8.399999999999999,0
+2024-02-01,Site 02,Accounting production,20,19.4,0
+2024-02-01,Site 02,Other,7,6.8,0
+2024-02-01,Site 02,Support,7,7.0,0
+2024-02-01,Site 03,Accounting production,28,27.0,0
+2024-02-01,Site 03,Other,10,9.6,0
+2024-02-01,Site 03,Payroll,6,6.0,0
+2024-02-01,Site 04,Accounting production,28,27.0,0
+2024-02-01,Site 04,Other,6,5.8,0
+2024-02-01,Site 04,Payroll,5,4.4,0
+2024-02-01,Site 05,Accounting production,16,15.8,0
+2024-02-01,Site 05,Other,6,6.0,0
+2024-02-01,Site 06,Accounting production,29,28.200000000000003,1
+2024-02-01,Site 06,Other,16,15.600000000000001,0
+2024-02-01,Site 07,Accounting production,25,24.2,0
+2024-02-01,Site 07,Chartered accountants & managers,5,4.8,0
+2024-02-01,Site 07,Other,8,7.8,0
+2024-02-01,Site 08,Accounting production,25,24.6,0
+2024-02-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-02-01,Site 08,Other,10,9.8,0
+2024-02-01,Site 09,Accounting production,13,12.8,0
+2024-02-01,Site 09,Other,10,9.8,0
+2024-02-01,Site 10,Accounting production,19,18.6,0
+2024-02-01,Site 10,Other,13,12.2,0
+2024-02-01,Site 11,Accounting production,16,15.6,0
+2024-02-01,Site 11,Other,7,6.3999999999999995,0
+2024-02-01,Site 11,Support,5,5.0,0
+2024-02-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-02-01,Site 12,Chartered accountants & managers,5,5.0,0
+2024-02-01,Site 12,Legal & advisory,6,6.0,0
+2024-02-01,Site 12,Payroll,7,7.0,0
+2024-02-01,Site 13,Accounting production,19,18.8,0
+2024-02-01,Site 13,Other,10,10.0,0
+2024-02-01,Site 13,Payroll,5,4.8,0
+2024-02-01,Site 14,Accounting production,29,28.200000000000003,0
+2024-02-01,Site 14,Other,11,10.8,0
+2024-02-01,Site 15,Accounting production,18,17.8,0
+2024-02-01,Site 15,Other,11,11.0,0
+2024-02-01,Site 16,Accounting production,17,16.6,0
+2024-02-01,Site 16,Other,9,8.8,0
+2024-02-01,Site 17,Accounting production,15,14.4,0
+2024-02-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-02-01,Site 17,Other,6,5.8,0
+2024-02-01,Site 17,Payroll,6,5.3999999999999995,0
+2024-02-01,Site 18,Accounting production,14,13.8,0
+2024-02-01,Site 18,Other,6,5.6,0
+2024-02-01,Site 19,Accounting production,21,20.8,0
+2024-02-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-02-01,Site 19,Other,5,5.0,0
+2024-02-01,Site 19,Payroll,7,6.8,0
+2024-03-01,Site 01,Accounting production,47,45.6,0
+2024-03-01,Site 01,Chartered accountants & managers,7,6.8,0
+2024-03-01,Site 01,Legal & advisory,7,7.0,1
+2024-03-01,Site 01,Payroll,7,7.0,0
+2024-03-01,Site 01,Support,9,8.399999999999999,0
+2024-03-01,Site 02,Accounting production,20,19.4,0
+2024-03-01,Site 02,Other,7,6.8,0
+2024-03-01,Site 02,Support,7,7.0,0
+2024-03-01,Site 03,Accounting production,28,27.0,0
+2024-03-01,Site 03,Other,9,8.6,1
+2024-03-01,Site 03,Payroll,6,6.0,0
+2024-03-01,Site 04,Accounting production,29,28.0,0
+2024-03-01,Site 04,Other,6,5.8,0
+2024-03-01,Site 04,Payroll,5,4.4,0
+2024-03-01,Site 05,Accounting production,16,15.8,0
+2024-03-01,Site 05,Other,6,6.0,0
+2024-03-01,Site 06,Accounting production,28,27.200000000000003,1
+2024-03-01,Site 06,Other,15,14.600000000000001,1
+2024-03-01,Site 07,Accounting production,24,23.2,1
+2024-03-01,Site 07,Chartered accountants & managers,5,4.8,0
+2024-03-01,Site 07,Other,8,7.8,0
+2024-03-01,Site 08,Accounting production,25,24.6,0
+2024-03-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-03-01,Site 08,Other,10,9.8,0
+2024-03-01,Site 09,Accounting production,13,12.8,0
+2024-03-01,Site 09,Other,10,9.8,0
+2024-03-01,Site 10,Accounting production,19,18.6,0
+2024-03-01,Site 10,Other,13,12.2,0
+2024-03-01,Site 11,Accounting production,16,15.6,0
+2024-03-01,Site 11,Other,8,7.3999999999999995,0
+2024-03-01,Site 11,Support,5,5.0,0
+2024-03-01,Site 12,Accounting production & other,25,24.000000000000004,1
+2024-03-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-03-01,Site 12,Legal & advisory,6,6.0,0
+2024-03-01,Site 12,Payroll,7,7.0,0
+2024-03-01,Site 13,Accounting production,20,19.6,0
+2024-03-01,Site 13,Other,10,10.0,0
+2024-03-01,Site 13,Payroll,5,4.8,0
+2024-03-01,Site 14,Accounting production,28,27.200000000000003,1
+2024-03-01,Site 14,Other,11,10.8,0
+2024-03-01,Site 15,Accounting production,18,17.8,1
+2024-03-01,Site 15,Other,11,11.0,0
+2024-03-01,Site 16,Accounting production,17,16.6,0
+2024-03-01,Site 16,Other,8,7.8,1
+2024-03-01,Site 17,Accounting production,15,14.4,0
+2024-03-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-03-01,Site 17,Other,6,5.8,0
+2024-03-01,Site 17,Payroll,5,4.6,1
+2024-03-01,Site 18,Accounting production,14,13.8,0
+2024-03-01,Site 18,Other,6,5.6,0
+2024-03-01,Site 19,Accounting production,21,20.8,0
+2024-03-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-03-01,Site 19,Other,5,5.0,1
+2024-03-01,Site 19,Payroll,7,6.8,0
+2024-04-01,Site 01,Accounting production,47,45.6,0
+2024-04-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-04-01,Site 01,Legal & advisory,7,7.0,0
+2024-04-01,Site 01,Payroll,7,7.0,0
+2024-04-01,Site 01,Support,9,8.399999999999999,0
+2024-04-01,Site 02,Accounting production,20,19.4,0
+2024-04-01,Site 02,Other,7,6.8,0
+2024-04-01,Site 02,Support,7,7.0,0
+2024-04-01,Site 03,Accounting production,28,27.0,0
+2024-04-01,Site 03,Other,9,8.6,0
+2024-04-01,Site 03,Payroll,6,6.0,0
+2024-04-01,Site 04,Accounting production,29,28.0,0
+2024-04-01,Site 04,Other,6,5.8,0
+2024-04-01,Site 04,Payroll,5,4.4,0
+2024-04-01,Site 05,Accounting production,16,15.8,0
+2024-04-01,Site 05,Other,6,6.0,0
+2024-04-01,Site 06,Accounting production,28,27.200000000000003,0
+2024-04-01,Site 06,Other,15,14.600000000000001,0
+2024-04-01,Site 07,Accounting production,23,22.2,1
+2024-04-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-04-01,Site 07,Other,8,7.8,0
+2024-04-01,Site 08,Accounting production,25,24.6,0
+2024-04-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-04-01,Site 08,Other,10,9.8,0
+2024-04-01,Site 09,Accounting production,13,12.8,0
+2024-04-01,Site 09,Other,10,9.8,0
+2024-04-01,Site 10,Accounting production,18,17.6,1
+2024-04-01,Site 10,Other,12,11.4,1
+2024-04-01,Site 11,Accounting production,15,14.6,1
+2024-04-01,Site 11,Other,8,7.3999999999999995,0
+2024-04-01,Site 11,Support,5,5.0,0
+2024-04-01,Site 12,Accounting production & other,25,24.000000000000004,0
+2024-04-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-04-01,Site 12,Legal & advisory,6,6.0,0
+2024-04-01,Site 12,Payroll,7,7.0,0
+2024-04-01,Site 13,Accounting production,20,19.6,0
+2024-04-01,Site 13,Other,10,10.0,0
+2024-04-01,Site 13,Payroll,5,4.8,0
+2024-04-01,Site 14,Accounting production,29,28.200000000000003,0
+2024-04-01,Site 14,Other,11,10.8,0
+2024-04-01,Site 15,Accounting production,18,17.8,0
+2024-04-01,Site 15,Other,11,11.0,0
+2024-04-01,Site 16,Accounting production,17,16.6,0
+2024-04-01,Site 16,Other,9,8.8,0
+2024-04-01,Site 17,Accounting production,15,14.4,0
+2024-04-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-04-01,Site 17,Other,6,5.8,0
+2024-04-01,Site 17,Payroll,5,4.6,0
+2024-04-01,Site 18,Accounting production,14,13.8,0
+2024-04-01,Site 18,Other,6,5.6,0
+2024-04-01,Site 19,Accounting production,21,20.8,0
+2024-04-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-04-01,Site 19,Other,5,5.0,0
+2024-04-01,Site 19,Payroll,6,6.0,1
+2024-05-01,Site 01,Accounting production,47,45.6,0
+2024-05-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-05-01,Site 01,Legal & advisory,8,8.0,0
+2024-05-01,Site 01,Payroll,7,7.0,0
+2024-05-01,Site 01,Support,9,8.399999999999999,0
+2024-05-01,Site 02,Accounting production,20,19.4,0
+2024-05-01,Site 02,Other,7,6.8,0
+2024-05-01,Site 02,Support,7,7.0,0
+2024-05-01,Site 03,Accounting production,28,27.0,0
+2024-05-01,Site 03,Other,10,9.6,0
+2024-05-01,Site 03,Payroll,6,6.0,0
+2024-05-01,Site 04,Accounting production,29,28.0,0
+2024-05-01,Site 04,Other,6,5.8,0
+2024-05-01,Site 04,Payroll,5,4.4,0
+2024-05-01,Site 05,Accounting production,16,15.8,0
+2024-05-01,Site 05,Other,6,6.0,0
+2024-05-01,Site 06,Accounting production,29,28.200000000000003,0
+2024-05-01,Site 06,Other,16,15.600000000000001,0
+2024-05-01,Site 07,Accounting production,24,23.2,0
+2024-05-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-05-01,Site 07,Other,7,6.8,1
+2024-05-01,Site 08,Accounting production,25,24.6,0
+2024-05-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-05-01,Site 08,Other,10,9.8,0
+2024-05-01,Site 09,Accounting production,13,12.8,0
+2024-05-01,Site 09,Other,10,9.8,0
+2024-05-01,Site 10,Accounting production,18,17.6,0
+2024-05-01,Site 10,Other,12,11.4,0
+2024-05-01,Site 11,Accounting production,16,15.6,0
+2024-05-01,Site 11,Other,7,6.6,1
+2024-05-01,Site 11,Support,5,5.0,0
+2024-05-01,Site 12,Accounting production & other,25,24.000000000000004,0
+2024-05-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-05-01,Site 12,Legal & advisory,6,6.0,0
+2024-05-01,Site 12,Payroll,7,7.0,0
+2024-05-01,Site 13,Accounting production,20,19.6,0
+2024-05-01,Site 13,Other,10,10.0,0
+2024-05-01,Site 13,Payroll,5,4.8,0
+2024-05-01,Site 14,Accounting production,28,27.200000000000003,1
+2024-05-01,Site 14,Other,11,10.8,0
+2024-05-01,Site 15,Accounting production,18,17.8,1
+2024-05-01,Site 15,Other,11,11.0,0
+2024-05-01,Site 16,Accounting production,17,16.6,0
+2024-05-01,Site 16,Other,9,8.8,0
+2024-05-01,Site 17,Accounting production,15,14.4,0
+2024-05-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-05-01,Site 17,Other,6,5.8,0
+2024-05-01,Site 17,Payroll,5,4.6,0
+2024-05-01,Site 18,Accounting production,14,13.8,0
+2024-05-01,Site 18,Other,6,5.6,0
+2024-05-01,Site 19,Accounting production,20,19.8,1
+2024-05-01,Site 19,Chartered accountants & managers,6,5.6,1
+2024-05-01,Site 19,Other,5,5.0,0
+2024-05-01,Site 19,Payroll,6,6.0,0
+2024-06-01,Site 01,Accounting production,47,45.6,0
+2024-06-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-06-01,Site 01,Legal & advisory,8,8.0,0
+2024-06-01,Site 01,Payroll,7,7.0,0
+2024-06-01,Site 01,Support,9,8.399999999999999,0
+2024-06-01,Site 02,Accounting production,20,19.4,0
+2024-06-01,Site 02,Other,7,6.8,0
+2024-06-01,Site 02,Support,7,7.0,0
+2024-06-01,Site 03,Accounting production,28,27.0,0
+2024-06-01,Site 03,Other,10,9.6,0
+2024-06-01,Site 03,Payroll,6,6.0,0
+2024-06-01,Site 04,Accounting production,29,28.0,0
+2024-06-01,Site 04,Other,6,5.8,0
+2024-06-01,Site 04,Payroll,5,4.4,0
+2024-06-01,Site 05,Accounting production,16,15.8,0
+2024-06-01,Site 05,Other,6,6.0,0
+2024-06-01,Site 06,Accounting production,30,29.200000000000003,0
+2024-06-01,Site 06,Other,16,15.600000000000001,0
+2024-06-01,Site 07,Accounting production,24,23.2,0
+2024-06-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-06-01,Site 07,Other,7,6.8,0
+2024-06-01,Site 08,Accounting production,25,24.6,0
+2024-06-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-06-01,Site 08,Other,10,9.8,0
+2024-06-01,Site 09,Accounting production,13,12.8,0
+2024-06-01,Site 09,Other,10,9.8,0
+2024-06-01,Site 10,Accounting production,18,17.6,1
+2024-06-01,Site 10,Other,13,12.2,0
+2024-06-01,Site 11,Accounting production,15,14.8,1
+2024-06-01,Site 11,Other,7,6.6,0
+2024-06-01,Site 11,Support,5,5.0,0
+2024-06-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-06-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-06-01,Site 12,Legal & advisory,5,5.0,1
+2024-06-01,Site 12,Payroll,7,7.0,0
+2024-06-01,Site 13,Accounting production,20,19.6,0
+2024-06-01,Site 13,Other,10,10.0,0
+2024-06-01,Site 13,Payroll,5,4.8,0
+2024-06-01,Site 14,Accounting production,28,27.200000000000003,0
+2024-06-01,Site 14,Other,11,10.8,0
+2024-06-01,Site 15,Accounting production,18,17.8,0
+2024-06-01,Site 15,Other,11,11.0,0
+2024-06-01,Site 16,Accounting production,17,16.6,0
+2024-06-01,Site 16,Other,9,8.8,0
+2024-06-01,Site 17,Accounting production,15,14.4,0
+2024-06-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-06-01,Site 17,Other,6,5.8,0
+2024-06-01,Site 17,Payroll,6,5.3999999999999995,0
+2024-06-01,Site 18,Accounting production,14,13.8,0
+2024-06-01,Site 18,Other,6,5.6,0
+2024-06-01,Site 19,Accounting production,20,19.8,0
+2024-06-01,Site 19,Chartered accountants & managers,6,5.6,0
+2024-06-01,Site 19,Other,6,5.8,0
+2024-06-01,Site 19,Payroll,7,6.8,0
+2024-07-01,Site 01,Accounting production,47,45.6,0
+2024-07-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-07-01,Site 01,Legal & advisory,8,8.0,0
+2024-07-01,Site 01,Payroll,7,7.0,0
+2024-07-01,Site 01,Support,9,8.399999999999999,0
+2024-07-01,Site 02,Accounting production,20,19.4,0
+2024-07-01,Site 02,Other,7,6.8,0
+2024-07-01,Site 02,Support,7,7.0,0
+2024-07-01,Site 03,Accounting production,28,27.0,0
+2024-07-01,Site 03,Other,10,9.6,0
+2024-07-01,Site 03,Payroll,6,6.0,0
+2024-07-01,Site 04,Accounting production,29,28.0,0
+2024-07-01,Site 04,Other,6,5.8,0
+2024-07-01,Site 04,Payroll,5,4.4,0
+2024-07-01,Site 05,Accounting production,16,15.8,0
+2024-07-01,Site 05,Other,6,6.0,0
+2024-07-01,Site 06,Accounting production,30,29.200000000000003,0
+2024-07-01,Site 06,Other,16,15.600000000000001,0
+2024-07-01,Site 07,Accounting production,25,24.2,0
+2024-07-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-07-01,Site 07,Other,7,6.8,0
+2024-07-01,Site 08,Accounting production,25,24.6,0
+2024-07-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-07-01,Site 08,Other,10,9.8,0
+2024-07-01,Site 09,Accounting production,13,12.8,0
+2024-07-01,Site 09,Other,10,9.8,0
+2024-07-01,Site 10,Accounting production,17,16.6,1
+2024-07-01,Site 10,Other,13,12.2,0
+2024-07-01,Site 11,Accounting production,15,14.8,0
+2024-07-01,Site 11,Other,8,7.3999999999999995,0
+2024-07-01,Site 11,Support,5,5.0,0
+2024-07-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-07-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-07-01,Site 12,Legal & advisory,5,5.0,0
+2024-07-01,Site 12,Payroll,7,7.0,0
+2024-07-01,Site 13,Accounting production,20,19.6,0
+2024-07-01,Site 13,Other,10,10.0,0
+2024-07-01,Site 13,Payroll,5,4.8,0
+2024-07-01,Site 14,Accounting production,28,27.200000000000003,0
+2024-07-01,Site 14,Other,11,10.8,0
+2024-07-01,Site 15,Accounting production,19,18.8,0
+2024-07-01,Site 15,Other,11,11.0,0
+2024-07-01,Site 16,Accounting production,17,16.6,0
+2024-07-01,Site 16,Other,9,8.8,0
+2024-07-01,Site 17,Accounting production,15,14.4,0
+2024-07-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-07-01,Site 17,Other,6,5.8,0
+2024-07-01,Site 17,Payroll,5,4.3999999999999995,1
+2024-07-01,Site 18,Accounting production,14,13.8,0
+2024-07-01,Site 18,Other,6,5.6,0
+2024-07-01,Site 19,Accounting production,21,20.8,0
+2024-07-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-07-01,Site 19,Other,6,5.8,0
+2024-07-01,Site 19,Payroll,7,6.8,0
+2024-08-01,Site 01,Accounting production,47,45.6,0
+2024-08-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-08-01,Site 01,Legal & advisory,8,8.0,0
+2024-08-01,Site 01,Payroll,7,7.0,0
+2024-08-01,Site 01,Support,9,8.399999999999999,0
+2024-08-01,Site 02,Accounting production,20,19.4,0
+2024-08-01,Site 02,Other,7,6.8,0
+2024-08-01,Site 02,Support,7,7.0,0
+2024-08-01,Site 03,Accounting production,28,27.0,0
+2024-08-01,Site 03,Other,10,9.6,0
+2024-08-01,Site 03,Payroll,6,6.0,0
+2024-08-01,Site 04,Accounting production,29,28.0,0
+2024-08-01,Site 04,Other,6,5.8,0
+2024-08-01,Site 04,Payroll,5,4.4,0
+2024-08-01,Site 05,Accounting production,16,15.8,0
+2024-08-01,Site 05,Other,6,6.0,0
+2024-08-01,Site 06,Accounting production,30,29.200000000000003,0
+2024-08-01,Site 06,Other,16,15.600000000000001,0
+2024-08-01,Site 07,Accounting production,25,24.2,0
+2024-08-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-08-01,Site 07,Other,8,7.8,0
+2024-08-01,Site 08,Accounting production,24,23.6,1
+2024-08-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-08-01,Site 08,Other,10,9.8,0
+2024-08-01,Site 09,Accounting production,13,12.8,0
+2024-08-01,Site 09,Other,10,9.8,0
+2024-08-01,Site 10,Accounting production,17,16.8,1
+2024-08-01,Site 10,Other,13,12.2,0
+2024-08-01,Site 11,Accounting production,15,14.8,0
+2024-08-01,Site 11,Other,7,6.3999999999999995,1
+2024-08-01,Site 11,Support,5,5.0,0
+2024-08-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-08-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-08-01,Site 12,Legal & advisory,6,6.0,0
+2024-08-01,Site 12,Payroll,7,7.0,0
+2024-08-01,Site 13,Accounting production,20,19.6,0
+2024-08-01,Site 13,Other,10,10.0,0
+2024-08-01,Site 13,Payroll,5,4.8,0
+2024-08-01,Site 14,Accounting production,29,28.200000000000003,0
+2024-08-01,Site 14,Other,11,10.8,0
+2024-08-01,Site 15,Accounting production,19,18.8,0
+2024-08-01,Site 15,Other,10,10.0,1
+2024-08-01,Site 16,Accounting production,17,16.6,0
+2024-08-01,Site 16,Other,7,6.8,2
+2024-08-01,Site 17,Accounting production,15,14.4,0
+2024-08-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-08-01,Site 17,Other,6,5.8,0
+2024-08-01,Site 17,Payroll,5,4.3999999999999995,0
+2024-08-01,Site 18,Accounting production,14,13.8,0
+2024-08-01,Site 18,Other,6,5.6,0
+2024-08-01,Site 19,Accounting production,20,19.8,1
+2024-08-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-08-01,Site 19,Other,6,5.8,0
+2024-08-01,Site 19,Payroll,7,6.8,0
+2024-09-01,Site 01,Accounting production,47,45.6,0
+2024-09-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-09-01,Site 01,Legal & advisory,8,8.0,0
+2024-09-01,Site 01,Payroll,7,7.0,0
+2024-09-01,Site 01,Support,9,8.399999999999999,0
+2024-09-01,Site 02,Accounting production,20,19.4,0
+2024-09-01,Site 02,Other,7,6.8,0
+2024-09-01,Site 02,Support,7,7.0,0
+2024-09-01,Site 03,Accounting production,28,27.0,0
+2024-09-01,Site 03,Other,10,9.6,0
+2024-09-01,Site 03,Payroll,6,6.0,0
+2024-09-01,Site 04,Accounting production,29,28.0,0
+2024-09-01,Site 04,Other,6,5.8,0
+2024-09-01,Site 04,Payroll,5,4.4,0
+2024-09-01,Site 05,Accounting production,15,14.8,1
+2024-09-01,Site 05,Other,6,6.0,0
+2024-09-01,Site 06,Accounting production,29,28.200000000000003,1
+2024-09-01,Site 06,Other,16,15.600000000000001,0
+2024-09-01,Site 07,Accounting production,25,24.2,0
+2024-09-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-09-01,Site 07,Other,8,7.8,0
+2024-09-01,Site 08,Accounting production,24,23.6,0
+2024-09-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-09-01,Site 08,Other,10,9.8,0
+2024-09-01,Site 09,Accounting production,13,12.8,0
+2024-09-01,Site 09,Other,10,9.8,0
+2024-09-01,Site 10,Accounting production,18,17.8,0
+2024-09-01,Site 10,Other,12,11.4,1
+2024-09-01,Site 11,Accounting production,15,14.600000000000001,1
+2024-09-01,Site 11,Other,7,6.3999999999999995,0
+2024-09-01,Site 11,Support,5,5.0,0
+2024-09-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-09-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-09-01,Site 12,Legal & advisory,6,6.0,0
+2024-09-01,Site 12,Payroll,7,7.0,0
+2024-09-01,Site 13,Accounting production,20,19.6,0
+2024-09-01,Site 13,Other,10,10.0,0
+2024-09-01,Site 13,Payroll,5,4.8,0
+2024-09-01,Site 14,Accounting production,29,28.200000000000003,0
+2024-09-01,Site 14,Other,11,10.8,0
+2024-09-01,Site 15,Accounting production,18,17.8,1
+2024-09-01,Site 15,Other,11,11.0,0
+2024-09-01,Site 16,Accounting production,16,15.6,1
+2024-09-01,Site 16,Other,8,7.8,0
+2024-09-01,Site 17,Accounting production,15,14.4,0
+2024-09-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-09-01,Site 17,Other,5,4.8,1
+2024-09-01,Site 17,Payroll,6,5.3999999999999995,0
+2024-09-01,Site 18,Accounting production,14,13.8,0
+2024-09-01,Site 18,Other,6,5.6,0
+2024-09-01,Site 19,Accounting production,21,20.8,0
+2024-09-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-09-01,Site 19,Other,6,5.8,0
+2024-09-01,Site 19,Payroll,7,6.8,0
+2024-10-01,Site 01,Accounting production,47,45.6,0
+2024-10-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-10-01,Site 01,Legal & advisory,8,8.0,0
+2024-10-01,Site 01,Payroll,7,7.0,0
+2024-10-01,Site 01,Support,9,8.399999999999999,0
+2024-10-01,Site 02,Accounting production,20,19.4,0
+2024-10-01,Site 02,Other,7,6.8,0
+2024-10-01,Site 02,Support,6,6.0,1
+2024-10-01,Site 03,Accounting production,28,27.0,0
+2024-10-01,Site 03,Other,10,9.6,0
+2024-10-01,Site 03,Payroll,6,6.0,0
+2024-10-01,Site 04,Accounting production,29,28.0,0
+2024-10-01,Site 04,Other,6,5.8,0
+2024-10-01,Site 04,Payroll,5,4.4,0
+2024-10-01,Site 05,Accounting production,15,14.8,0
+2024-10-01,Site 05,Other,6,6.0,0
+2024-10-01,Site 06,Accounting production,29,28.200000000000003,0
+2024-10-01,Site 06,Other,16,15.600000000000001,0
+2024-10-01,Site 07,Accounting production,25,24.2,0
+2024-10-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-10-01,Site 07,Other,8,7.8,0
+2024-10-01,Site 08,Accounting production,25,24.6,0
+2024-10-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-10-01,Site 08,Other,9,8.8,1
+2024-10-01,Site 09,Accounting production,13,12.8,0
+2024-10-01,Site 09,Other,10,9.8,0
+2024-10-01,Site 10,Accounting production,19,18.6,0
+2024-10-01,Site 10,Other,12,11.4,0
+2024-10-01,Site 11,Accounting production,15,14.600000000000001,0
+2024-10-01,Site 11,Other,7,6.3999999999999995,1
+2024-10-01,Site 11,Support,5,5.0,0
+2024-10-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-10-01,Site 12,Chartered accountants & managers,6,6.0,0
+2024-10-01,Site 12,Legal & advisory,6,6.0,0
+2024-10-01,Site 12,Payroll,7,7.0,0
+2024-10-01,Site 13,Accounting production,19,18.6,1
+2024-10-01,Site 13,Other,10,10.0,0
+2024-10-01,Site 13,Payroll,5,4.8,0
+2024-10-01,Site 14,Accounting production,28,27.200000000000003,1
+2024-10-01,Site 14,Other,11,10.8,0
+2024-10-01,Site 15,Accounting production,18,17.8,0
+2024-10-01,Site 15,Other,11,11.0,0
+2024-10-01,Site 16,Accounting production,16,15.6,0
+2024-10-01,Site 16,Other,9,8.8,0
+2024-10-01,Site 17,Accounting production,15,14.4,0
+2024-10-01,Site 17,Chartered accountants & managers,5,4.6,1
+2024-10-01,Site 17,Other,5,4.8,0
+2024-10-01,Site 17,Payroll,6,5.3999999999999995,0
+2024-10-01,Site 18,Accounting production,14,13.8,0
+2024-10-01,Site 18,Other,6,5.6,0
+2024-10-01,Site 19,Accounting production,20,19.8,1
+2024-10-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-10-01,Site 19,Other,6,5.8,0
+2024-10-01,Site 19,Payroll,7,6.8,0
+2024-11-01,Site 01,Accounting production,47,45.6,0
+2024-11-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-11-01,Site 01,Legal & advisory,8,8.0,0
+2024-11-01,Site 01,Payroll,7,7.0,0
+2024-11-01,Site 01,Support,9,8.399999999999999,0
+2024-11-01,Site 02,Accounting production,20,19.4,0
+2024-11-01,Site 02,Other,7,6.8,0
+2024-11-01,Site 02,Support,6,6.0,0
+2024-11-01,Site 03,Accounting production,28,27.0,0
+2024-11-01,Site 03,Other,10,9.6,0
+2024-11-01,Site 03,Payroll,6,6.0,0
+2024-11-01,Site 04,Accounting production,29,28.0,0
+2024-11-01,Site 04,Other,6,5.8,0
+2024-11-01,Site 04,Payroll,5,4.4,0
+2024-11-01,Site 05,Accounting production,15,14.8,0
+2024-11-01,Site 05,Other,6,6.0,0
+2024-11-01,Site 06,Accounting production,29,28.200000000000003,0
+2024-11-01,Site 06,Other,16,15.600000000000001,0
+2024-11-01,Site 07,Accounting production,25,24.2,0
+2024-11-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-11-01,Site 07,Other,8,7.8,0
+2024-11-01,Site 08,Accounting production,25,24.6,0
+2024-11-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-11-01,Site 08,Other,9,8.8,0
+2024-11-01,Site 09,Accounting production,13,12.8,0
+2024-11-01,Site 09,Other,9,8.8,1
+2024-11-01,Site 10,Accounting production,19,18.6,0
+2024-11-01,Site 10,Other,12,11.4,1
+2024-11-01,Site 11,Accounting production,16,15.600000000000001,0
+2024-11-01,Site 11,Other,7,6.3999999999999995,0
+2024-11-01,Site 11,Support,5,5.0,0
+2024-11-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2024-11-01,Site 12,Chartered accountants & managers,5,5.0,1
+2024-11-01,Site 12,Legal & advisory,6,6.0,0
+2024-11-01,Site 12,Payroll,7,7.0,0
+2024-11-01,Site 13,Accounting production,20,19.6,0
+2024-11-01,Site 13,Other,10,10.0,0
+2024-11-01,Site 13,Payroll,5,4.8,0
+2024-11-01,Site 14,Accounting production,28,27.200000000000003,0
+2024-11-01,Site 14,Other,11,10.8,0
+2024-11-01,Site 15,Accounting production,18,17.8,0
+2024-11-01,Site 15,Other,11,11.0,0
+2024-11-01,Site 16,Accounting production,17,16.6,0
+2024-11-01,Site 16,Other,9,8.8,0
+2024-11-01,Site 17,Accounting production,15,14.4,0
+2024-11-01,Site 17,Chartered accountants & managers,5,4.6,0
+2024-11-01,Site 17,Other,5,4.8,0
+2024-11-01,Site 17,Payroll,6,5.3999999999999995,0
+2024-11-01,Site 18,Accounting production,14,13.8,0
+2024-11-01,Site 18,Other,6,5.6,0
+2024-11-01,Site 19,Accounting production,20,19.8,0
+2024-11-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-11-01,Site 19,Other,6,5.8,0
+2024-11-01,Site 19,Payroll,7,6.8,0
+2024-12-01,Site 01,Accounting production,47,45.6,0
+2024-12-01,Site 01,Chartered accountants & managers,8,7.8,0
+2024-12-01,Site 01,Legal & advisory,8,8.0,0
+2024-12-01,Site 01,Payroll,7,7.0,0
+2024-12-01,Site 01,Support,8,7.3999999999999995,1
+2024-12-01,Site 02,Accounting production,20,19.4,0
+2024-12-01,Site 02,Other,7,6.8,0
+2024-12-01,Site 02,Support,7,7.0,0
+2024-12-01,Site 03,Accounting production,28,27.0,0
+2024-12-01,Site 03,Other,10,9.6,0
+2024-12-01,Site 03,Payroll,6,6.0,0
+2024-12-01,Site 04,Accounting production,29,28.0,0
+2024-12-01,Site 04,Other,6,5.8,0
+2024-12-01,Site 04,Payroll,5,4.4,0
+2024-12-01,Site 05,Accounting production,16,15.8,0
+2024-12-01,Site 05,Other,6,6.0,0
+2024-12-01,Site 06,Accounting production,30,29.200000000000003,0
+2024-12-01,Site 06,Other,16,15.600000000000001,0
+2024-12-01,Site 07,Accounting production,25,24.2,0
+2024-12-01,Site 07,Chartered accountants & managers,6,5.8,0
+2024-12-01,Site 07,Other,8,7.8,0
+2024-12-01,Site 08,Accounting production,25,24.6,0
+2024-12-01,Site 08,Chartered accountants & managers,7,6.8,0
+2024-12-01,Site 08,Other,10,9.8,0
+2024-12-01,Site 09,Accounting production,13,12.8,0
+2024-12-01,Site 09,Other,9,8.8,0
+2024-12-01,Site 10,Accounting production,19,18.6,0
+2024-12-01,Site 10,Other,11,10.4,1
+2024-12-01,Site 11,Accounting production,16,15.600000000000001,0
+2024-12-01,Site 11,Other,7,6.3999999999999995,0
+2024-12-01,Site 11,Support,5,5.0,0
+2024-12-01,Site 12,Accounting production & other,25,24.000000000000004,1
+2024-12-01,Site 12,Chartered accountants & managers,5,5.0,0
+2024-12-01,Site 12,Legal & advisory,6,6.0,0
+2024-12-01,Site 12,Payroll,7,7.0,0
+2024-12-01,Site 13,Accounting production,20,19.6,0
+2024-12-01,Site 13,Other,10,10.0,0
+2024-12-01,Site 13,Payroll,5,4.8,0
+2024-12-01,Site 14,Accounting production,28,27.200000000000003,0
+2024-12-01,Site 14,Other,11,10.8,0
+2024-12-01,Site 15,Accounting production,19,18.8,0
+2024-12-01,Site 15,Other,11,11.0,0
+2024-12-01,Site 16,Accounting production,17,16.6,0
+2024-12-01,Site 16,Other,9,8.8,0
+2024-12-01,Site 17,Accounting production,14,13.600000000000001,1
+2024-12-01,Site 17,Chartered accountants & managers,6,5.6,0
+2024-12-01,Site 17,Other,6,5.8,0
+2024-12-01,Site 17,Payroll,6,5.3999999999999995,0
+2024-12-01,Site 18,Accounting production,14,13.8,0
+2024-12-01,Site 18,Other,6,5.6,0
+2024-12-01,Site 19,Accounting production,20,19.8,0
+2024-12-01,Site 19,Chartered accountants & managers,7,6.6,0
+2024-12-01,Site 19,Other,6,5.8,0
+2024-12-01,Site 19,Payroll,7,6.8,0
+2025-01-01,Site 01,Accounting production,46,44.6,1
+2025-01-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-01-01,Site 01,Legal & advisory,8,8.0,0
+2025-01-01,Site 01,Payroll,7,7.0,0
+2025-01-01,Site 01,Support,8,7.3999999999999995,0
+2025-01-01,Site 02,Accounting production,19,18.4,1
+2025-01-01,Site 02,Other,7,6.8,0
+2025-01-01,Site 02,Support,7,7.0,0
+2025-01-01,Site 03,Accounting production,28,27.0,0
+2025-01-01,Site 03,Other,10,9.6,0
+2025-01-01,Site 03,Payroll,6,6.0,0
+2025-01-01,Site 04,Accounting production,29,28.0,0
+2025-01-01,Site 04,Other,6,5.8,0
+2025-01-01,Site 04,Payroll,5,4.4,0
+2025-01-01,Site 05,Accounting production,16,15.8,0
+2025-01-01,Site 05,Other,6,6.0,0
+2025-01-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-01-01,Site 06,Other,16,15.600000000000001,0
+2025-01-01,Site 07,Accounting production,25,24.2,0
+2025-01-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-01-01,Site 07,Other,8,7.8,0
+2025-01-01,Site 08,Accounting production,25,24.6,0
+2025-01-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-01-01,Site 08,Other,10,9.8,0
+2025-01-01,Site 09,Accounting production,13,12.8,0
+2025-01-01,Site 09,Other,10,9.8,0
+2025-01-01,Site 10,Accounting production,19,18.6,0
+2025-01-01,Site 10,Other,12,11.2,0
+2025-01-01,Site 11,Accounting production,16,15.600000000000001,0
+2025-01-01,Site 11,Other,8,7.3999999999999995,0
+2025-01-01,Site 11,Support,5,5.0,0
+2025-01-01,Site 12,Accounting production & other,25,24.000000000000004,0
+2025-01-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-01-01,Site 12,Legal & advisory,6,6.0,0
+2025-01-01,Site 12,Payroll,6,6.0,1
+2025-01-01,Site 13,Accounting production,20,19.6,0
+2025-01-01,Site 13,Other,10,10.0,0
+2025-01-01,Site 13,Payroll,5,4.8,0
+2025-01-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-01-01,Site 14,Other,10,9.8,1
+2025-01-01,Site 15,Accounting production,19,18.8,0
+2025-01-01,Site 15,Other,11,11.0,0
+2025-01-01,Site 16,Accounting production,17,16.6,0
+2025-01-01,Site 16,Other,9,8.8,0
+2025-01-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-01-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-01-01,Site 17,Other,6,5.8,0
+2025-01-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-01-01,Site 18,Accounting production,14,13.8,0
+2025-01-01,Site 18,Other,6,5.6,0
+2025-01-01,Site 19,Accounting production,21,20.8,0
+2025-01-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-01-01,Site 19,Other,6,5.8,0
+2025-01-01,Site 19,Payroll,7,6.8,0
+2025-02-01,Site 01,Accounting production,46,44.6,0
+2025-02-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-02-01,Site 01,Legal & advisory,8,8.0,0
+2025-02-01,Site 01,Payroll,7,7.0,0
+2025-02-01,Site 01,Support,9,8.399999999999999,0
+2025-02-01,Site 02,Accounting production,19,18.4,0
+2025-02-01,Site 02,Other,7,6.8,0
+2025-02-01,Site 02,Support,7,7.0,0
+2025-02-01,Site 03,Accounting production,27,26.0,1
+2025-02-01,Site 03,Other,10,9.6,0
+2025-02-01,Site 03,Payroll,6,6.0,0
+2025-02-01,Site 04,Accounting production,29,28.0,0
+2025-02-01,Site 04,Other,6,5.8,0
+2025-02-01,Site 04,Payroll,5,4.4,0
+2025-02-01,Site 05,Accounting production,16,15.8,0
+2025-02-01,Site 05,Other,6,6.0,0
+2025-02-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-02-01,Site 06,Other,16,15.600000000000001,0
+2025-02-01,Site 07,Accounting production,25,24.2,0
+2025-02-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-02-01,Site 07,Other,8,7.8,0
+2025-02-01,Site 08,Accounting production,25,24.6,0
+2025-02-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-02-01,Site 08,Other,10,9.8,0
+2025-02-01,Site 09,Accounting production,13,12.8,0
+2025-02-01,Site 09,Other,10,9.8,0
+2025-02-01,Site 10,Accounting production,18,17.8,1
+2025-02-01,Site 10,Other,12,11.2,0
+2025-02-01,Site 11,Accounting production,16,15.600000000000001,0
+2025-02-01,Site 11,Other,8,7.3999999999999995,0
+2025-02-01,Site 11,Support,5,5.0,0
+2025-02-01,Site 12,Accounting production & other,24,23.000000000000004,1
+2025-02-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-02-01,Site 12,Legal & advisory,6,6.0,0
+2025-02-01,Site 12,Payroll,6,6.0,0
+2025-02-01,Site 13,Accounting production,20,19.6,0
+2025-02-01,Site 13,Other,10,10.0,0
+2025-02-01,Site 13,Payroll,5,4.8,0
+2025-02-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-02-01,Site 14,Other,10,9.8,0
+2025-02-01,Site 15,Accounting production,19,18.8,0
+2025-02-01,Site 15,Other,11,11.0,0
+2025-02-01,Site 16,Accounting production,17,16.6,0
+2025-02-01,Site 16,Other,9,8.8,0
+2025-02-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-02-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-02-01,Site 17,Other,6,5.8,0
+2025-02-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-02-01,Site 18,Accounting production,14,13.8,0
+2025-02-01,Site 18,Other,6,5.6,0
+2025-02-01,Site 19,Accounting production,21,20.8,0
+2025-02-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-02-01,Site 19,Other,6,5.8,0
+2025-02-01,Site 19,Payroll,7,6.8,0
+2025-03-01,Site 01,Accounting production,45,43.8,1
+2025-03-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-03-01,Site 01,Legal & advisory,8,8.0,0
+2025-03-01,Site 01,Payroll,7,7.0,0
+2025-03-01,Site 01,Support,9,8.399999999999999,0
+2025-03-01,Site 02,Accounting production,19,18.4,1
+2025-03-01,Site 02,Other,7,6.8,0
+2025-03-01,Site 02,Support,7,7.0,0
+2025-03-01,Site 03,Accounting production,27,26.0,0
+2025-03-01,Site 03,Other,10,9.6,0
+2025-03-01,Site 03,Payroll,6,6.0,0
+2025-03-01,Site 04,Accounting production,29,28.0,0
+2025-03-01,Site 04,Other,6,5.8,0
+2025-03-01,Site 04,Payroll,5,4.4,0
+2025-03-01,Site 05,Accounting production,16,15.8,0
+2025-03-01,Site 05,Other,6,6.0,0
+2025-03-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-03-01,Site 06,Other,15,14.600000000000001,1
+2025-03-01,Site 07,Accounting production,25,24.2,0
+2025-03-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-03-01,Site 07,Other,8,7.8,0
+2025-03-01,Site 08,Accounting production,25,24.6,0
+2025-03-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-03-01,Site 08,Other,9,8.8,1
+2025-03-01,Site 09,Accounting production,13,12.8,0
+2025-03-01,Site 09,Other,10,9.8,0
+2025-03-01,Site 10,Accounting production,18,17.8,0
+2025-03-01,Site 10,Other,13,12.2,0
+2025-03-01,Site 11,Accounting production,16,15.600000000000001,0
+2025-03-01,Site 11,Other,8,7.3999999999999995,0
+2025-03-01,Site 11,Support,5,5.0,0
+2025-03-01,Site 12,Accounting production & other,25,24.000000000000004,0
+2025-03-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-03-01,Site 12,Legal & advisory,6,6.0,0
+2025-03-01,Site 12,Payroll,7,7.0,0
+2025-03-01,Site 13,Accounting production,20,19.6,0
+2025-03-01,Site 13,Other,10,10.0,0
+2025-03-01,Site 13,Payroll,5,4.8,0
+2025-03-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-03-01,Site 14,Other,11,10.8,0
+2025-03-01,Site 15,Accounting production,19,18.8,0
+2025-03-01,Site 15,Other,11,11.0,0
+2025-03-01,Site 16,Accounting production,17,16.6,0
+2025-03-01,Site 16,Other,9,8.8,0
+2025-03-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-03-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-03-01,Site 17,Other,6,5.8,0
+2025-03-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-03-01,Site 18,Accounting production,13,12.8,1
+2025-03-01,Site 18,Other,6,5.6,0
+2025-03-01,Site 19,Accounting production,21,20.8,0
+2025-03-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-03-01,Site 19,Other,6,5.8,0
+2025-03-01,Site 19,Payroll,7,6.8,0
+2025-04-01,Site 01,Accounting production,46,44.8,0
+2025-04-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-04-01,Site 01,Legal & advisory,8,8.0,0
+2025-04-01,Site 01,Payroll,7,7.0,0
+2025-04-01,Site 01,Support,9,8.399999999999999,0
+2025-04-01,Site 02,Accounting production,19,18.4,0
+2025-04-01,Site 02,Other,6,5.8,1
+2025-04-01,Site 02,Support,7,7.0,0
+2025-04-01,Site 03,Accounting production,28,27.0,0
+2025-04-01,Site 03,Other,10,9.6,0
+2025-04-01,Site 03,Payroll,6,6.0,0
+2025-04-01,Site 04,Accounting production,29,28.0,0
+2025-04-01,Site 04,Other,6,5.8,0
+2025-04-01,Site 04,Payroll,5,4.4,0
+2025-04-01,Site 05,Accounting production,15,14.8,1
+2025-04-01,Site 05,Other,6,6.0,0
+2025-04-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-04-01,Site 06,Other,15,14.600000000000001,0
+2025-04-01,Site 07,Accounting production,24,23.2,1
+2025-04-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-04-01,Site 07,Other,8,7.8,0
+2025-04-01,Site 08,Accounting production,24,23.8,1
+2025-04-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-04-01,Site 08,Other,10,9.8,0
+2025-04-01,Site 09,Accounting production,13,12.8,0
+2025-04-01,Site 09,Other,10,9.8,0
+2025-04-01,Site 10,Accounting production,18,17.8,0
+2025-04-01,Site 10,Other,13,12.2,0
+2025-04-01,Site 11,Accounting production,16,15.600000000000001,0
+2025-04-01,Site 11,Other,8,7.3999999999999995,0
+2025-04-01,Site 11,Support,5,5.0,0
+2025-04-01,Site 12,Accounting production & other,25,24.000000000000004,0
+2025-04-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-04-01,Site 12,Legal & advisory,6,6.0,0
+2025-04-01,Site 12,Payroll,7,7.0,0
+2025-04-01,Site 13,Accounting production,20,19.6,0
+2025-04-01,Site 13,Other,10,10.0,0
+2025-04-01,Site 13,Payroll,5,4.8,0
+2025-04-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-04-01,Site 14,Other,11,10.8,0
+2025-04-01,Site 15,Accounting production,19,18.8,0
+2025-04-01,Site 15,Other,11,11.0,0
+2025-04-01,Site 16,Accounting production,17,16.6,0
+2025-04-01,Site 16,Other,9,8.8,0
+2025-04-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-04-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-04-01,Site 17,Other,6,5.8,0
+2025-04-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-04-01,Site 18,Accounting production,13,12.8,0
+2025-04-01,Site 18,Other,6,5.6,0
+2025-04-01,Site 19,Accounting production,21,20.8,0
+2025-04-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-04-01,Site 19,Other,6,5.8,0
+2025-04-01,Site 19,Payroll,7,6.8,0
+2025-05-01,Site 01,Accounting production,47,45.599999999999994,0
+2025-05-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-05-01,Site 01,Legal & advisory,8,8.0,0
+2025-05-01,Site 01,Payroll,7,7.0,0
+2025-05-01,Site 01,Support,9,8.399999999999999,0
+2025-05-01,Site 02,Accounting production,19,18.4,0
+2025-05-01,Site 02,Other,6,5.8,0
+2025-05-01,Site 02,Support,7,7.0,0
+2025-05-01,Site 03,Accounting production,28,27.0,0
+2025-05-01,Site 03,Other,9,8.6,1
+2025-05-01,Site 03,Payroll,6,6.0,0
+2025-05-01,Site 04,Accounting production,29,28.0,0
+2025-05-01,Site 04,Other,6,5.8,0
+2025-05-01,Site 04,Payroll,5,4.4,0
+2025-05-01,Site 05,Accounting production,16,15.8,0
+2025-05-01,Site 05,Other,6,6.0,0
+2025-05-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-05-01,Site 06,Other,16,15.600000000000001,0
+2025-05-01,Site 07,Accounting production,24,23.2,0
+2025-05-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-05-01,Site 07,Other,8,7.8,0
+2025-05-01,Site 08,Accounting production,24,23.8,0
+2025-05-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-05-01,Site 08,Other,10,9.8,0
+2025-05-01,Site 09,Accounting production,13,12.8,0
+2025-05-01,Site 09,Other,10,9.8,0
+2025-05-01,Site 10,Accounting production,19,18.6,0
+2025-05-01,Site 10,Other,13,12.2,0
+2025-05-01,Site 11,Accounting production,15,14.600000000000001,1
+2025-05-01,Site 11,Other,8,7.3999999999999995,0
+2025-05-01,Site 11,Support,5,5.0,0
+2025-05-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2025-05-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-05-01,Site 12,Legal & advisory,6,6.0,0
+2025-05-01,Site 12,Payroll,7,7.0,0
+2025-05-01,Site 13,Accounting production,20,19.6,0
+2025-05-01,Site 13,Other,10,10.0,0
+2025-05-01,Site 13,Payroll,5,4.8,0
+2025-05-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-05-01,Site 14,Other,11,10.8,0
+2025-05-01,Site 15,Accounting production,19,18.8,0
+2025-05-01,Site 15,Other,11,11.0,0
+2025-05-01,Site 16,Accounting production,17,16.6,0
+2025-05-01,Site 16,Other,9,8.8,0
+2025-05-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-05-01,Site 17,Chartered accountants & managers,5,4.6,1
+2025-05-01,Site 17,Other,6,5.8,0
+2025-05-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-05-01,Site 18,Accounting production,13,12.8,0
+2025-05-01,Site 18,Other,6,5.6,0
+2025-05-01,Site 19,Accounting production,19,18.8,2
+2025-05-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-05-01,Site 19,Other,6,5.8,0
+2025-05-01,Site 19,Payroll,7,6.8,0
+2025-06-01,Site 01,Accounting production,47,45.599999999999994,0
+2025-06-01,Site 01,Chartered accountants & managers,7,6.8,1
+2025-06-01,Site 01,Legal & advisory,8,8.0,0
+2025-06-01,Site 01,Payroll,7,7.0,0
+2025-06-01,Site 01,Support,9,8.399999999999999,0
+2025-06-01,Site 02,Accounting production,20,19.4,0
+2025-06-01,Site 02,Other,6,6.0,1
+2025-06-01,Site 02,Support,7,7.0,0
+2025-06-01,Site 03,Accounting production,28,27.0,0
+2025-06-01,Site 03,Other,9,8.6,0
+2025-06-01,Site 03,Payroll,6,6.0,0
+2025-06-01,Site 04,Accounting production,29,28.0,0
+2025-06-01,Site 04,Other,6,5.8,0
+2025-06-01,Site 04,Payroll,5,4.4,0
+2025-06-01,Site 05,Accounting production,16,15.8,0
+2025-06-01,Site 05,Other,6,6.0,0
+2025-06-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-06-01,Site 06,Other,16,15.600000000000001,0
+2025-06-01,Site 07,Accounting production,24,23.2,1
+2025-06-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-06-01,Site 07,Other,8,7.8,0
+2025-06-01,Site 08,Accounting production,25,24.6,0
+2025-06-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-06-01,Site 08,Other,10,9.8,0
+2025-06-01,Site 09,Accounting production,13,12.8,0
+2025-06-01,Site 09,Other,10,9.8,0
+2025-06-01,Site 10,Accounting production,19,18.6,0
+2025-06-01,Site 10,Other,13,12.2,0
+2025-06-01,Site 11,Accounting production,15,14.600000000000001,0
+2025-06-01,Site 11,Other,8,7.3999999999999995,0
+2025-06-01,Site 11,Support,5,5.0,0
+2025-06-01,Site 12,Accounting production & other,25,24.000000000000004,1
+2025-06-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-06-01,Site 12,Legal & advisory,6,6.0,0
+2025-06-01,Site 12,Payroll,7,7.0,0
+2025-06-01,Site 13,Accounting production,19,18.6,1
+2025-06-01,Site 13,Other,10,10.0,0
+2025-06-01,Site 13,Payroll,5,4.8,0
+2025-06-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-06-01,Site 14,Other,11,10.8,0
+2025-06-01,Site 15,Accounting production,19,18.8,0
+2025-06-01,Site 15,Other,11,11.0,0
+2025-06-01,Site 16,Accounting production,17,16.6,0
+2025-06-01,Site 16,Other,9,8.8,0
+2025-06-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-06-01,Site 17,Chartered accountants & managers,5,4.6,0
+2025-06-01,Site 17,Other,6,5.8,0
+2025-06-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-06-01,Site 18,Accounting production,14,13.8,0
+2025-06-01,Site 18,Other,6,5.6,0
+2025-06-01,Site 19,Accounting production,19,18.8,0
+2025-06-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-06-01,Site 19,Other,6,5.8,0
+2025-06-01,Site 19,Payroll,7,6.8,0
+2025-07-01,Site 01,Accounting production,47,45.599999999999994,0
+2025-07-01,Site 01,Chartered accountants & managers,7,6.8,0
+2025-07-01,Site 01,Legal & advisory,8,8.0,0
+2025-07-01,Site 01,Payroll,7,7.0,0
+2025-07-01,Site 01,Support,9,8.399999999999999,0
+2025-07-01,Site 02,Accounting production,20,19.4,0
+2025-07-01,Site 02,Other,6,6.0,0
+2025-07-01,Site 02,Support,7,7.0,0
+2025-07-01,Site 03,Accounting production,28,27.0,0
+2025-07-01,Site 03,Other,9,8.6,0
+2025-07-01,Site 03,Payroll,6,6.0,0
+2025-07-01,Site 04,Accounting production,29,28.0,0
+2025-07-01,Site 04,Other,6,5.8,0
+2025-07-01,Site 04,Payroll,5,4.4,0
+2025-07-01,Site 05,Accounting production,15,15.0,1
+2025-07-01,Site 05,Other,6,6.0,0
+2025-07-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-07-01,Site 06,Other,16,15.600000000000001,0
+2025-07-01,Site 07,Accounting production,24,23.2,0
+2025-07-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-07-01,Site 07,Other,8,7.8,0
+2025-07-01,Site 08,Accounting production,25,24.6,0
+2025-07-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-07-01,Site 08,Other,10,9.8,0
+2025-07-01,Site 09,Accounting production,12,11.8,1
+2025-07-01,Site 09,Other,10,9.8,0
+2025-07-01,Site 10,Accounting production,19,18.6,0
+2025-07-01,Site 10,Other,13,12.2,0
+2025-07-01,Site 11,Accounting production,15,14.600000000000001,0
+2025-07-01,Site 11,Other,8,7.3999999999999995,0
+2025-07-01,Site 11,Support,5,5.0,0
+2025-07-01,Site 12,Accounting production & other,25,24.000000000000004,0
+2025-07-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-07-01,Site 12,Legal & advisory,6,6.0,0
+2025-07-01,Site 12,Payroll,7,7.0,0
+2025-07-01,Site 13,Accounting production,20,19.6,0
+2025-07-01,Site 13,Other,10,10.0,0
+2025-07-01,Site 13,Payroll,5,4.8,0
+2025-07-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-07-01,Site 14,Other,11,10.8,0
+2025-07-01,Site 15,Accounting production,18,18.0,1
+2025-07-01,Site 15,Other,11,11.0,0
+2025-07-01,Site 16,Accounting production,17,16.6,0
+2025-07-01,Site 16,Other,9,8.8,0
+2025-07-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-07-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-07-01,Site 17,Other,6,5.8,0
+2025-07-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-07-01,Site 18,Accounting production,14,13.8,0
+2025-07-01,Site 18,Other,6,5.6,0
+2025-07-01,Site 19,Accounting production,20,19.8,0
+2025-07-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-07-01,Site 19,Other,6,5.8,0
+2025-07-01,Site 19,Payroll,7,6.8,0
+2025-08-01,Site 01,Accounting production,47,45.599999999999994,0
+2025-08-01,Site 01,Chartered accountants & managers,7,6.8,0
+2025-08-01,Site 01,Legal & advisory,8,8.0,0
+2025-08-01,Site 01,Payroll,7,7.0,0
+2025-08-01,Site 01,Support,9,8.399999999999999,0
+2025-08-01,Site 02,Accounting production,20,19.4,0
+2025-08-01,Site 02,Other,6,6.0,0
+2025-08-01,Site 02,Support,7,7.0,0
+2025-08-01,Site 03,Accounting production,28,27.0,0
+2025-08-01,Site 03,Other,10,9.6,0
+2025-08-01,Site 03,Payroll,6,6.0,0
+2025-08-01,Site 04,Accounting production,29,28.0,0
+2025-08-01,Site 04,Other,6,5.8,0
+2025-08-01,Site 04,Payroll,5,4.4,0
+2025-08-01,Site 05,Accounting production,15,15.0,0
+2025-08-01,Site 05,Other,6,6.0,0
+2025-08-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-08-01,Site 06,Other,16,15.600000000000001,0
+2025-08-01,Site 07,Accounting production,23,22.2,1
+2025-08-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-08-01,Site 07,Other,8,7.8,0
+2025-08-01,Site 08,Accounting production,25,24.6,0
+2025-08-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-08-01,Site 08,Other,10,9.8,0
+2025-08-01,Site 09,Accounting production,11,10.8,1
+2025-08-01,Site 09,Other,10,9.8,0
+2025-08-01,Site 10,Accounting production,19,18.6,0
+2025-08-01,Site 10,Other,13,12.2,0
+2025-08-01,Site 11,Accounting production,16,15.600000000000001,0
+2025-08-01,Site 11,Other,8,7.3999999999999995,0
+2025-08-01,Site 11,Support,5,5.0,0
+2025-08-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2025-08-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-08-01,Site 12,Legal & advisory,6,6.0,0
+2025-08-01,Site 12,Payroll,7,7.0,0
+2025-08-01,Site 13,Accounting production,20,19.6,0
+2025-08-01,Site 13,Other,10,10.0,0
+2025-08-01,Site 13,Payroll,5,4.8,0
+2025-08-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-08-01,Site 14,Other,11,10.8,0
+2025-08-01,Site 15,Accounting production,18,17.8,1
+2025-08-01,Site 15,Other,11,11.0,0
+2025-08-01,Site 16,Accounting production,17,16.6,0
+2025-08-01,Site 16,Other,9,8.8,0
+2025-08-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-08-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-08-01,Site 17,Other,6,5.8,0
+2025-08-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-08-01,Site 18,Accounting production,14,13.8,0
+2025-08-01,Site 18,Other,6,5.6,0
+2025-08-01,Site 19,Accounting production,21,20.8,0
+2025-08-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-08-01,Site 19,Other,6,5.8,0
+2025-08-01,Site 19,Payroll,7,6.8,0
+2025-09-01,Site 01,Accounting production,46,44.599999999999994,1
+2025-09-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-09-01,Site 01,Legal & advisory,8,8.0,0
+2025-09-01,Site 01,Payroll,7,7.0,0
+2025-09-01,Site 01,Support,9,8.399999999999999,0
+2025-09-01,Site 02,Accounting production,20,19.4,0
+2025-09-01,Site 02,Other,7,6.8,0
+2025-09-01,Site 02,Support,7,7.0,0
+2025-09-01,Site 03,Accounting production,27,26.0,1
+2025-09-01,Site 03,Other,10,9.6,0
+2025-09-01,Site 03,Payroll,6,6.0,0
+2025-09-01,Site 04,Accounting production,28,27.2,1
+2025-09-01,Site 04,Other,6,5.8,0
+2025-09-01,Site 04,Payroll,5,4.4,0
+2025-09-01,Site 05,Accounting production,15,15.0,0
+2025-09-01,Site 05,Other,6,6.0,0
+2025-09-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-09-01,Site 06,Other,16,15.600000000000001,0
+2025-09-01,Site 07,Accounting production,25,24.2,0
+2025-09-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-09-01,Site 07,Other,8,7.8,0
+2025-09-01,Site 08,Accounting production,25,24.6,0
+2025-09-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-09-01,Site 08,Other,10,9.8,0
+2025-09-01,Site 09,Accounting production,12,11.8,0
+2025-09-01,Site 09,Other,10,9.8,0
+2025-09-01,Site 10,Accounting production,19,18.6,0
+2025-09-01,Site 10,Other,13,12.2,0
+2025-09-01,Site 11,Accounting production,16,15.600000000000001,0
+2025-09-01,Site 11,Other,8,7.3999999999999995,0
+2025-09-01,Site 11,Support,5,5.0,0
+2025-09-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2025-09-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-09-01,Site 12,Legal & advisory,6,6.0,0
+2025-09-01,Site 12,Payroll,7,7.0,0
+2025-09-01,Site 13,Accounting production,20,19.6,0
+2025-09-01,Site 13,Other,10,10.0,0
+2025-09-01,Site 13,Payroll,5,4.8,0
+2025-09-01,Site 14,Accounting production,28,27.200000000000003,1
+2025-09-01,Site 14,Other,11,10.8,0
+2025-09-01,Site 15,Accounting production,18,17.8,0
+2025-09-01,Site 15,Other,11,11.0,0
+2025-09-01,Site 16,Accounting production,17,16.6,0
+2025-09-01,Site 16,Other,9,8.8,0
+2025-09-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-09-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-09-01,Site 17,Other,6,5.8,0
+2025-09-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-09-01,Site 18,Accounting production,14,13.8,0
+2025-09-01,Site 18,Other,6,5.6,0
+2025-09-01,Site 19,Accounting production,20,19.8,1
+2025-09-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-09-01,Site 19,Other,6,5.8,0
+2025-09-01,Site 19,Payroll,7,6.8,0
+2025-10-01,Site 01,Accounting production,45,43.8,2
+2025-10-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-10-01,Site 01,Legal & advisory,8,8.0,0
+2025-10-01,Site 01,Payroll,7,7.0,0
+2025-10-01,Site 01,Support,9,8.399999999999999,0
+2025-10-01,Site 02,Accounting production,20,19.4,0
+2025-10-01,Site 02,Other,7,6.8,0
+2025-10-01,Site 02,Support,7,7.0,0
+2025-10-01,Site 03,Accounting production,27,26.0,1
+2025-10-01,Site 03,Other,10,9.6,0
+2025-10-01,Site 03,Payroll,6,6.0,0
+2025-10-01,Site 04,Accounting production,28,27.2,0
+2025-10-01,Site 04,Other,5,5.0,1
+2025-10-01,Site 04,Payroll,5,4.4,0
+2025-10-01,Site 05,Accounting production,15,14.8,1
+2025-10-01,Site 05,Other,6,6.0,0
+2025-10-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-10-01,Site 06,Other,15,14.600000000000001,1
+2025-10-01,Site 07,Accounting production,25,24.2,0
+2025-10-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-10-01,Site 07,Other,8,7.8,0
+2025-10-01,Site 08,Accounting production,25,24.6,0
+2025-10-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-10-01,Site 08,Other,10,9.8,0
+2025-10-01,Site 09,Accounting production,12,11.8,0
+2025-10-01,Site 09,Other,10,9.8,0
+2025-10-01,Site 10,Accounting production,19,18.6,0
+2025-10-01,Site 10,Other,13,12.2,0
+2025-10-01,Site 11,Accounting production,15,14.8,1
+2025-10-01,Site 11,Other,8,7.3999999999999995,0
+2025-10-01,Site 11,Support,5,5.0,0
+2025-10-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2025-10-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-10-01,Site 12,Legal & advisory,5,5.0,1
+2025-10-01,Site 12,Payroll,7,7.0,0
+2025-10-01,Site 13,Accounting production,20,19.6,0
+2025-10-01,Site 13,Other,10,10.0,0
+2025-10-01,Site 13,Payroll,5,4.8,0
+2025-10-01,Site 14,Accounting production,28,27.200000000000003,0
+2025-10-01,Site 14,Other,11,10.8,0
+2025-10-01,Site 15,Accounting production,18,17.8,0
+2025-10-01,Site 15,Other,11,11.0,0
+2025-10-01,Site 16,Accounting production,17,16.6,0
+2025-10-01,Site 16,Other,8,7.8,1
+2025-10-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-10-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-10-01,Site 17,Other,6,5.8,0
+2025-10-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-10-01,Site 18,Accounting production,14,13.8,0
+2025-10-01,Site 18,Other,6,5.6,0
+2025-10-01,Site 19,Accounting production,21,20.8,0
+2025-10-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-10-01,Site 19,Other,6,5.8,0
+2025-10-01,Site 19,Payroll,7,6.8,0
+2025-11-01,Site 01,Accounting production,44,42.8,1
+2025-11-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-11-01,Site 01,Legal & advisory,8,8.0,0
+2025-11-01,Site 01,Payroll,7,7.0,0
+2025-11-01,Site 01,Support,9,8.399999999999999,0
+2025-11-01,Site 02,Accounting production,20,19.4,0
+2025-11-01,Site 02,Other,7,6.8,0
+2025-11-01,Site 02,Support,7,7.0,0
+2025-11-01,Site 03,Accounting production,26,25.0,1
+2025-11-01,Site 03,Other,10,9.6,0
+2025-11-01,Site 03,Payroll,6,6.0,0
+2025-11-01,Site 04,Accounting production,27,26.2,1
+2025-11-01,Site 04,Other,5,5.0,0
+2025-11-01,Site 04,Payroll,5,4.4,0
+2025-11-01,Site 05,Accounting production,15,14.8,0
+2025-11-01,Site 05,Other,6,6.0,0
+2025-11-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-11-01,Site 06,Other,15,14.600000000000001,0
+2025-11-01,Site 07,Accounting production,25,24.2,0
+2025-11-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-11-01,Site 07,Other,8,7.8,0
+2025-11-01,Site 08,Accounting production,25,24.6,0
+2025-11-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-11-01,Site 08,Other,10,9.8,0
+2025-11-01,Site 09,Accounting production,13,12.8,0
+2025-11-01,Site 09,Other,10,9.8,0
+2025-11-01,Site 10,Accounting production,19,18.6,0
+2025-11-01,Site 10,Other,13,12.2,0
+2025-11-01,Site 11,Accounting production,15,14.8,0
+2025-11-01,Site 11,Other,8,7.3999999999999995,0
+2025-11-01,Site 11,Support,5,5.0,0
+2025-11-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2025-11-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-11-01,Site 12,Legal & advisory,5,5.0,0
+2025-11-01,Site 12,Payroll,7,7.0,0
+2025-11-01,Site 13,Accounting production,20,19.6,0
+2025-11-01,Site 13,Other,10,10.0,0
+2025-11-01,Site 13,Payroll,5,4.8,0
+2025-11-01,Site 14,Accounting production,28,27.200000000000003,0
+2025-11-01,Site 14,Other,11,10.8,0
+2025-11-01,Site 15,Accounting production,19,18.8,0
+2025-11-01,Site 15,Other,11,11.0,0
+2025-11-01,Site 16,Accounting production,17,16.6,0
+2025-11-01,Site 16,Other,7,7.0,1
+2025-11-01,Site 17,Accounting production,15,14.400000000000002,0
+2025-11-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-11-01,Site 17,Other,6,5.8,0
+2025-11-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-11-01,Site 18,Accounting production,14,13.8,0
+2025-11-01,Site 18,Other,6,5.6,0
+2025-11-01,Site 19,Accounting production,21,20.8,0
+2025-11-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-11-01,Site 19,Other,6,5.8,0
+2025-11-01,Site 19,Payroll,7,6.8,0
+2025-12-01,Site 01,Accounting production,45,43.599999999999994,0
+2025-12-01,Site 01,Chartered accountants & managers,8,7.8,0
+2025-12-01,Site 01,Legal & advisory,8,8.0,0
+2025-12-01,Site 01,Payroll,7,7.0,0
+2025-12-01,Site 01,Support,9,8.399999999999999,0
+2025-12-01,Site 02,Accounting production,20,19.4,0
+2025-12-01,Site 02,Other,7,6.8,0
+2025-12-01,Site 02,Support,7,7.0,0
+2025-12-01,Site 03,Accounting production,27,26.0,0
+2025-12-01,Site 03,Other,10,9.6,0
+2025-12-01,Site 03,Payroll,6,6.0,0
+2025-12-01,Site 04,Accounting production,27,26.0,1
+2025-12-01,Site 04,Other,5,5.0,0
+2025-12-01,Site 04,Payroll,5,4.4,0
+2025-12-01,Site 05,Accounting production,15,14.8,0
+2025-12-01,Site 05,Other,6,6.0,0
+2025-12-01,Site 06,Accounting production,30,29.200000000000003,0
+2025-12-01,Site 06,Other,15,14.600000000000001,0
+2025-12-01,Site 07,Accounting production,25,24.2,0
+2025-12-01,Site 07,Chartered accountants & managers,6,5.8,0
+2025-12-01,Site 07,Other,8,7.8,0
+2025-12-01,Site 08,Accounting production,25,24.6,0
+2025-12-01,Site 08,Chartered accountants & managers,7,6.8,0
+2025-12-01,Site 08,Other,10,9.8,0
+2025-12-01,Site 09,Accounting production,13,12.8,0
+2025-12-01,Site 09,Other,10,9.8,0
+2025-12-01,Site 10,Accounting production,19,18.6,0
+2025-12-01,Site 10,Other,13,12.2,0
+2025-12-01,Site 11,Accounting production,14,13.8,1
+2025-12-01,Site 11,Other,8,7.3999999999999995,0
+2025-12-01,Site 11,Support,5,5.0,0
+2025-12-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2025-12-01,Site 12,Chartered accountants & managers,6,6.0,0
+2025-12-01,Site 12,Legal & advisory,5,5.0,0
+2025-12-01,Site 12,Payroll,6,6.0,1
+2025-12-01,Site 13,Accounting production,19,18.6,1
+2025-12-01,Site 13,Other,10,10.0,0
+2025-12-01,Site 13,Payroll,5,4.8,0
+2025-12-01,Site 14,Accounting production,29,28.200000000000003,0
+2025-12-01,Site 14,Other,11,10.8,0
+2025-12-01,Site 15,Accounting production,19,18.8,0
+2025-12-01,Site 15,Other,11,11.0,0
+2025-12-01,Site 16,Accounting production,17,16.6,0
+2025-12-01,Site 16,Other,9,8.8,0
+2025-12-01,Site 17,Accounting production,14,13.400000000000002,1
+2025-12-01,Site 17,Chartered accountants & managers,6,5.6,0
+2025-12-01,Site 17,Other,6,5.8,0
+2025-12-01,Site 17,Payroll,6,5.3999999999999995,0
+2025-12-01,Site 18,Accounting production,14,13.8,0
+2025-12-01,Site 18,Other,6,5.6,0
+2025-12-01,Site 19,Accounting production,21,20.8,0
+2025-12-01,Site 19,Chartered accountants & managers,7,6.6,0
+2025-12-01,Site 19,Other,6,5.8,0
+2025-12-01,Site 19,Payroll,7,6.8,0
+2026-01-01,Site 01,Accounting production,46,44.599999999999994,0
+2026-01-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-01-01,Site 01,Legal & advisory,7,7.0,1
+2026-01-01,Site 01,Payroll,9,9.0,0
+2026-01-01,Site 01,Support,9,8.399999999999999,0
+2026-01-01,Site 02,Accounting production,20,19.4,0
+2026-01-01,Site 02,Other,8,7.8,0
+2026-01-01,Site 02,Support,7,7.0,0
+2026-01-01,Site 03,Accounting production,28,27.0,0
+2026-01-01,Site 03,Other,10,9.6,0
+2026-01-01,Site 03,Payroll,8,8.0,0
+2026-01-01,Site 04,Accounting production,28,27.2,1
+2026-01-01,Site 04,Other,6,5.8,0
+2026-01-01,Site 04,Payroll,7,6.4,0
+2026-01-01,Site 05,Accounting production,16,15.8,0
+2026-01-01,Site 05,Other,7,7.0,0
+2026-01-01,Site 06,Accounting production,30,29.200000000000003,0
+2026-01-01,Site 06,Other,17,16.6,0
+2026-01-01,Site 07,Accounting production,25,24.2,0
+2026-01-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-01-01,Site 07,Other,8,7.8,0
+2026-01-01,Site 08,Accounting production,25,24.6,0
+2026-01-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-01-01,Site 08,Other,11,10.8,0
+2026-01-01,Site 09,Accounting production,13,12.8,0
+2026-01-01,Site 09,Other,11,10.8,0
+2026-01-01,Site 10,Accounting production,19,18.6,0
+2026-01-01,Site 10,Other,15,14.2,0
+2026-01-01,Site 11,Accounting production,15,14.600000000000001,0
+2026-01-01,Site 11,Other,8,7.3999999999999995,0
+2026-01-01,Site 11,Support,5,5.0,0
+2026-01-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-01-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-01-01,Site 12,Legal & advisory,6,6.0,0
+2026-01-01,Site 12,Payroll,8,8.0,0
+2026-01-01,Site 13,Accounting production,19,18.6,0
+2026-01-01,Site 13,Other,9,9.0,1
+2026-01-01,Site 13,Payroll,7,6.8,0
+2026-01-01,Site 14,Accounting production,28,27.200000000000003,1
+2026-01-01,Site 14,Other,12,11.8,0
+2026-01-01,Site 15,Accounting production,19,18.8,0
+2026-01-01,Site 15,Other,12,12.0,0
+2026-01-01,Site 16,Accounting production,17,16.6,0
+2026-01-01,Site 16,Other,10,9.8,0
+2026-01-01,Site 17,Accounting production,13,12.600000000000001,1
+2026-01-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-01-01,Site 17,Other,6,5.8,0
+2026-01-01,Site 17,Payroll,8,7.3999999999999995,0
+2026-01-01,Site 18,Accounting production,14,13.8,0
+2026-01-01,Site 18,Other,7,6.6,0
+2026-01-01,Site 19,Accounting production,20,19.8,1
+2026-01-01,Site 19,Chartered accountants & managers,6,5.6,1
+2026-01-01,Site 19,Other,6,5.8,0
+2026-01-01,Site 19,Payroll,9,8.8,0
+2026-02-01,Site 01,Accounting production,47,45.599999999999994,0
+2026-02-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-02-01,Site 01,Legal & advisory,7,7.0,0
+2026-02-01,Site 01,Payroll,9,9.0,0
+2026-02-01,Site 01,Support,9,8.399999999999999,0
+2026-02-01,Site 02,Accounting production,20,19.4,0
+2026-02-01,Site 02,Other,8,7.8,0
+2026-02-01,Site 02,Support,7,7.0,0
+2026-02-01,Site 03,Accounting production,27,26.0,1
+2026-02-01,Site 03,Other,10,9.6,0
+2026-02-01,Site 03,Payroll,8,8.0,0
+2026-02-01,Site 04,Accounting production,28,27.2,0
+2026-02-01,Site 04,Other,6,5.8,0
+2026-02-01,Site 04,Payroll,7,6.4,0
+2026-02-01,Site 05,Accounting production,15,14.8,1
+2026-02-01,Site 05,Other,7,7.0,0
+2026-02-01,Site 06,Accounting production,30,29.200000000000003,0
+2026-02-01,Site 06,Other,17,16.6,0
+2026-02-01,Site 07,Accounting production,22,21.4,3
+2026-02-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-02-01,Site 07,Other,8,7.8,0
+2026-02-01,Site 08,Accounting production,25,24.6,0
+2026-02-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-02-01,Site 08,Other,11,10.8,0
+2026-02-01,Site 09,Accounting production,13,12.8,0
+2026-02-01,Site 09,Other,11,10.8,0
+2026-02-01,Site 10,Accounting production,19,18.6,0
+2026-02-01,Site 10,Other,15,14.2,0
+2026-02-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-02-01,Site 11,Other,8,7.3999999999999995,0
+2026-02-01,Site 11,Support,5,5.0,0
+2026-02-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-02-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-02-01,Site 12,Legal & advisory,6,6.0,0
+2026-02-01,Site 12,Payroll,9,9.0,0
+2026-02-01,Site 13,Accounting production,20,19.6,0
+2026-02-01,Site 13,Other,9,9.0,0
+2026-02-01,Site 13,Payroll,7,6.8,0
+2026-02-01,Site 14,Accounting production,28,27.200000000000003,0
+2026-02-01,Site 14,Other,12,11.8,0
+2026-02-01,Site 15,Accounting production,19,18.8,0
+2026-02-01,Site 15,Other,12,12.0,0
+2026-02-01,Site 16,Accounting production,17,16.6,0
+2026-02-01,Site 16,Other,10,9.8,0
+2026-02-01,Site 17,Accounting production,14,13.600000000000001,0
+2026-02-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-02-01,Site 17,Other,6,5.8,0
+2026-02-01,Site 17,Payroll,8,7.3999999999999995,0
+2026-02-01,Site 18,Accounting production,14,13.8,0
+2026-02-01,Site 18,Other,7,6.6,0
+2026-02-01,Site 19,Accounting production,20,19.8,0
+2026-02-01,Site 19,Chartered accountants & managers,6,5.6,0
+2026-02-01,Site 19,Other,6,5.8,0
+2026-02-01,Site 19,Payroll,9,8.8,0
+2026-03-01,Site 01,Accounting production,47,45.599999999999994,0
+2026-03-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-03-01,Site 01,Legal & advisory,8,8.0,0
+2026-03-01,Site 01,Payroll,9,9.0,0
+2026-03-01,Site 01,Support,9,8.399999999999999,0
+2026-03-01,Site 02,Accounting production,20,19.4,0
+2026-03-01,Site 02,Other,8,7.8,0
+2026-03-01,Site 02,Support,7,7.0,0
+2026-03-01,Site 03,Accounting production,27,26.0,0
+2026-03-01,Site 03,Other,10,9.6,0
+2026-03-01,Site 03,Payroll,7,7.0,1
+2026-03-01,Site 04,Accounting production,29,28.0,0
+2026-03-01,Site 04,Other,6,5.8,0
+2026-03-01,Site 04,Payroll,6,5.4,1
+2026-03-01,Site 05,Accounting production,15,14.8,0
+2026-03-01,Site 05,Other,7,7.0,0
+2026-03-01,Site 06,Accounting production,30,29.200000000000003,0
+2026-03-01,Site 06,Other,17,16.6,0
+2026-03-01,Site 07,Accounting production,22,21.4,0
+2026-03-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-03-01,Site 07,Other,8,7.8,0
+2026-03-01,Site 08,Accounting production,24,23.6,1
+2026-03-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-03-01,Site 08,Other,11,10.8,0
+2026-03-01,Site 09,Accounting production,13,12.8,0
+2026-03-01,Site 09,Other,11,10.8,0
+2026-03-01,Site 10,Accounting production,19,18.6,0
+2026-03-01,Site 10,Other,15,14.2,0
+2026-03-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-03-01,Site 11,Other,8,7.3999999999999995,0
+2026-03-01,Site 11,Support,5,5.0,0
+2026-03-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-03-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-03-01,Site 12,Legal & advisory,6,6.0,0
+2026-03-01,Site 12,Payroll,9,9.0,0
+2026-03-01,Site 13,Accounting production,20,19.6,0
+2026-03-01,Site 13,Other,10,10.0,0
+2026-03-01,Site 13,Payroll,7,6.8,0
+2026-03-01,Site 14,Accounting production,29,28.200000000000003,0
+2026-03-01,Site 14,Other,12,11.8,0
+2026-03-01,Site 15,Accounting production,19,18.8,0
+2026-03-01,Site 15,Other,11,11.0,1
+2026-03-01,Site 16,Accounting production,17,16.6,0
+2026-03-01,Site 16,Other,10,9.8,0
+2026-03-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-03-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-03-01,Site 17,Other,6,5.8,0
+2026-03-01,Site 17,Payroll,7,6.4,1
+2026-03-01,Site 18,Accounting production,14,13.8,0
+2026-03-01,Site 18,Other,7,6.6,0
+2026-03-01,Site 19,Accounting production,20,19.8,0
+2026-03-01,Site 19,Chartered accountants & managers,6,5.6,0
+2026-03-01,Site 19,Other,6,5.8,0
+2026-03-01,Site 19,Payroll,9,8.8,0
+2026-04-01,Site 01,Accounting production,46,44.8,1
+2026-04-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-04-01,Site 01,Legal & advisory,8,8.0,0
+2026-04-01,Site 01,Payroll,9,9.0,0
+2026-04-01,Site 01,Support,8,7.3999999999999995,1
+2026-04-01,Site 02,Accounting production,20,19.4,0
+2026-04-01,Site 02,Other,8,7.8,0
+2026-04-01,Site 02,Support,7,7.0,0
+2026-04-01,Site 03,Accounting production,27,26.0,0
+2026-04-01,Site 03,Other,9,8.8,1
+2026-04-01,Site 03,Payroll,7,7.0,0
+2026-04-01,Site 04,Accounting production,28,27.0,1
+2026-04-01,Site 04,Other,6,5.8,0
+2026-04-01,Site 04,Payroll,6,5.4,0
+2026-04-01,Site 05,Accounting production,16,15.8,0
+2026-04-01,Site 05,Other,7,7.0,0
+2026-04-01,Site 06,Accounting production,30,29.200000000000003,0
+2026-04-01,Site 06,Other,17,16.6,0
+2026-04-01,Site 07,Accounting production,22,21.4,0
+2026-04-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-04-01,Site 07,Other,8,7.8,0
+2026-04-01,Site 08,Accounting production,24,23.6,0
+2026-04-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-04-01,Site 08,Other,11,10.8,0
+2026-04-01,Site 09,Accounting production,13,12.8,0
+2026-04-01,Site 09,Other,11,10.8,0
+2026-04-01,Site 10,Accounting production,19,18.6,0
+2026-04-01,Site 10,Other,15,14.2,0
+2026-04-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-04-01,Site 11,Other,8,7.3999999999999995,0
+2026-04-01,Site 11,Support,5,5.0,0
+2026-04-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-04-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-04-01,Site 12,Legal & advisory,6,6.0,0
+2026-04-01,Site 12,Payroll,9,9.0,0
+2026-04-01,Site 13,Accounting production,20,19.6,0
+2026-04-01,Site 13,Other,10,10.0,0
+2026-04-01,Site 13,Payroll,7,6.8,0
+2026-04-01,Site 14,Accounting production,29,28.200000000000003,0
+2026-04-01,Site 14,Other,12,11.8,0
+2026-04-01,Site 15,Accounting production,19,18.8,0
+2026-04-01,Site 15,Other,11,11.0,0
+2026-04-01,Site 16,Accounting production,16,15.6,1
+2026-04-01,Site 16,Other,10,9.8,0
+2026-04-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-04-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-04-01,Site 17,Other,6,5.8,0
+2026-04-01,Site 17,Payroll,7,6.4,0
+2026-04-01,Site 18,Accounting production,13,12.8,1
+2026-04-01,Site 18,Other,7,6.6,0
+2026-04-01,Site 19,Accounting production,21,20.8,0
+2026-04-01,Site 19,Chartered accountants & managers,7,6.6,0
+2026-04-01,Site 19,Other,6,5.8,0
+2026-04-01,Site 19,Payroll,9,8.8,0
+2026-05-01,Site 01,Accounting production,47,45.599999999999994,0
+2026-05-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-05-01,Site 01,Legal & advisory,8,8.0,0
+2026-05-01,Site 01,Payroll,9,9.0,0
+2026-05-01,Site 01,Support,9,8.399999999999999,0
+2026-05-01,Site 02,Accounting production,20,19.4,0
+2026-05-01,Site 02,Other,8,7.8,0
+2026-05-01,Site 02,Support,7,7.0,0
+2026-05-01,Site 03,Accounting production,28,27.0,0
+2026-05-01,Site 03,Other,9,8.8,0
+2026-05-01,Site 03,Payroll,7,7.0,0
+2026-05-01,Site 04,Accounting production,29,28.0,0
+2026-05-01,Site 04,Other,6,5.8,0
+2026-05-01,Site 04,Payroll,7,6.4,0
+2026-05-01,Site 05,Accounting production,16,15.8,0
+2026-05-01,Site 05,Other,7,7.0,0
+2026-05-01,Site 06,Accounting production,30,29.200000000000003,0
+2026-05-01,Site 06,Other,17,16.6,0
+2026-05-01,Site 07,Accounting production,21,20.4,1
+2026-05-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-05-01,Site 07,Other,7,7.0,1
+2026-05-01,Site 08,Accounting production,25,24.6,0
+2026-05-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-05-01,Site 08,Other,11,10.8,0
+2026-05-01,Site 09,Accounting production,13,12.8,0
+2026-05-01,Site 09,Other,11,10.8,0
+2026-05-01,Site 10,Accounting production,19,18.6,0
+2026-05-01,Site 10,Other,15,14.2,0
+2026-05-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-05-01,Site 11,Other,8,7.3999999999999995,0
+2026-05-01,Site 11,Support,5,5.0,0
+2026-05-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-05-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-05-01,Site 12,Legal & advisory,6,6.0,0
+2026-05-01,Site 12,Payroll,9,9.0,0
+2026-05-01,Site 13,Accounting production,19,18.6,1
+2026-05-01,Site 13,Other,10,10.0,0
+2026-05-01,Site 13,Payroll,7,6.8,0
+2026-05-01,Site 14,Accounting production,28,27.2,1
+2026-05-01,Site 14,Other,12,11.8,0
+2026-05-01,Site 15,Accounting production,19,18.8,0
+2026-05-01,Site 15,Other,11,11.0,1
+2026-05-01,Site 16,Accounting production,16,15.6,0
+2026-05-01,Site 16,Other,10,9.8,0
+2026-05-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-05-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-05-01,Site 17,Other,6,5.8,0
+2026-05-01,Site 17,Payroll,8,7.4,0
+2026-05-01,Site 18,Accounting production,13,12.8,0
+2026-05-01,Site 18,Other,7,6.6,0
+2026-05-01,Site 19,Accounting production,21,20.8,0
+2026-05-01,Site 19,Chartered accountants & managers,7,6.6,0
+2026-05-01,Site 19,Other,6,5.8,0
+2026-05-01,Site 19,Payroll,9,8.8,0
+2026-06-01,Site 01,Accounting production,47,45.599999999999994,0
+2026-06-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-06-01,Site 01,Legal & advisory,8,8.0,0
+2026-06-01,Site 01,Payroll,9,9.0,0
+2026-06-01,Site 01,Support,9,8.399999999999999,0
+2026-06-01,Site 02,Accounting production,20,19.4,0
+2026-06-01,Site 02,Other,8,7.8,0
+2026-06-01,Site 02,Support,7,7.0,0
+2026-06-01,Site 03,Accounting production,28,27.0,0
+2026-06-01,Site 03,Other,10,9.6,0
+2026-06-01,Site 03,Payroll,8,8.0,0
+2026-06-01,Site 04,Accounting production,28,27.200000000000003,1
+2026-06-01,Site 04,Other,6,5.8,0
+2026-06-01,Site 04,Payroll,7,6.4,0
+2026-06-01,Site 05,Accounting production,16,15.8,0
+2026-06-01,Site 05,Other,7,7.0,0
+2026-06-01,Site 06,Accounting production,30,29.200000000000003,0
+2026-06-01,Site 06,Other,17,16.6,0
+2026-06-01,Site 07,Accounting production,21,20.4,0
+2026-06-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-06-01,Site 07,Other,8,7.8,0
+2026-06-01,Site 08,Accounting production,25,24.6,0
+2026-06-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-06-01,Site 08,Other,11,10.8,0
+2026-06-01,Site 09,Accounting production,13,12.8,0
+2026-06-01,Site 09,Other,11,10.8,0
+2026-06-01,Site 10,Accounting production,19,18.6,0
+2026-06-01,Site 10,Other,15,14.2,0
+2026-06-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-06-01,Site 11,Other,8,7.3999999999999995,0
+2026-06-01,Site 11,Support,5,5.0,0
+2026-06-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-06-01,Site 12,Chartered accountants & managers,5,5.0,1
+2026-06-01,Site 12,Legal & advisory,6,6.0,0
+2026-06-01,Site 12,Payroll,9,9.0,0
+2026-06-01,Site 13,Accounting production,19,18.6,0
+2026-06-01,Site 13,Other,10,10.0,0
+2026-06-01,Site 13,Payroll,7,6.8,0
+2026-06-01,Site 14,Accounting production,28,27.2,0
+2026-06-01,Site 14,Other,12,11.8,0
+2026-06-01,Site 15,Accounting production,19,18.8,0
+2026-06-01,Site 15,Other,11,11.0,0
+2026-06-01,Site 16,Accounting production,17,16.6,0
+2026-06-01,Site 16,Other,10,9.8,0
+2026-06-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-06-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-06-01,Site 17,Other,6,5.8,0
+2026-06-01,Site 17,Payroll,8,7.4,0
+2026-06-01,Site 18,Accounting production,13,12.8,0
+2026-06-01,Site 18,Other,7,6.6,0
+2026-06-01,Site 19,Accounting production,21,20.8,0
+2026-06-01,Site 19,Chartered accountants & managers,7,6.6,0
+2026-06-01,Site 19,Other,5,4.8,1
+2026-06-01,Site 19,Payroll,9,8.8,0
+2026-07-01,Site 01,Accounting production,47,45.599999999999994,0
+2026-07-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-07-01,Site 01,Legal & advisory,8,8.0,0
+2026-07-01,Site 01,Payroll,9,9.0,0
+2026-07-01,Site 01,Support,9,8.399999999999999,0
+2026-07-01,Site 02,Accounting production,20,19.4,0
+2026-07-01,Site 02,Other,8,7.8,0
+2026-07-01,Site 02,Support,7,7.0,0
+2026-07-01,Site 03,Accounting production,28,27.0,0
+2026-07-01,Site 03,Other,10,9.6,0
+2026-07-01,Site 03,Payroll,8,8.0,0
+2026-07-01,Site 04,Accounting production,25,24.200000000000003,3
+2026-07-01,Site 04,Other,6,5.8,0
+2026-07-01,Site 04,Payroll,7,6.4,0
+2026-07-01,Site 05,Accounting production,16,15.8,0
+2026-07-01,Site 05,Other,7,7.0,0
+2026-07-01,Site 06,Accounting production,30,29.200000000000003,0
+2026-07-01,Site 06,Other,17,16.6,0
+2026-07-01,Site 07,Accounting production,20,19.4,1
+2026-07-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-07-01,Site 07,Other,8,7.8,0
+2026-07-01,Site 08,Accounting production,25,24.6,0
+2026-07-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-07-01,Site 08,Other,11,10.8,0
+2026-07-01,Site 09,Accounting production,13,12.8,0
+2026-07-01,Site 09,Other,11,10.8,0
+2026-07-01,Site 10,Accounting production,19,18.6,0
+2026-07-01,Site 10,Other,14,13.2,1
+2026-07-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-07-01,Site 11,Other,8,7.3999999999999995,0
+2026-07-01,Site 11,Support,5,5.0,0
+2026-07-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-07-01,Site 12,Chartered accountants & managers,5,5.0,0
+2026-07-01,Site 12,Legal & advisory,6,6.0,0
+2026-07-01,Site 12,Payroll,9,9.0,0
+2026-07-01,Site 13,Accounting production,20,19.6,0
+2026-07-01,Site 13,Other,10,10.0,0
+2026-07-01,Site 13,Payroll,7,6.8,0
+2026-07-01,Site 14,Accounting production,29,28.2,0
+2026-07-01,Site 14,Other,12,11.8,0
+2026-07-01,Site 15,Accounting production,19,18.8,0
+2026-07-01,Site 15,Other,11,11.0,0
+2026-07-01,Site 16,Accounting production,17,16.6,0
+2026-07-01,Site 16,Other,10,9.8,0
+2026-07-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-07-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-07-01,Site 17,Other,6,5.8,0
+2026-07-01,Site 17,Payroll,8,7.4,0
+2026-07-01,Site 18,Accounting production,14,13.8,0
+2026-07-01,Site 18,Other,7,6.6,0
+2026-07-01,Site 19,Accounting production,21,20.8,0
+2026-07-01,Site 19,Chartered accountants & managers,7,6.6,0
+2026-07-01,Site 19,Other,5,4.8,0
+2026-07-01,Site 19,Payroll,9,8.8,0
+2026-08-01,Site 01,Accounting production,46,44.599999999999994,1
+2026-08-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-08-01,Site 01,Legal & advisory,8,8.0,0
+2026-08-01,Site 01,Payroll,9,9.0,0
+2026-08-01,Site 01,Support,9,8.399999999999999,0
+2026-08-01,Site 02,Accounting production,20,19.4,0
+2026-08-01,Site 02,Other,8,7.8,0
+2026-08-01,Site 02,Support,7,7.0,0
+2026-08-01,Site 03,Accounting production,28,27.0,0
+2026-08-01,Site 03,Other,10,9.6,0
+2026-08-01,Site 03,Payroll,8,8.0,0
+2026-08-01,Site 04,Accounting production,25,24.200000000000003,0
+2026-08-01,Site 04,Other,6,5.8,0
+2026-08-01,Site 04,Payroll,7,6.4,0
+2026-08-01,Site 05,Accounting production,16,15.8,0
+2026-08-01,Site 05,Other,7,7.0,0
+2026-08-01,Site 06,Accounting production,28,27.200000000000003,2
+2026-08-01,Site 06,Other,17,16.6,0
+2026-08-01,Site 07,Accounting production,21,20.4,0
+2026-08-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-08-01,Site 07,Other,8,7.8,0
+2026-08-01,Site 08,Accounting production,25,24.6,0
+2026-08-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-08-01,Site 08,Other,11,10.8,0
+2026-08-01,Site 09,Accounting production,13,12.8,0
+2026-08-01,Site 09,Other,11,10.8,0
+2026-08-01,Site 10,Accounting production,19,18.6,0
+2026-08-01,Site 10,Other,15,14.2,0
+2026-08-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-08-01,Site 11,Other,8,7.3999999999999995,0
+2026-08-01,Site 11,Support,5,5.0,0
+2026-08-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-08-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-08-01,Site 12,Legal & advisory,5,5.0,1
+2026-08-01,Site 12,Payroll,9,9.0,0
+2026-08-01,Site 13,Accounting production,20,19.6,0
+2026-08-01,Site 13,Other,10,10.0,0
+2026-08-01,Site 13,Payroll,7,6.8,0
+2026-08-01,Site 14,Accounting production,29,28.2,0
+2026-08-01,Site 14,Other,12,11.8,0
+2026-08-01,Site 15,Accounting production,19,18.8,0
+2026-08-01,Site 15,Other,12,12.0,0
+2026-08-01,Site 16,Accounting production,17,16.6,0
+2026-08-01,Site 16,Other,10,9.8,0
+2026-08-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-08-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-08-01,Site 17,Other,6,5.8,0
+2026-08-01,Site 17,Payroll,8,7.4,0
+2026-08-01,Site 18,Accounting production,14,13.8,0
+2026-08-01,Site 18,Other,7,6.6,0
+2026-08-01,Site 19,Accounting production,21,20.8,0
+2026-08-01,Site 19,Chartered accountants & managers,7,6.6,0
+2026-08-01,Site 19,Other,6,5.8,0
+2026-08-01,Site 19,Payroll,9,8.8,0
+2026-09-01,Site 01,Accounting production,46,44.599999999999994,0
+2026-09-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-09-01,Site 01,Legal & advisory,8,8.0,0
+2026-09-01,Site 01,Payroll,9,9.0,0
+2026-09-01,Site 01,Support,9,8.399999999999999,0
+2026-09-01,Site 02,Accounting production,20,19.4,0
+2026-09-01,Site 02,Other,8,7.8,0
+2026-09-01,Site 02,Support,6,6.0,1
+2026-09-01,Site 03,Accounting production,28,27.0,0
+2026-09-01,Site 03,Other,10,9.6,0
+2026-09-01,Site 03,Payroll,8,8.0,0
+2026-09-01,Site 04,Accounting production,28,27.000000000000004,0
+2026-09-01,Site 04,Other,6,5.8,0
+2026-09-01,Site 04,Payroll,7,6.4,0
+2026-09-01,Site 05,Accounting production,16,15.8,0
+2026-09-01,Site 05,Other,7,7.0,0
+2026-09-01,Site 06,Accounting production,28,27.200000000000003,0
+2026-09-01,Site 06,Other,17,16.6,0
+2026-09-01,Site 07,Accounting production,22,21.4,0
+2026-09-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-09-01,Site 07,Other,7,6.8,1
+2026-09-01,Site 08,Accounting production,25,24.6,0
+2026-09-01,Site 08,Chartered accountants & managers,7,6.8,0
+2026-09-01,Site 08,Other,11,10.8,0
+2026-09-01,Site 09,Accounting production,13,12.8,0
+2026-09-01,Site 09,Other,11,10.8,0
+2026-09-01,Site 10,Accounting production,19,18.6,0
+2026-09-01,Site 10,Other,15,14.2,0
+2026-09-01,Site 11,Accounting production,16,15.600000000000001,0
+2026-09-01,Site 11,Other,8,7.3999999999999995,0
+2026-09-01,Site 11,Support,5,5.0,0
+2026-09-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-09-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-09-01,Site 12,Legal & advisory,5,5.0,0
+2026-09-01,Site 12,Payroll,9,9.0,0
+2026-09-01,Site 13,Accounting production,20,19.6,0
+2026-09-01,Site 13,Other,10,10.0,0
+2026-09-01,Site 13,Payroll,7,6.8,0
+2026-09-01,Site 14,Accounting production,29,28.2,0
+2026-09-01,Site 14,Other,12,11.8,0
+2026-09-01,Site 15,Accounting production,19,18.8,0
+2026-09-01,Site 15,Other,11,11.0,1
+2026-09-01,Site 16,Accounting production,17,16.6,0
+2026-09-01,Site 16,Other,10,9.8,0
+2026-09-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-09-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-09-01,Site 17,Other,6,5.8,0
+2026-09-01,Site 17,Payroll,8,7.4,0
+2026-09-01,Site 18,Accounting production,13,12.8,1
+2026-09-01,Site 18,Other,7,6.6,0
+2026-09-01,Site 19,Accounting production,21,20.8,0
+2026-09-01,Site 19,Chartered accountants & managers,7,6.6,0
+2026-09-01,Site 19,Other,6,5.8,0
+2026-09-01,Site 19,Payroll,9,8.8,0
+2026-10-01,Site 01,Accounting production,47,45.599999999999994,0
+2026-10-01,Site 01,Chartered accountants & managers,8,7.8,0
+2026-10-01,Site 01,Legal & advisory,8,8.0,0
+2026-10-01,Site 01,Payroll,9,9.0,0
+2026-10-01,Site 01,Support,9,8.399999999999999,0
+2026-10-01,Site 02,Accounting production,19,18.4,1
+2026-10-01,Site 02,Other,8,7.8,0
+2026-10-01,Site 02,Support,7,7.0,0
+2026-10-01,Site 03,Accounting production,28,27.0,0
+2026-10-01,Site 03,Other,9,8.6,1
+2026-10-01,Site 03,Payroll,8,8.0,0
+2026-10-01,Site 04,Accounting production,29,28.000000000000004,0
+2026-10-01,Site 04,Other,6,5.8,0
+2026-10-01,Site 04,Payroll,7,6.4,0
+2026-10-01,Site 05,Accounting production,16,15.8,0
+2026-10-01,Site 05,Other,7,7.0,0
+2026-10-01,Site 06,Accounting production,29,28.200000000000003,0
+2026-10-01,Site 06,Other,17,16.6,0
+2026-10-01,Site 07,Accounting production,22,21.4,0
+2026-10-01,Site 07,Chartered accountants & managers,6,5.8,0
+2026-10-01,Site 07,Other,8,7.8,0
+2026-10-01,Site 08,Accounting production,25,24.6,0
+2026-10-01,Site 08,Chartered accountants & managers,6,5.8,1
+2026-10-01,Site 08,Other,10,9.8,1
+2026-10-01,Site 09,Accounting production,13,12.8,0
+2026-10-01,Site 09,Other,11,10.8,0
+2026-10-01,Site 10,Accounting production,19,18.6,0
+2026-10-01,Site 10,Other,15,14.2,0
+2026-10-01,Site 11,Accounting production,14,13.8,2
+2026-10-01,Site 11,Other,8,7.3999999999999995,0
+2026-10-01,Site 11,Support,5,5.0,0
+2026-10-01,Site 12,Accounting production & other,26,25.000000000000004,0
+2026-10-01,Site 12,Chartered accountants & managers,6,6.0,0
+2026-10-01,Site 12,Legal & advisory,5,5.0,1
+2026-10-01,Site 12,Payroll,9,9.0,0
+2026-10-01,Site 13,Accounting production,19,18.6,1
+2026-10-01,Site 13,Other,9,9.0,1
+2026-10-01,Site 13,Payroll,7,6.8,0
+2026-10-01,Site 14,Accounting production,29,28.2,0
+2026-10-01,Site 14,Other,12,11.8,0
+2026-10-01,Site 15,Accounting production,19,18.8,0
+2026-10-01,Site 15,Other,11,11.0,0
+2026-10-01,Site 16,Accounting production,17,16.6,0
+2026-10-01,Site 16,Other,10,9.8,0
+2026-10-01,Site 17,Accounting production,15,14.400000000000002,0
+2026-10-01,Site 17,Chartered accountants & managers,6,5.6,0
+2026-10-01,Site 17,Other,6,5.8,0
+2026-10-01,Site 17,Payroll,7,6.4,1
+2026-10-01,Site 18,Accounting production,13,12.8,0
+2026-10-01,Site 18,Other,7,6.6,0
+2026-10-01,Site 19,Accounting production,20,19.8,1
+2026-10-01,Site 19,Chartered accountants & managers,7,6.6,0
+2026-10-01,Site 19,Other,6,5.8,0
+2026-10-01,Site 19,Payroll,9,8.8,0

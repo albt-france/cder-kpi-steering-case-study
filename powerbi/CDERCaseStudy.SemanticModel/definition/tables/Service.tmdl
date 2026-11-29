@@ -1,0 +1,35 @@
+table Service
+	lineageTag: 6ac8f13d-cc81-58a5-a07a-7d35000911f2
+
+	column ServiceCode
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: c75b668e-ab9a-5bae-90ca-ff51455089b9
+		sourceColumn: ServiceCode
+
+	column Service
+		dataType: string
+		summarizeBy: none
+		lineageTag: 5c92d25d-754c-56d8-9d53-36dd70313e72
+		sourceColumn: Service
+		sortByColumn: ServiceOrder
+
+	column ServiceOrder
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: b3cb5d43-80dc-51c9-be51-46694efdc8b4
+		sourceColumn: ServiceOrder
+
+
+	partition Service = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Service.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"ServiceCode", type text}, {"Service", type text}, {"ServiceOrder", Int64.Type}}, "en-US")
+				in
+					Typed
+

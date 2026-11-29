@@ -1,0 +1,25 @@
+test,passed,detail
+K1 invoice number unique,true,536069 invoices
+K2 client master key unique,true,9064 clients
+K3 one progress invoice per time record,true,max 1
+K4 every service label mapped,true,0 unmapped rows
+K5 every site code standardised,true,0 rows
+D1 no production ID outside the client master after mapping,true,"310 before, 0 after"
+D2 mapping is one-to-one,true,310 mapped IDs
+D3 time total unchanged by the mapping,true,staging vs fact time value
+T1 billed in the model = sum of invoices (to Oct 2026),true,model vs invoice lines
+T2 hours in the model = hours in the exports,true,model vs exports
+T3 every invoice joins the client master,true,billing vs fact
+T4 34 months in the calendar,true,Jan 2024 - Oct 2026
+H1 no published HR group under 5 people,true,min headcount 5
+H2 every site has 5 staff or more (site-level HR table),true,min 19
+"B1 realisation between 70 % and 120 % (rolling 12 months, all sites)",true,0.898 - 0.903
+B2 DSO between 20 and 90 days (all sites),true,20.1 - 48.7
+B3 WIP days between 5 and 120 (every site),true,11.0 - 63.3
+B4 deadlines on time between 50 % and 100 %,true,0.723
+B5 no negative amounts,true,billing + time
+"B6 active clients 7,000-9,000 every month",true,7905 - 7972
+P1 19 CDER agencies over 6 departments,true,19 agencies
+P2 sitemap count = reference table,true,agency sitemap
+E2 December peak classified not escalated,true,triage rule
+E1 only the planted site flagged for WIP,true,WIP rule

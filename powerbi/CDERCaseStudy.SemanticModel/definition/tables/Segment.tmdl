@@ -1,0 +1,28 @@
+table Segment
+	lineageTag: 02f14413-6144-5114-ba40-11e83d692962
+
+	column Segment
+		dataType: string
+		summarizeBy: none
+		lineageTag: c3617af6-6810-5390-9593-7e0fbc9101c2
+		sourceColumn: Segment
+		sortByColumn: SegmentOrder
+
+	column SegmentOrder
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 2ded7b90-834b-5eea-9ea3-10352d7a0387
+		sourceColumn: SegmentOrder
+
+
+	partition Segment = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Segment.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"Segment", type text}, {"SegmentOrder", Int64.Type}}, "en-US")
+				in
+					Typed
+

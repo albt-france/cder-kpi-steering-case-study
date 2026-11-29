@@ -1,0 +1,72 @@
+// dax_validation.dax : run in Power BI Desktop > DAX query view, on powerbi/CDERCaseStudy.pbip after a refresh.
+// Each column name is a kpi_id of data/output/reference_values.csv (SQL reference, computed without Power BI).
+// The same 25 values are already reproduced from the model tables by src/validate_model.py (data/output/validation.csv).
+// Tolerance: 0.01 EUR / hours, 0.000001 for ratios.
+
+// 1. Year 2025
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "BILLED_2025", [Billed fees],
+        "HOURS_2025", [Hours],
+        "TV_2025", [Time value],
+        "REAL_2025", [Realisation %],
+        "HOURS_PER_FTE_2025", [Hours per production FTE],
+        "TRAINING_PER_FTE_2025", [Training hours per FTE]
+    ),
+    'Date'[Year] = 2025
+)
+
+// 2. Same months of two years (realisation, deadlines)
+EVALUATE
+ROW (
+    "REAL_YTD25", CALCULATE ( [Realisation %], DATESBETWEEN ( 'Date'[Date], DATE ( 2025, 1, 1 ), DATE ( 2025, 10, 31 ) ) ),
+    "REAL_YTD26", CALCULATE ( [Realisation %], DATESBETWEEN ( 'Date'[Date], DATE ( 2026, 1, 1 ), DATE ( 2026, 10, 31 ) ) ),
+    "ONTIME_YTD26", CALCULATE ( [On time %], DATESBETWEEN ( 'Date'[Date], DATE ( 2026, 1, 1 ), DATE ( 2026, 10, 31 ) ) )
+)
+
+// 3. Snapshot October 2026 (month-end measures use the last month with data in context)
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "BILLED_R12_OCT26", [Billed fees R12],
+        "BILLED_R12_YOY_OCT26", [Billed fees R12 YoY %],
+        "WIP_OCT26", [Unbilled WIP],
+        "WIP_DAYS_OCT26", [WIP days],
+        "AR_OCT26", [Open receivables],
+        "OVERDUE_PCT_OCT26", [Overdue %],
+        "DSO_OCT26", [DSO],
+        "ACTIVE_OCT26", [Active clients],
+        "RETENTION_OCT26", [Retention 12m %]
+    ),
+    'Date'[YearMonth] = "2026-10"
+)
+
+// 4. December 2025: the seasonal jump (MoM) vs the same month last year (YoY)
+EVALUATE
+CALCULATETABLE (
+    ROW ( "BILLED_MOM_DEC25", [Billed fees MoM %], "BILLED_YOY_DEC25", [Billed fees YoY %] ),
+    'Date'[YearMonth] = "2025-12"
+)
+
+// 5. Site 07 WIP days before and after the departures; Winegrowing DSO
+EVALUATE
+ROW (
+    "WIP_DAYS_S07_FEB26", CALCULATE ( [WIP days], 'Date'[YearMonth] = "2026-02", Site[Site] = "Site 07" ),
+    "WIP_DAYS_S07_JUN26", CALCULATE ( [WIP days], 'Date'[YearMonth] = "2026-06", Site[Site] = "Site 07" ),
+    "DSO_WINE_OCT26", CALCULATE ( [DSO], 'Date'[YearMonth] = "2026-10", Segment[Segment] = "Winegrowing" )
+)
+
+// 6. Adoption of the Site performance report in Zone C, before and after the coaching session (week of 11 May 2026)
+EVALUATE
+ROW (
+    "ADOPT_SP_ZC_PRE", CALCULATE ( [Adoption %], Site[Zone] = "Zone C", Usage[Report] = "Site performance",
+                                   DATESBETWEEN ( 'Date'[Date], DATE ( 2026, 3, 2 ), DATE ( 2026, 5, 4 ) ) ),
+    "ADOPT_SP_ZC_POST", CALCULATE ( [Adoption %], Site[Zone] = "Zone C", Usage[Report] = "Site performance",
+                                    DATESBETWEEN ( 'Date'[Date], DATE ( 2026, 5, 18 ), DATE ( 2026, 7, 20 ) ) )
+)
+
+// 7. RLS: in Modeling > View as > 'Site manager' + Other user 'site07.manager@example.com',
+//    [Billed fees] for 2025 must equal the Site 07 value (data/output/kpi_site_month.csv, site = 'Site 07').
+EVALUATE
+CALCULATETABLE ( SUMMARIZECOLUMNS ( Site[Site], "Billed 2025", [Billed fees] ), 'Date'[Year] = 2025 )

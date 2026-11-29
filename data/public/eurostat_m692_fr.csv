@@ -1,0 +1,25 @@
+indicator,label,year,value
+ENT_NR,Enterprises - number,2021,21690.0
+ENT_NR,Enterprises - number,2022,22199.0
+ENT_NR,Enterprises - number,2023,22866.0
+ENT_NR,Enterprises - number,2024,23700.0
+EMP_NR,Persons employed - number,2021,188726.0
+EMP_NR,Persons employed - number,2022,204192.0
+EMP_NR,Persons employed - number,2023,216207.0
+EMP_NR,Persons employed - number,2024,221053.0
+EMP_ENT_NR,Persons employed per enterprise - number,2021,9.0
+EMP_ENT_NR,Persons employed per enterprise - number,2022,9.0
+EMP_ENT_NR,Persons employed per enterprise - number,2023,9.0
+EMP_ENT_NR,Persons employed per enterprise - number,2024,9.0
+SAL_NR,Employees - number,2021,175987.0
+SAL_NR,Employees - number,2022,191378.0
+SAL_NR,Employees - number,2023,203072.0
+SAL_NR,Employees - number,2024,207396.0
+NETTUR_MEUR,Net turnover - million euro,2021,22022.12
+NETTUR_MEUR,Net turnover - million euro,2022,24206.39
+NETTUR_MEUR,Net turnover - million euro,2023,26502.69
+NETTUR_MEUR,Net turnover - million euro,2024,28038.29
+NETTUR_EMP_TEUR,Net turnover per person employed - thousand euro,2021,116.69
+NETTUR_EMP_TEUR,Net turnover per person employed - thousand euro,2022,118.55
+NETTUR_EMP_TEUR,Net turnover per person employed - thousand euro,2023,122.58
+NETTUR_EMP_TEUR,Net turnover per person employed - thousand euro,2024,126.84

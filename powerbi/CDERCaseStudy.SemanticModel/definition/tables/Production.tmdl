@@ -1,0 +1,87 @@
+table Production
+	lineageTag: bced8b70-553a-588c-9b91-a011c2f538e7
+
+	column MonthStart
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 1079c8b5-7dcb-5337-b415-5d3fa5c0a24a
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Site
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 31ab52be-43aa-518c-a591-71d0b2c89f42
+		sourceColumn: Site
+
+	column Segment
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 462e64b3-b7f1-51d6-81f9-da89305bf1b7
+		sourceColumn: Segment
+
+	column ServiceCode
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: f09de299-9285-5505-9f03-8e0417f29c2a
+		sourceColumn: ServiceCode
+
+	column Hours
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 5ff88ca9-538d-5bc1-8492-3b3cf32410a0
+		sourceColumn: Hours
+
+	column TimeValue
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 4d4468cb-d328-5735-b102-50250842c411
+		sourceColumn: TimeValue
+
+	column Billed
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 3faaedf8-482a-5a41-9285-3c268b63c4c8
+		sourceColumn: Billed
+
+	column BilledYearEnd
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 375c66fc-f216-5128-af20-8f3286606f93
+		sourceColumn: BilledYearEnd
+
+	column BilledTimeValue
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: 40091a21-7c2e-5659-b849-8dfe3f5b8391
+		sourceColumn: BilledTimeValue
+
+	column WIP
+		dataType: double
+		isHidden
+		summarizeBy: none
+		lineageTag: e3e500e0-7de6-587b-a7e3-ecd1d07e92bd
+		sourceColumn: WIP
+
+
+	partition Production = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "sim\Production.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"MonthStart", type date}, {"Site", type text}, {"Segment", type text}, {"ServiceCode", type text}, {"Hours", type number}, {"TimeValue", type number}, {"Billed", type number}, {"BilledYearEnd", type number}, {"BilledTimeValue", type number}, {"WIP", type number}}, "en-US")
+				in
+					Typed
+

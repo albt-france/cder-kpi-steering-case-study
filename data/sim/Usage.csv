@@ -1,0 +1,4447 @@
+WeekStart,Site,Report,Managers,ActiveManagers,Views
+2025-01-06,Site 01,Executive,3,3,7
+2025-01-06,Site 02,Executive,3,1,1
+2025-01-06,Site 03,Executive,3,2,5
+2025-01-06,Site 04,Executive,3,2,5
+2025-01-06,Site 05,Executive,3,1,1
+2025-01-06,Site 06,Executive,3,2,3
+2025-01-06,Site 07,Executive,3,3,7
+2025-01-06,Site 08,Executive,3,1,2
+2025-01-06,Site 09,Executive,3,2,2
+2025-01-06,Site 10,Executive,3,3,4
+2025-01-06,Site 11,Executive,3,2,3
+2025-01-06,Site 12,Executive,3,2,4
+2025-01-06,Site 13,Executive,3,2,3
+2025-01-06,Site 14,Executive,3,1,2
+2025-01-06,Site 15,Executive,3,3,3
+2025-01-06,Site 16,Executive,3,2,2
+2025-01-06,Site 17,Executive,3,1,2
+2025-01-06,Site 18,Executive,3,3,6
+2025-01-06,Site 19,Executive,3,2,4
+2025-01-13,Site 01,Executive,3,2,4
+2025-01-13,Site 02,Executive,3,1,1
+2025-01-13,Site 03,Executive,3,3,4
+2025-01-13,Site 04,Executive,3,3,5
+2025-01-13,Site 05,Executive,3,2,3
+2025-01-13,Site 06,Executive,3,0,0
+2025-01-13,Site 07,Executive,3,3,5
+2025-01-13,Site 08,Executive,3,2,4
+2025-01-13,Site 09,Executive,3,2,8
+2025-01-13,Site 10,Executive,3,2,2
+2025-01-13,Site 11,Executive,3,1,3
+2025-01-13,Site 12,Executive,3,1,4
+2025-01-13,Site 13,Executive,3,2,3
+2025-01-13,Site 14,Executive,3,3,5
+2025-01-13,Site 15,Executive,3,1,3
+2025-01-13,Site 16,Executive,3,2,2
+2025-01-13,Site 17,Executive,3,3,6
+2025-01-13,Site 18,Executive,3,3,4
+2025-01-13,Site 19,Executive,3,2,4
+2025-01-20,Site 01,Executive,3,3,4
+2025-01-20,Site 02,Executive,3,3,6
+2025-01-20,Site 03,Executive,3,3,4
+2025-01-20,Site 04,Executive,3,2,6
+2025-01-20,Site 05,Executive,3,1,2
+2025-01-20,Site 06,Executive,3,1,2
+2025-01-20,Site 07,Executive,3,2,3
+2025-01-20,Site 08,Executive,3,3,5
+2025-01-20,Site 09,Executive,3,1,1
+2025-01-20,Site 10,Executive,3,2,5
+2025-01-20,Site 11,Executive,3,3,4
+2025-01-20,Site 12,Executive,3,2,3
+2025-01-20,Site 13,Executive,3,1,2
+2025-01-20,Site 14,Executive,3,0,0
+2025-01-20,Site 15,Executive,3,1,2
+2025-01-20,Site 16,Executive,3,2,3
+2025-01-20,Site 17,Executive,3,3,5
+2025-01-20,Site 18,Executive,3,1,1
+2025-01-20,Site 19,Executive,3,2,5
+2025-01-27,Site 01,Executive,3,2,2
+2025-01-27,Site 02,Executive,3,2,4
+2025-01-27,Site 03,Executive,3,2,3
+2025-01-27,Site 04,Executive,3,1,3
+2025-01-27,Site 05,Executive,3,0,0
+2025-01-27,Site 06,Executive,3,3,5
+2025-01-27,Site 07,Executive,3,3,4
+2025-01-27,Site 08,Executive,3,3,8
+2025-01-27,Site 09,Executive,3,3,3
+2025-01-27,Site 10,Executive,3,2,2
+2025-01-27,Site 11,Executive,3,2,3
+2025-01-27,Site 12,Executive,3,3,5
+2025-01-27,Site 13,Executive,3,2,5
+2025-01-27,Site 14,Executive,3,1,1
+2025-01-27,Site 15,Executive,3,2,2
+2025-01-27,Site 16,Executive,3,2,4
+2025-01-27,Site 17,Executive,3,1,1
+2025-01-27,Site 18,Executive,3,2,3
+2025-01-27,Site 19,Executive,3,2,3
+2025-02-03,Site 01,Executive,3,1,1
+2025-02-03,Site 02,Executive,3,2,6
+2025-02-03,Site 03,Executive,3,2,5
+2025-02-03,Site 04,Executive,3,2,5
+2025-02-03,Site 05,Executive,3,3,4
+2025-02-03,Site 06,Executive,3,2,6
+2025-02-03,Site 07,Executive,3,3,3
+2025-02-03,Site 08,Executive,3,2,4
+2025-02-03,Site 09,Executive,3,2,3
+2025-02-03,Site 10,Executive,3,3,6
+2025-02-03,Site 11,Executive,3,2,3
+2025-02-03,Site 12,Executive,3,2,2
+2025-02-03,Site 13,Executive,3,3,6
+2025-02-03,Site 14,Executive,3,1,2
+2025-02-03,Site 15,Executive,3,2,2
+2025-02-03,Site 16,Executive,3,2,6
+2025-02-03,Site 17,Executive,3,2,3
+2025-02-03,Site 18,Executive,3,2,2
+2025-02-03,Site 19,Executive,3,1,4
+2025-02-10,Site 01,Executive,3,3,6
+2025-02-10,Site 02,Executive,3,2,3
+2025-02-10,Site 03,Executive,3,3,6
+2025-02-10,Site 04,Executive,3,1,3
+2025-02-10,Site 05,Executive,3,3,4
+2025-02-10,Site 06,Executive,3,2,2
+2025-02-10,Site 07,Executive,3,2,4
+2025-02-10,Site 08,Executive,3,1,1
+2025-02-10,Site 09,Executive,3,3,4
+2025-02-10,Site 10,Executive,3,2,4
+2025-02-10,Site 11,Executive,3,2,3
+2025-02-10,Site 12,Executive,3,2,4
+2025-02-10,Site 13,Executive,3,1,3
+2025-02-10,Site 14,Executive,3,2,3
+2025-02-10,Site 15,Executive,3,2,5
+2025-02-10,Site 16,Executive,3,3,7
+2025-02-10,Site 17,Executive,3,1,1
+2025-02-10,Site 18,Executive,3,2,5
+2025-02-10,Site 19,Executive,3,2,3
+2025-02-17,Site 01,Executive,3,2,3
+2025-02-17,Site 02,Executive,3,1,1
+2025-02-17,Site 03,Executive,3,1,1
+2025-02-17,Site 04,Executive,3,1,1
+2025-02-17,Site 05,Executive,3,3,5
+2025-02-17,Site 06,Executive,3,3,4
+2025-02-17,Site 07,Executive,3,3,5
+2025-02-17,Site 08,Executive,3,2,2
+2025-02-17,Site 09,Executive,3,0,0
+2025-02-17,Site 10,Executive,3,2,3
+2025-02-17,Site 11,Executive,3,2,3
+2025-02-17,Site 12,Executive,3,2,3
+2025-02-17,Site 13,Executive,3,2,4
+2025-02-17,Site 14,Executive,3,3,4
+2025-02-17,Site 15,Executive,3,3,4
+2025-02-17,Site 16,Executive,3,2,4
+2025-02-17,Site 17,Executive,3,3,3
+2025-02-17,Site 18,Executive,3,1,1
+2025-02-17,Site 19,Executive,3,1,2
+2025-02-24,Site 01,Executive,3,2,3
+2025-02-24,Site 02,Executive,3,2,4
+2025-02-24,Site 03,Executive,3,2,4
+2025-02-24,Site 04,Executive,3,1,1
+2025-02-24,Site 05,Executive,3,3,8
+2025-02-24,Site 06,Executive,3,2,2
+2025-02-24,Site 07,Executive,3,1,3
+2025-02-24,Site 08,Executive,3,2,3
+2025-02-24,Site 09,Executive,3,3,5
+2025-02-24,Site 10,Executive,3,3,5
+2025-02-24,Site 11,Executive,3,1,3
+2025-02-24,Site 12,Executive,3,2,3
+2025-02-24,Site 13,Executive,3,3,8
+2025-02-24,Site 14,Executive,3,2,3
+2025-02-24,Site 15,Executive,3,0,0
+2025-02-24,Site 16,Executive,3,2,3
+2025-02-24,Site 17,Executive,3,2,6
+2025-02-24,Site 18,Executive,3,1,2
+2025-02-24,Site 19,Executive,3,1,1
+2025-03-03,Site 01,Executive,3,2,4
+2025-03-03,Site 02,Executive,3,2,5
+2025-03-03,Site 03,Executive,3,1,1
+2025-03-03,Site 04,Executive,3,3,6
+2025-03-03,Site 05,Executive,3,1,1
+2025-03-03,Site 06,Executive,3,2,2
+2025-03-03,Site 07,Executive,3,1,3
+2025-03-03,Site 08,Executive,3,3,5
+2025-03-03,Site 09,Executive,3,3,5
+2025-03-03,Site 10,Executive,3,1,1
+2025-03-03,Site 11,Executive,3,3,4
+2025-03-03,Site 12,Executive,3,2,3
+2025-03-03,Site 13,Executive,3,3,3
+2025-03-03,Site 14,Executive,3,0,0
+2025-03-03,Site 15,Executive,3,0,0
+2025-03-03,Site 16,Executive,3,2,5
+2025-03-03,Site 17,Executive,3,2,4
+2025-03-03,Site 18,Executive,3,1,3
+2025-03-03,Site 19,Executive,3,2,4
+2025-03-10,Site 01,Executive,3,3,3
+2025-03-10,Site 02,Executive,3,1,1
+2025-03-10,Site 03,Executive,3,2,3
+2025-03-10,Site 04,Executive,3,3,6
+2025-03-10,Site 05,Executive,3,2,4
+2025-03-10,Site 06,Executive,3,2,4
+2025-03-10,Site 07,Executive,3,3,6
+2025-03-10,Site 08,Executive,3,1,1
+2025-03-10,Site 09,Executive,3,2,3
+2025-03-10,Site 10,Executive,3,2,4
+2025-03-10,Site 11,Executive,3,1,1
+2025-03-10,Site 12,Executive,3,3,4
+2025-03-10,Site 13,Executive,3,3,5
+2025-03-10,Site 14,Executive,3,2,3
+2025-03-10,Site 15,Executive,3,2,2
+2025-03-10,Site 16,Executive,3,2,6
+2025-03-10,Site 17,Executive,3,0,0
+2025-03-10,Site 18,Executive,3,2,4
+2025-03-10,Site 19,Executive,3,3,5
+2025-03-17,Site 01,Executive,3,3,5
+2025-03-17,Site 02,Executive,3,3,6
+2025-03-17,Site 03,Executive,3,2,5
+2025-03-17,Site 04,Executive,3,3,7
+2025-03-17,Site 05,Executive,3,3,5
+2025-03-17,Site 06,Executive,3,3,5
+2025-03-17,Site 07,Executive,3,2,3
+2025-03-17,Site 08,Executive,3,2,5
+2025-03-17,Site 09,Executive,3,2,3
+2025-03-17,Site 10,Executive,3,3,4
+2025-03-17,Site 11,Executive,3,3,4
+2025-03-17,Site 12,Executive,3,2,4
+2025-03-17,Site 13,Executive,3,3,3
+2025-03-17,Site 14,Executive,3,2,4
+2025-03-17,Site 15,Executive,3,3,3
+2025-03-17,Site 16,Executive,3,2,7
+2025-03-17,Site 17,Executive,3,2,3
+2025-03-17,Site 18,Executive,3,2,2
+2025-03-17,Site 19,Executive,3,2,2
+2025-03-24,Site 01,Executive,3,2,4
+2025-03-24,Site 02,Executive,3,3,6
+2025-03-24,Site 03,Executive,3,1,2
+2025-03-24,Site 04,Executive,3,2,5
+2025-03-24,Site 05,Executive,3,2,3
+2025-03-24,Site 06,Executive,3,3,6
+2025-03-24,Site 07,Executive,3,3,6
+2025-03-24,Site 08,Executive,3,2,5
+2025-03-24,Site 09,Executive,3,0,0
+2025-03-24,Site 10,Executive,3,2,4
+2025-03-24,Site 11,Executive,3,3,4
+2025-03-24,Site 12,Executive,3,3,5
+2025-03-24,Site 13,Executive,3,2,2
+2025-03-24,Site 14,Executive,3,3,8
+2025-03-24,Site 15,Executive,3,2,2
+2025-03-24,Site 16,Executive,3,1,2
+2025-03-24,Site 17,Executive,3,1,1
+2025-03-24,Site 18,Executive,3,2,2
+2025-03-24,Site 19,Executive,3,1,1
+2025-03-31,Site 01,Executive,3,3,4
+2025-03-31,Site 02,Executive,3,1,2
+2025-03-31,Site 03,Executive,3,3,5
+2025-03-31,Site 04,Executive,3,3,5
+2025-03-31,Site 05,Executive,3,1,1
+2025-03-31,Site 06,Executive,3,2,4
+2025-03-31,Site 07,Executive,3,3,5
+2025-03-31,Site 08,Executive,3,2,2
+2025-03-31,Site 09,Executive,3,3,4
+2025-03-31,Site 10,Executive,3,2,5
+2025-03-31,Site 11,Executive,3,2,4
+2025-03-31,Site 12,Executive,3,1,1
+2025-03-31,Site 13,Executive,3,3,5
+2025-03-31,Site 14,Executive,3,1,1
+2025-03-31,Site 15,Executive,3,2,3
+2025-03-31,Site 16,Executive,3,3,3
+2025-03-31,Site 17,Executive,3,2,2
+2025-03-31,Site 18,Executive,3,3,4
+2025-03-31,Site 19,Executive,3,3,6
+2025-04-07,Site 01,Executive,3,1,1
+2025-04-07,Site 02,Executive,3,2,3
+2025-04-07,Site 03,Executive,3,3,8
+2025-04-07,Site 04,Executive,3,2,4
+2025-04-07,Site 05,Executive,3,2,3
+2025-04-07,Site 06,Executive,3,2,2
+2025-04-07,Site 07,Executive,3,1,1
+2025-04-07,Site 08,Executive,3,1,1
+2025-04-07,Site 09,Executive,3,2,4
+2025-04-07,Site 10,Executive,3,2,4
+2025-04-07,Site 11,Executive,3,2,2
+2025-04-07,Site 12,Executive,3,3,4
+2025-04-07,Site 13,Executive,3,3,7
+2025-04-07,Site 14,Executive,3,2,3
+2025-04-07,Site 15,Executive,3,3,5
+2025-04-07,Site 16,Executive,3,2,4
+2025-04-07,Site 17,Executive,3,1,1
+2025-04-07,Site 18,Executive,3,3,5
+2025-04-07,Site 19,Executive,3,0,0
+2025-04-14,Site 01,Executive,3,2,3
+2025-04-14,Site 02,Executive,3,2,3
+2025-04-14,Site 03,Executive,3,2,3
+2025-04-14,Site 04,Executive,3,1,1
+2025-04-14,Site 05,Executive,3,2,3
+2025-04-14,Site 06,Executive,3,3,6
+2025-04-14,Site 07,Executive,3,3,4
+2025-04-14,Site 08,Executive,3,2,3
+2025-04-14,Site 09,Executive,3,1,4
+2025-04-14,Site 10,Executive,3,1,1
+2025-04-14,Site 11,Executive,3,2,3
+2025-04-14,Site 12,Executive,3,3,4
+2025-04-14,Site 13,Executive,3,3,5
+2025-04-14,Site 14,Executive,3,2,4
+2025-04-14,Site 15,Executive,3,3,7
+2025-04-14,Site 16,Executive,3,3,3
+2025-04-14,Site 17,Executive,3,2,4
+2025-04-14,Site 18,Executive,3,3,4
+2025-04-14,Site 19,Executive,3,1,2
+2025-04-21,Site 01,Executive,3,3,7
+2025-04-21,Site 02,Executive,3,2,3
+2025-04-21,Site 03,Executive,3,0,0
+2025-04-21,Site 04,Executive,3,2,3
+2025-04-21,Site 05,Executive,3,0,0
+2025-04-21,Site 06,Executive,3,2,3
+2025-04-21,Site 07,Executive,3,1,1
+2025-04-21,Site 08,Executive,3,1,1
+2025-04-21,Site 09,Executive,3,2,4
+2025-04-21,Site 10,Executive,3,2,5
+2025-04-21,Site 11,Executive,3,1,2
+2025-04-21,Site 12,Executive,3,3,6
+2025-04-21,Site 13,Executive,3,2,2
+2025-04-21,Site 14,Executive,3,1,1
+2025-04-21,Site 15,Executive,3,0,0
+2025-04-21,Site 16,Executive,3,2,5
+2025-04-21,Site 17,Executive,3,2,4
+2025-04-21,Site 18,Executive,3,3,7
+2025-04-21,Site 19,Executive,3,3,8
+2025-04-28,Site 01,Executive,3,3,9
+2025-04-28,Site 02,Executive,3,3,5
+2025-04-28,Site 03,Executive,3,3,4
+2025-04-28,Site 04,Executive,3,2,6
+2025-04-28,Site 05,Executive,3,2,6
+2025-04-28,Site 06,Executive,3,2,10
+2025-04-28,Site 07,Executive,3,3,3
+2025-04-28,Site 08,Executive,3,3,4
+2025-04-28,Site 09,Executive,3,1,1
+2025-04-28,Site 10,Executive,3,3,4
+2025-04-28,Site 11,Executive,3,2,7
+2025-04-28,Site 12,Executive,3,2,4
+2025-04-28,Site 13,Executive,3,3,6
+2025-04-28,Site 14,Executive,3,2,5
+2025-04-28,Site 15,Executive,3,1,1
+2025-04-28,Site 16,Executive,3,2,5
+2025-04-28,Site 17,Executive,3,2,4
+2025-04-28,Site 18,Executive,3,2,2
+2025-04-28,Site 19,Executive,3,3,6
+2025-05-05,Site 01,Executive,3,2,4
+2025-05-05,Site 02,Executive,3,1,1
+2025-05-05,Site 03,Executive,3,1,2
+2025-05-05,Site 04,Executive,3,2,3
+2025-05-05,Site 05,Executive,3,2,3
+2025-05-05,Site 06,Executive,3,1,2
+2025-05-05,Site 07,Executive,3,3,3
+2025-05-05,Site 08,Executive,3,1,2
+2025-05-05,Site 09,Executive,3,2,4
+2025-05-05,Site 10,Executive,3,2,4
+2025-05-05,Site 11,Executive,3,3,4
+2025-05-05,Site 12,Executive,3,2,2
+2025-05-05,Site 13,Executive,3,2,3
+2025-05-05,Site 14,Executive,3,2,3
+2025-05-05,Site 15,Executive,3,1,1
+2025-05-05,Site 16,Executive,3,2,4
+2025-05-05,Site 17,Executive,3,0,0
+2025-05-05,Site 18,Executive,3,3,4
+2025-05-05,Site 19,Executive,3,1,1
+2025-05-12,Site 01,Executive,3,3,4
+2025-05-12,Site 02,Executive,3,3,4
+2025-05-12,Site 03,Executive,3,1,1
+2025-05-12,Site 04,Executive,3,2,5
+2025-05-12,Site 05,Executive,3,3,3
+2025-05-12,Site 06,Executive,3,3,9
+2025-05-12,Site 07,Executive,3,3,6
+2025-05-12,Site 08,Executive,3,3,3
+2025-05-12,Site 09,Executive,3,3,4
+2025-05-12,Site 10,Executive,3,2,2
+2025-05-12,Site 11,Executive,3,2,3
+2025-05-12,Site 12,Executive,3,2,3
+2025-05-12,Site 13,Executive,3,3,8
+2025-05-12,Site 14,Executive,3,0,0
+2025-05-12,Site 15,Executive,3,2,3
+2025-05-12,Site 16,Executive,3,2,2
+2025-05-12,Site 17,Executive,3,3,5
+2025-05-12,Site 18,Executive,3,2,3
+2025-05-12,Site 19,Executive,3,2,3
+2025-05-19,Site 01,Executive,3,2,2
+2025-05-19,Site 02,Executive,3,3,5
+2025-05-19,Site 03,Executive,3,1,4
+2025-05-19,Site 04,Executive,3,2,2
+2025-05-19,Site 05,Executive,3,2,5
+2025-05-19,Site 06,Executive,3,3,5
+2025-05-19,Site 07,Executive,3,3,7
+2025-05-19,Site 08,Executive,3,2,4
+2025-05-19,Site 09,Executive,3,3,5
+2025-05-19,Site 10,Executive,3,1,2
+2025-05-19,Site 11,Executive,3,1,3
+2025-05-19,Site 12,Executive,3,2,6
+2025-05-19,Site 13,Executive,3,1,3
+2025-05-19,Site 14,Executive,3,2,3
+2025-05-19,Site 15,Executive,3,1,2
+2025-05-19,Site 16,Executive,3,3,6
+2025-05-19,Site 17,Executive,3,1,1
+2025-05-19,Site 18,Executive,3,1,1
+2025-05-19,Site 19,Executive,3,2,3
+2025-05-26,Site 01,Executive,3,2,2
+2025-05-26,Site 02,Executive,3,3,7
+2025-05-26,Site 03,Executive,3,0,0
+2025-05-26,Site 04,Executive,3,3,3
+2025-05-26,Site 05,Executive,3,3,7
+2025-05-26,Site 06,Executive,3,3,6
+2025-05-26,Site 07,Executive,3,1,2
+2025-05-26,Site 08,Executive,3,1,1
+2025-05-26,Site 09,Executive,3,2,4
+2025-05-26,Site 10,Executive,3,3,6
+2025-05-26,Site 11,Executive,3,1,1
+2025-05-26,Site 12,Executive,3,1,2
+2025-05-26,Site 13,Executive,3,1,1
+2025-05-26,Site 14,Executive,3,1,1
+2025-05-26,Site 15,Executive,3,2,5
+2025-05-26,Site 16,Executive,3,2,4
+2025-05-26,Site 17,Executive,3,2,4
+2025-05-26,Site 18,Executive,3,0,0
+2025-05-26,Site 19,Executive,3,1,2
+2025-06-02,Site 01,Executive,3,2,4
+2025-06-02,Site 02,Executive,3,2,3
+2025-06-02,Site 03,Executive,3,2,3
+2025-06-02,Site 04,Executive,3,2,3
+2025-06-02,Site 05,Executive,3,3,6
+2025-06-02,Site 06,Executive,3,3,7
+2025-06-02,Site 07,Executive,3,1,1
+2025-06-02,Site 08,Executive,3,2,2
+2025-06-02,Site 09,Executive,3,3,4
+2025-06-02,Site 10,Executive,3,2,4
+2025-06-02,Site 11,Executive,3,2,5
+2025-06-02,Site 12,Executive,3,2,6
+2025-06-02,Site 13,Executive,3,2,2
+2025-06-02,Site 14,Executive,3,1,1
+2025-06-02,Site 15,Executive,3,2,3
+2025-06-02,Site 16,Executive,3,2,3
+2025-06-02,Site 17,Executive,3,1,1
+2025-06-02,Site 18,Executive,3,2,6
+2025-06-02,Site 19,Executive,3,3,9
+2025-06-09,Site 01,Executive,3,3,4
+2025-06-09,Site 02,Executive,3,1,3
+2025-06-09,Site 03,Executive,3,0,0
+2025-06-09,Site 04,Executive,3,1,1
+2025-06-09,Site 05,Executive,3,1,3
+2025-06-09,Site 06,Executive,3,2,2
+2025-06-09,Site 07,Executive,3,3,3
+2025-06-09,Site 08,Executive,3,1,1
+2025-06-09,Site 09,Executive,3,2,3
+2025-06-09,Site 10,Executive,3,1,1
+2025-06-09,Site 11,Executive,3,0,0
+2025-06-09,Site 12,Executive,3,1,1
+2025-06-09,Site 13,Executive,3,2,4
+2025-06-09,Site 14,Executive,3,1,1
+2025-06-09,Site 15,Executive,3,3,3
+2025-06-09,Site 16,Executive,3,1,1
+2025-06-09,Site 17,Executive,3,2,4
+2025-06-09,Site 18,Executive,3,3,4
+2025-06-09,Site 19,Executive,3,1,1
+2025-06-16,Site 01,Executive,3,3,7
+2025-06-16,Site 02,Executive,3,2,3
+2025-06-16,Site 03,Executive,3,1,1
+2025-06-16,Site 04,Executive,3,3,4
+2025-06-16,Site 05,Executive,3,2,3
+2025-06-16,Site 06,Executive,3,2,3
+2025-06-16,Site 07,Executive,3,3,6
+2025-06-16,Site 08,Executive,3,2,2
+2025-06-16,Site 09,Executive,3,2,3
+2025-06-16,Site 10,Executive,3,1,1
+2025-06-16,Site 11,Executive,3,2,2
+2025-06-16,Site 12,Executive,3,2,2
+2025-06-16,Site 13,Executive,3,3,4
+2025-06-16,Site 14,Executive,3,2,3
+2025-06-16,Site 15,Executive,3,0,0
+2025-06-16,Site 16,Executive,3,2,5
+2025-06-16,Site 17,Executive,3,2,2
+2025-06-16,Site 18,Executive,3,1,3
+2025-06-16,Site 19,Executive,3,2,3
+2025-06-23,Site 01,Executive,3,2,3
+2025-06-23,Site 02,Executive,3,2,3
+2025-06-23,Site 03,Executive,3,3,5
+2025-06-23,Site 04,Executive,3,2,2
+2025-06-23,Site 05,Executive,3,3,4
+2025-06-23,Site 06,Executive,3,2,3
+2025-06-23,Site 07,Executive,3,0,0
+2025-06-23,Site 08,Executive,3,1,4
+2025-06-23,Site 09,Executive,3,2,4
+2025-06-23,Site 10,Executive,3,2,4
+2025-06-23,Site 11,Executive,3,1,1
+2025-06-23,Site 12,Executive,3,2,4
+2025-06-23,Site 13,Executive,3,2,5
+2025-06-23,Site 14,Executive,3,1,1
+2025-06-23,Site 15,Executive,3,0,0
+2025-06-23,Site 16,Executive,3,1,5
+2025-06-23,Site 17,Executive,3,3,4
+2025-06-23,Site 18,Executive,3,0,0
+2025-06-23,Site 19,Executive,3,3,4
+2025-06-30,Site 01,Executive,3,3,3
+2025-06-30,Site 02,Executive,3,1,1
+2025-06-30,Site 03,Executive,3,1,2
+2025-06-30,Site 04,Executive,3,3,4
+2025-06-30,Site 05,Executive,3,1,1
+2025-06-30,Site 06,Executive,3,3,5
+2025-06-30,Site 07,Executive,3,1,1
+2025-06-30,Site 08,Executive,3,1,1
+2025-06-30,Site 09,Executive,3,2,5
+2025-06-30,Site 10,Executive,3,2,2
+2025-06-30,Site 11,Executive,3,1,1
+2025-06-30,Site 12,Executive,3,1,2
+2025-06-30,Site 13,Executive,3,2,2
+2025-06-30,Site 14,Executive,3,2,2
+2025-06-30,Site 15,Executive,3,3,3
+2025-06-30,Site 16,Executive,3,3,4
+2025-06-30,Site 17,Executive,3,2,5
+2025-06-30,Site 18,Executive,3,3,5
+2025-06-30,Site 19,Executive,3,2,2
+2025-07-07,Site 01,Executive,3,2,5
+2025-07-07,Site 02,Executive,3,2,2
+2025-07-07,Site 03,Executive,3,2,3
+2025-07-07,Site 04,Executive,3,3,4
+2025-07-07,Site 05,Executive,3,3,4
+2025-07-07,Site 06,Executive,3,3,4
+2025-07-07,Site 07,Executive,3,2,2
+2025-07-07,Site 08,Executive,3,1,1
+2025-07-07,Site 09,Executive,3,0,0
+2025-07-07,Site 10,Executive,3,1,5
+2025-07-07,Site 11,Executive,3,2,4
+2025-07-07,Site 12,Executive,3,1,2
+2025-07-07,Site 13,Executive,3,2,2
+2025-07-07,Site 14,Executive,3,0,0
+2025-07-07,Site 15,Executive,3,2,2
+2025-07-07,Site 16,Executive,3,2,5
+2025-07-07,Site 17,Executive,3,2,2
+2025-07-07,Site 18,Executive,3,1,1
+2025-07-07,Site 19,Executive,3,1,1
+2025-07-14,Site 01,Executive,3,3,4
+2025-07-14,Site 02,Executive,3,2,3
+2025-07-14,Site 03,Executive,3,1,4
+2025-07-14,Site 04,Executive,3,3,4
+2025-07-14,Site 05,Executive,3,2,4
+2025-07-14,Site 06,Executive,3,3,6
+2025-07-14,Site 07,Executive,3,2,2
+2025-07-14,Site 08,Executive,3,2,4
+2025-07-14,Site 09,Executive,3,2,3
+2025-07-14,Site 10,Executive,3,3,5
+2025-07-14,Site 11,Executive,3,1,2
+2025-07-14,Site 12,Executive,3,2,4
+2025-07-14,Site 13,Executive,3,3,6
+2025-07-14,Site 14,Executive,3,2,3
+2025-07-14,Site 15,Executive,3,2,2
+2025-07-14,Site 16,Executive,3,3,3
+2025-07-14,Site 17,Executive,3,1,1
+2025-07-14,Site 18,Executive,3,2,3
+2025-07-14,Site 19,Executive,3,2,4
+2025-07-21,Site 01,Executive,3,1,2
+2025-07-21,Site 02,Executive,3,3,4
+2025-07-21,Site 03,Executive,3,3,4
+2025-07-21,Site 04,Executive,3,1,1
+2025-07-21,Site 05,Executive,3,3,5
+2025-07-21,Site 06,Executive,3,3,5
+2025-07-21,Site 07,Executive,3,3,4
+2025-07-21,Site 08,Executive,3,1,3
+2025-07-21,Site 09,Executive,3,3,3
+2025-07-21,Site 10,Executive,3,2,5
+2025-07-21,Site 11,Executive,3,1,4
+2025-07-21,Site 12,Executive,3,2,3
+2025-07-21,Site 13,Executive,3,3,8
+2025-07-21,Site 14,Executive,3,1,1
+2025-07-21,Site 15,Executive,3,2,3
+2025-07-21,Site 16,Executive,3,1,1
+2025-07-21,Site 17,Executive,3,2,2
+2025-07-21,Site 18,Executive,3,3,7
+2025-07-21,Site 19,Executive,3,3,5
+2025-07-28,Site 01,Executive,3,2,2
+2025-07-28,Site 02,Executive,3,2,3
+2025-07-28,Site 03,Executive,3,2,2
+2025-07-28,Site 04,Executive,3,1,2
+2025-07-28,Site 05,Executive,3,2,3
+2025-07-28,Site 06,Executive,3,3,4
+2025-07-28,Site 07,Executive,3,2,3
+2025-07-28,Site 08,Executive,3,2,2
+2025-07-28,Site 09,Executive,3,3,4
+2025-07-28,Site 10,Executive,3,2,2
+2025-07-28,Site 11,Executive,3,3,6
+2025-07-28,Site 12,Executive,3,3,3
+2025-07-28,Site 13,Executive,3,3,6
+2025-07-28,Site 14,Executive,3,2,2
+2025-07-28,Site 15,Executive,3,0,0
+2025-07-28,Site 16,Executive,3,3,4
+2025-07-28,Site 17,Executive,3,2,3
+2025-07-28,Site 18,Executive,3,2,2
+2025-07-28,Site 19,Executive,3,3,7
+2025-08-04,Site 01,Executive,3,2,3
+2025-08-04,Site 02,Executive,3,1,3
+2025-08-04,Site 03,Executive,3,0,0
+2025-08-04,Site 04,Executive,3,3,6
+2025-08-04,Site 05,Executive,3,2,7
+2025-08-04,Site 06,Executive,3,3,8
+2025-08-04,Site 07,Executive,3,3,5
+2025-08-04,Site 08,Executive,3,2,4
+2025-08-04,Site 09,Executive,3,3,4
+2025-08-04,Site 10,Executive,3,2,3
+2025-08-04,Site 11,Executive,3,2,3
+2025-08-04,Site 12,Executive,3,1,2
+2025-08-04,Site 13,Executive,3,2,5
+2025-08-04,Site 14,Executive,3,2,3
+2025-08-04,Site 15,Executive,3,2,3
+2025-08-04,Site 16,Executive,3,3,5
+2025-08-04,Site 17,Executive,3,2,2
+2025-08-04,Site 18,Executive,3,1,1
+2025-08-04,Site 19,Executive,3,2,2
+2025-08-11,Site 01,Executive,3,3,11
+2025-08-11,Site 02,Executive,3,3,3
+2025-08-11,Site 03,Executive,3,0,0
+2025-08-11,Site 04,Executive,3,3,6
+2025-08-11,Site 05,Executive,3,3,5
+2025-08-11,Site 06,Executive,3,1,2
+2025-08-11,Site 07,Executive,3,2,2
+2025-08-11,Site 08,Executive,3,2,4
+2025-08-11,Site 09,Executive,3,1,1
+2025-08-11,Site 10,Executive,3,3,7
+2025-08-11,Site 11,Executive,3,2,4
+2025-08-11,Site 12,Executive,3,1,1
+2025-08-11,Site 13,Executive,3,3,5
+2025-08-11,Site 14,Executive,3,3,7
+2025-08-11,Site 15,Executive,3,3,5
+2025-08-11,Site 16,Executive,3,2,4
+2025-08-11,Site 17,Executive,3,3,5
+2025-08-11,Site 18,Executive,3,2,2
+2025-08-11,Site 19,Executive,3,2,2
+2025-08-18,Site 01,Executive,3,3,6
+2025-08-18,Site 02,Executive,3,1,1
+2025-08-18,Site 03,Executive,3,3,5
+2025-08-18,Site 04,Executive,3,3,3
+2025-08-18,Site 05,Executive,3,2,6
+2025-08-18,Site 06,Executive,3,2,2
+2025-08-18,Site 07,Executive,3,3,4
+2025-08-18,Site 08,Executive,3,2,5
+2025-08-18,Site 09,Executive,3,1,1
+2025-08-18,Site 10,Executive,3,2,2
+2025-08-18,Site 11,Executive,3,1,5
+2025-08-18,Site 12,Executive,3,3,4
+2025-08-18,Site 13,Executive,3,2,3
+2025-08-18,Site 14,Executive,3,3,5
+2025-08-18,Site 15,Executive,3,1,2
+2025-08-18,Site 16,Executive,3,2,3
+2025-08-18,Site 17,Executive,3,2,3
+2025-08-18,Site 18,Executive,3,2,2
+2025-08-18,Site 19,Executive,3,2,3
+2025-08-25,Site 01,Executive,3,2,6
+2025-08-25,Site 02,Executive,3,3,3
+2025-08-25,Site 03,Executive,3,3,3
+2025-08-25,Site 04,Executive,3,1,2
+2025-08-25,Site 05,Executive,3,3,9
+2025-08-25,Site 06,Executive,3,2,5
+2025-08-25,Site 07,Executive,3,3,5
+2025-08-25,Site 08,Executive,3,3,4
+2025-08-25,Site 09,Executive,3,2,4
+2025-08-25,Site 10,Executive,3,1,2
+2025-08-25,Site 11,Executive,3,2,2
+2025-08-25,Site 12,Executive,3,2,5
+2025-08-25,Site 13,Executive,3,2,3
+2025-08-25,Site 14,Executive,3,2,5
+2025-08-25,Site 15,Executive,3,2,3
+2025-08-25,Site 16,Executive,3,1,1
+2025-08-25,Site 17,Executive,3,2,2
+2025-08-25,Site 18,Executive,3,0,0
+2025-08-25,Site 19,Executive,3,1,2
+2025-09-01,Site 01,Billing & receivables,3,2,2
+2025-09-01,Site 01,Executive,3,2,5
+2025-09-01,Site 02,Billing & receivables,3,1,1
+2025-09-01,Site 02,Executive,3,3,8
+2025-09-01,Site 03,Billing & receivables,3,1,1
+2025-09-01,Site 03,Executive,3,1,2
+2025-09-01,Site 04,Billing & receivables,3,3,4
+2025-09-01,Site 04,Executive,3,3,6
+2025-09-01,Site 05,Billing & receivables,3,1,3
+2025-09-01,Site 05,Executive,3,3,6
+2025-09-01,Site 06,Billing & receivables,3,3,4
+2025-09-01,Site 06,Executive,3,2,4
+2025-09-01,Site 07,Billing & receivables,3,2,3
+2025-09-01,Site 07,Executive,3,2,2
+2025-09-01,Site 08,Billing & receivables,3,2,4
+2025-09-01,Site 08,Executive,3,2,2
+2025-09-01,Site 09,Billing & receivables,3,1,1
+2025-09-01,Site 09,Executive,3,2,3
+2025-09-01,Site 10,Billing & receivables,3,1,3
+2025-09-01,Site 10,Executive,3,2,4
+2025-09-01,Site 11,Billing & receivables,3,0,0
+2025-09-01,Site 11,Executive,3,3,3
+2025-09-01,Site 12,Billing & receivables,3,1,2
+2025-09-01,Site 12,Executive,3,3,5
+2025-09-01,Site 13,Billing & receivables,3,2,6
+2025-09-01,Site 13,Executive,3,2,3
+2025-09-01,Site 14,Billing & receivables,3,1,1
+2025-09-01,Site 14,Executive,3,2,2
+2025-09-01,Site 15,Billing & receivables,3,2,2
+2025-09-01,Site 15,Executive,3,2,2
+2025-09-01,Site 16,Billing & receivables,3,2,3
+2025-09-01,Site 16,Executive,3,1,1
+2025-09-01,Site 17,Billing & receivables,3,3,4
+2025-09-01,Site 17,Executive,3,1,1
+2025-09-01,Site 18,Billing & receivables,3,3,4
+2025-09-01,Site 18,Executive,3,2,2
+2025-09-01,Site 19,Billing & receivables,3,1,2
+2025-09-01,Site 19,Executive,3,2,4
+2025-09-08,Site 01,Billing & receivables,3,3,8
+2025-09-08,Site 01,Executive,3,1,2
+2025-09-08,Site 02,Billing & receivables,3,3,5
+2025-09-08,Site 02,Executive,3,3,5
+2025-09-08,Site 03,Billing & receivables,3,1,1
+2025-09-08,Site 03,Executive,3,2,4
+2025-09-08,Site 04,Billing & receivables,3,3,5
+2025-09-08,Site 04,Executive,3,2,3
+2025-09-08,Site 05,Billing & receivables,3,3,4
+2025-09-08,Site 05,Executive,3,3,4
+2025-09-08,Site 06,Billing & receivables,3,2,3
+2025-09-08,Site 06,Executive,3,1,2
+2025-09-08,Site 07,Billing & receivables,3,1,1
+2025-09-08,Site 07,Executive,3,3,4
+2025-09-08,Site 08,Billing & receivables,3,3,4
+2025-09-08,Site 08,Executive,3,2,2
+2025-09-08,Site 09,Billing & receivables,3,3,3
+2025-09-08,Site 09,Executive,3,2,3
+2025-09-08,Site 10,Billing & receivables,3,3,8
+2025-09-08,Site 10,Executive,3,2,2
+2025-09-08,Site 11,Billing & receivables,3,2,2
+2025-09-08,Site 11,Executive,3,2,3
+2025-09-08,Site 12,Billing & receivables,3,3,4
+2025-09-08,Site 12,Executive,3,2,4
+2025-09-08,Site 13,Billing & receivables,3,1,1
+2025-09-08,Site 13,Executive,3,3,3
+2025-09-08,Site 14,Billing & receivables,3,3,3
+2025-09-08,Site 14,Executive,3,3,4
+2025-09-08,Site 15,Billing & receivables,3,2,3
+2025-09-08,Site 15,Executive,3,2,4
+2025-09-08,Site 16,Billing & receivables,3,1,1
+2025-09-08,Site 16,Executive,3,2,4
+2025-09-08,Site 17,Billing & receivables,3,3,5
+2025-09-08,Site 17,Executive,3,2,3
+2025-09-08,Site 18,Billing & receivables,3,1,2
+2025-09-08,Site 18,Executive,3,2,7
+2025-09-08,Site 19,Billing & receivables,3,1,2
+2025-09-08,Site 19,Executive,3,2,3
+2025-09-15,Site 01,Billing & receivables,3,1,1
+2025-09-15,Site 01,Executive,3,3,8
+2025-09-15,Site 02,Billing & receivables,3,1,2
+2025-09-15,Site 02,Executive,3,1,2
+2025-09-15,Site 03,Billing & receivables,3,1,1
+2025-09-15,Site 03,Executive,3,3,3
+2025-09-15,Site 04,Billing & receivables,3,2,2
+2025-09-15,Site 04,Executive,3,2,4
+2025-09-15,Site 05,Billing & receivables,3,3,8
+2025-09-15,Site 05,Executive,3,1,4
+2025-09-15,Site 06,Billing & receivables,3,1,2
+2025-09-15,Site 06,Executive,3,2,5
+2025-09-15,Site 07,Billing & receivables,3,3,4
+2025-09-15,Site 07,Executive,3,3,7
+2025-09-15,Site 08,Billing & receivables,3,2,2
+2025-09-15,Site 08,Executive,3,2,4
+2025-09-15,Site 09,Billing & receivables,3,2,2
+2025-09-15,Site 09,Executive,3,1,1
+2025-09-15,Site 10,Billing & receivables,3,0,0
+2025-09-15,Site 10,Executive,3,0,0
+2025-09-15,Site 11,Billing & receivables,3,1,1
+2025-09-15,Site 11,Executive,3,3,6
+2025-09-15,Site 12,Billing & receivables,3,2,3
+2025-09-15,Site 12,Executive,3,2,3
+2025-09-15,Site 13,Billing & receivables,3,1,3
+2025-09-15,Site 13,Executive,3,2,5
+2025-09-15,Site 14,Billing & receivables,3,2,3
+2025-09-15,Site 14,Executive,3,3,4
+2025-09-15,Site 15,Billing & receivables,3,2,3
+2025-09-15,Site 15,Executive,3,2,2
+2025-09-15,Site 16,Billing & receivables,3,2,4
+2025-09-15,Site 16,Executive,3,1,3
+2025-09-15,Site 17,Billing & receivables,3,1,1
+2025-09-15,Site 17,Executive,3,2,3
+2025-09-15,Site 18,Billing & receivables,3,2,4
+2025-09-15,Site 18,Executive,3,2,5
+2025-09-15,Site 19,Billing & receivables,3,1,1
+2025-09-15,Site 19,Executive,3,3,7
+2025-09-22,Site 01,Billing & receivables,3,3,6
+2025-09-22,Site 01,Executive,3,2,4
+2025-09-22,Site 02,Billing & receivables,3,2,3
+2025-09-22,Site 02,Executive,3,3,5
+2025-09-22,Site 03,Billing & receivables,3,0,0
+2025-09-22,Site 03,Executive,3,1,2
+2025-09-22,Site 04,Billing & receivables,3,2,3
+2025-09-22,Site 04,Executive,3,2,8
+2025-09-22,Site 05,Billing & receivables,3,1,1
+2025-09-22,Site 05,Executive,3,3,6
+2025-09-22,Site 06,Billing & receivables,3,2,5
+2025-09-22,Site 06,Executive,3,2,4
+2025-09-22,Site 07,Billing & receivables,3,1,1
+2025-09-22,Site 07,Executive,3,2,3
+2025-09-22,Site 08,Billing & receivables,3,2,2
+2025-09-22,Site 08,Executive,3,3,5
+2025-09-22,Site 09,Billing & receivables,3,1,3
+2025-09-22,Site 09,Executive,3,2,2
+2025-09-22,Site 10,Billing & receivables,3,0,0
+2025-09-22,Site 10,Executive,3,0,0
+2025-09-22,Site 11,Billing & receivables,3,1,2
+2025-09-22,Site 11,Executive,3,2,2
+2025-09-22,Site 12,Billing & receivables,3,3,4
+2025-09-22,Site 12,Executive,3,1,1
+2025-09-22,Site 13,Billing & receivables,3,2,5
+2025-09-22,Site 13,Executive,3,2,2
+2025-09-22,Site 14,Billing & receivables,3,1,1
+2025-09-22,Site 14,Executive,3,2,3
+2025-09-22,Site 15,Billing & receivables,3,2,2
+2025-09-22,Site 15,Executive,3,3,5
+2025-09-22,Site 16,Billing & receivables,3,2,3
+2025-09-22,Site 16,Executive,3,1,3
+2025-09-22,Site 17,Billing & receivables,3,2,3
+2025-09-22,Site 17,Executive,3,0,0
+2025-09-22,Site 18,Billing & receivables,3,2,3
+2025-09-22,Site 18,Executive,3,2,3
+2025-09-22,Site 19,Billing & receivables,3,2,2
+2025-09-22,Site 19,Executive,3,3,6
+2025-09-29,Site 01,Billing & receivables,3,2,6
+2025-09-29,Site 01,Executive,3,3,8
+2025-09-29,Site 02,Billing & receivables,3,1,1
+2025-09-29,Site 02,Executive,3,3,6
+2025-09-29,Site 03,Billing & receivables,3,2,3
+2025-09-29,Site 03,Executive,3,1,1
+2025-09-29,Site 04,Billing & receivables,3,3,8
+2025-09-29,Site 04,Executive,3,1,2
+2025-09-29,Site 05,Billing & receivables,3,2,5
+2025-09-29,Site 05,Executive,3,1,1
+2025-09-29,Site 06,Billing & receivables,3,2,2
+2025-09-29,Site 06,Executive,3,3,8
+2025-09-29,Site 07,Billing & receivables,3,3,7
+2025-09-29,Site 07,Executive,3,2,4
+2025-09-29,Site 08,Billing & receivables,3,2,2
+2025-09-29,Site 08,Executive,3,3,4
+2025-09-29,Site 09,Billing & receivables,3,1,1
+2025-09-29,Site 09,Executive,3,2,5
+2025-09-29,Site 10,Billing & receivables,3,3,5
+2025-09-29,Site 10,Executive,3,2,2
+2025-09-29,Site 11,Billing & receivables,3,2,2
+2025-09-29,Site 11,Executive,3,2,4
+2025-09-29,Site 12,Billing & receivables,3,3,5
+2025-09-29,Site 12,Executive,3,3,5
+2025-09-29,Site 13,Billing & receivables,3,3,6
+2025-09-29,Site 13,Executive,3,3,5
+2025-09-29,Site 14,Billing & receivables,3,3,6
+2025-09-29,Site 14,Executive,3,1,2
+2025-09-29,Site 15,Billing & receivables,3,2,3
+2025-09-29,Site 15,Executive,3,1,2
+2025-09-29,Site 16,Billing & receivables,3,3,4
+2025-09-29,Site 16,Executive,3,3,4
+2025-09-29,Site 17,Billing & receivables,3,2,3
+2025-09-29,Site 17,Executive,3,2,3
+2025-09-29,Site 18,Billing & receivables,3,2,4
+2025-09-29,Site 18,Executive,3,1,1
+2025-09-29,Site 19,Billing & receivables,3,2,2
+2025-09-29,Site 19,Executive,3,2,2
+2025-10-06,Site 01,Billing & receivables,3,2,3
+2025-10-06,Site 01,Executive,3,2,4
+2025-10-06,Site 02,Billing & receivables,3,2,4
+2025-10-06,Site 02,Executive,3,2,5
+2025-10-06,Site 03,Billing & receivables,3,2,2
+2025-10-06,Site 03,Executive,3,2,3
+2025-10-06,Site 04,Billing & receivables,3,3,4
+2025-10-06,Site 04,Executive,3,1,3
+2025-10-06,Site 05,Billing & receivables,3,2,3
+2025-10-06,Site 05,Executive,3,3,3
+2025-10-06,Site 06,Billing & receivables,3,2,3
+2025-10-06,Site 06,Executive,3,3,3
+2025-10-06,Site 07,Billing & receivables,3,3,7
+2025-10-06,Site 07,Executive,3,2,5
+2025-10-06,Site 08,Billing & receivables,3,1,3
+2025-10-06,Site 08,Executive,3,2,2
+2025-10-06,Site 09,Billing & receivables,3,3,4
+2025-10-06,Site 09,Executive,3,2,4
+2025-10-06,Site 10,Billing & receivables,3,1,3
+2025-10-06,Site 10,Executive,3,3,4
+2025-10-06,Site 11,Billing & receivables,3,3,7
+2025-10-06,Site 11,Executive,3,1,1
+2025-10-06,Site 12,Billing & receivables,3,2,2
+2025-10-06,Site 12,Executive,3,1,5
+2025-10-06,Site 13,Billing & receivables,3,2,2
+2025-10-06,Site 13,Executive,3,3,4
+2025-10-06,Site 14,Billing & receivables,3,2,2
+2025-10-06,Site 14,Executive,3,1,1
+2025-10-06,Site 15,Billing & receivables,3,2,4
+2025-10-06,Site 15,Executive,3,1,1
+2025-10-06,Site 16,Billing & receivables,3,3,6
+2025-10-06,Site 16,Executive,3,3,4
+2025-10-06,Site 17,Billing & receivables,3,2,2
+2025-10-06,Site 17,Executive,3,1,1
+2025-10-06,Site 18,Billing & receivables,3,2,4
+2025-10-06,Site 18,Executive,3,1,1
+2025-10-06,Site 19,Billing & receivables,3,2,2
+2025-10-06,Site 19,Executive,3,2,3
+2025-10-13,Site 01,Billing & receivables,3,1,2
+2025-10-13,Site 01,Executive,3,2,2
+2025-10-13,Site 02,Billing & receivables,3,3,7
+2025-10-13,Site 02,Executive,3,1,3
+2025-10-13,Site 03,Billing & receivables,3,2,3
+2025-10-13,Site 03,Executive,3,2,2
+2025-10-13,Site 04,Billing & receivables,3,2,6
+2025-10-13,Site 04,Executive,3,3,6
+2025-10-13,Site 05,Billing & receivables,3,1,2
+2025-10-13,Site 05,Executive,3,3,4
+2025-10-13,Site 06,Billing & receivables,3,2,4
+2025-10-13,Site 06,Executive,3,1,1
+2025-10-13,Site 07,Billing & receivables,3,2,5
+2025-10-13,Site 07,Executive,3,3,3
+2025-10-13,Site 08,Billing & receivables,3,3,7
+2025-10-13,Site 08,Executive,3,2,2
+2025-10-13,Site 09,Billing & receivables,3,2,2
+2025-10-13,Site 09,Executive,3,2,4
+2025-10-13,Site 10,Billing & receivables,3,1,3
+2025-10-13,Site 10,Executive,3,2,2
+2025-10-13,Site 11,Billing & receivables,3,2,4
+2025-10-13,Site 11,Executive,3,1,1
+2025-10-13,Site 12,Billing & receivables,3,0,0
+2025-10-13,Site 12,Executive,3,2,3
+2025-10-13,Site 13,Billing & receivables,3,2,5
+2025-10-13,Site 13,Executive,3,1,1
+2025-10-13,Site 14,Billing & receivables,3,2,3
+2025-10-13,Site 14,Executive,3,2,3
+2025-10-13,Site 15,Billing & receivables,3,0,0
+2025-10-13,Site 15,Executive,3,1,1
+2025-10-13,Site 16,Billing & receivables,3,1,2
+2025-10-13,Site 16,Executive,3,2,2
+2025-10-13,Site 17,Billing & receivables,3,0,0
+2025-10-13,Site 17,Executive,3,2,4
+2025-10-13,Site 18,Billing & receivables,3,1,1
+2025-10-13,Site 18,Executive,3,2,4
+2025-10-13,Site 19,Billing & receivables,3,0,0
+2025-10-13,Site 19,Executive,3,3,5
+2025-10-20,Site 01,Billing & receivables,3,2,3
+2025-10-20,Site 01,Executive,3,3,4
+2025-10-20,Site 02,Billing & receivables,3,2,2
+2025-10-20,Site 02,Executive,3,2,3
+2025-10-20,Site 03,Billing & receivables,3,3,3
+2025-10-20,Site 03,Executive,3,2,2
+2025-10-20,Site 04,Billing & receivables,3,0,0
+2025-10-20,Site 04,Executive,3,3,7
+2025-10-20,Site 05,Billing & receivables,3,3,6
+2025-10-20,Site 05,Executive,3,1,1
+2025-10-20,Site 06,Billing & receivables,3,3,5
+2025-10-20,Site 06,Executive,3,3,6
+2025-10-20,Site 07,Billing & receivables,3,2,5
+2025-10-20,Site 07,Executive,3,2,4
+2025-10-20,Site 08,Billing & receivables,3,1,2
+2025-10-20,Site 08,Executive,3,0,0
+2025-10-20,Site 09,Billing & receivables,3,2,4
+2025-10-20,Site 09,Executive,3,1,1
+2025-10-20,Site 10,Billing & receivables,3,2,2
+2025-10-20,Site 10,Executive,3,2,5
+2025-10-20,Site 11,Billing & receivables,3,2,2
+2025-10-20,Site 11,Executive,3,3,6
+2025-10-20,Site 12,Billing & receivables,3,3,4
+2025-10-20,Site 12,Executive,3,2,4
+2025-10-20,Site 13,Billing & receivables,3,1,1
+2025-10-20,Site 13,Executive,3,1,1
+2025-10-20,Site 14,Billing & receivables,3,2,3
+2025-10-20,Site 14,Executive,3,0,0
+2025-10-20,Site 15,Billing & receivables,3,0,0
+2025-10-20,Site 15,Executive,3,1,1
+2025-10-20,Site 16,Billing & receivables,3,1,1
+2025-10-20,Site 16,Executive,3,2,2
+2025-10-20,Site 17,Billing & receivables,3,3,4
+2025-10-20,Site 17,Executive,3,2,2
+2025-10-20,Site 18,Billing & receivables,3,1,3
+2025-10-20,Site 18,Executive,3,3,4
+2025-10-20,Site 19,Billing & receivables,3,1,1
+2025-10-20,Site 19,Executive,3,0,0
+2025-10-27,Site 01,Billing & receivables,3,3,6
+2025-10-27,Site 01,Executive,3,3,4
+2025-10-27,Site 02,Billing & receivables,3,1,2
+2025-10-27,Site 02,Executive,3,1,1
+2025-10-27,Site 03,Billing & receivables,3,2,2
+2025-10-27,Site 03,Executive,3,1,1
+2025-10-27,Site 04,Billing & receivables,3,3,3
+2025-10-27,Site 04,Executive,3,3,6
+2025-10-27,Site 05,Billing & receivables,3,2,4
+2025-10-27,Site 05,Executive,3,1,1
+2025-10-27,Site 06,Billing & receivables,3,2,5
+2025-10-27,Site 06,Executive,3,0,0
+2025-10-27,Site 07,Billing & receivables,3,2,5
+2025-10-27,Site 07,Executive,3,3,5
+2025-10-27,Site 08,Billing & receivables,3,1,3
+2025-10-27,Site 08,Executive,3,3,5
+2025-10-27,Site 09,Billing & receivables,3,3,4
+2025-10-27,Site 09,Executive,3,2,3
+2025-10-27,Site 10,Billing & receivables,3,3,5
+2025-10-27,Site 10,Executive,3,3,5
+2025-10-27,Site 11,Billing & receivables,3,2,6
+2025-10-27,Site 11,Executive,3,1,2
+2025-10-27,Site 12,Billing & receivables,3,2,3
+2025-10-27,Site 12,Executive,3,3,4
+2025-10-27,Site 13,Billing & receivables,3,3,7
+2025-10-27,Site 13,Executive,3,0,0
+2025-10-27,Site 14,Billing & receivables,3,1,1
+2025-10-27,Site 14,Executive,3,0,0
+2025-10-27,Site 15,Billing & receivables,3,1,1
+2025-10-27,Site 15,Executive,3,2,3
+2025-10-27,Site 16,Billing & receivables,3,3,3
+2025-10-27,Site 16,Executive,3,3,9
+2025-10-27,Site 17,Billing & receivables,3,1,1
+2025-10-27,Site 17,Executive,3,3,4
+2025-10-27,Site 18,Billing & receivables,3,2,4
+2025-10-27,Site 18,Executive,3,3,4
+2025-10-27,Site 19,Billing & receivables,3,1,2
+2025-10-27,Site 19,Executive,3,3,5
+2025-11-03,Site 01,Billing & receivables,3,2,2
+2025-11-03,Site 01,Executive,3,2,3
+2025-11-03,Site 02,Billing & receivables,3,1,3
+2025-11-03,Site 02,Executive,3,3,5
+2025-11-03,Site 03,Billing & receivables,3,2,4
+2025-11-03,Site 03,Executive,3,1,1
+2025-11-03,Site 04,Billing & receivables,3,3,4
+2025-11-03,Site 04,Executive,3,2,3
+2025-11-03,Site 05,Billing & receivables,3,0,0
+2025-11-03,Site 05,Executive,3,1,3
+2025-11-03,Site 06,Billing & receivables,3,3,4
+2025-11-03,Site 06,Executive,3,3,3
+2025-11-03,Site 07,Billing & receivables,3,1,2
+2025-11-03,Site 07,Executive,3,2,2
+2025-11-03,Site 08,Billing & receivables,3,0,0
+2025-11-03,Site 08,Executive,3,2,3
+2025-11-03,Site 09,Billing & receivables,3,2,3
+2025-11-03,Site 09,Executive,3,1,1
+2025-11-03,Site 10,Billing & receivables,3,3,5
+2025-11-03,Site 10,Executive,3,3,3
+2025-11-03,Site 11,Billing & receivables,3,3,7
+2025-11-03,Site 11,Executive,3,2,3
+2025-11-03,Site 12,Billing & receivables,3,2,3
+2025-11-03,Site 12,Executive,3,2,2
+2025-11-03,Site 13,Billing & receivables,3,2,3
+2025-11-03,Site 13,Executive,3,1,4
+2025-11-03,Site 14,Billing & receivables,3,2,5
+2025-11-03,Site 14,Executive,3,2,2
+2025-11-03,Site 15,Billing & receivables,3,0,0
+2025-11-03,Site 15,Executive,3,3,6
+2025-11-03,Site 16,Billing & receivables,3,3,7
+2025-11-03,Site 16,Executive,3,2,5
+2025-11-03,Site 17,Billing & receivables,3,2,3
+2025-11-03,Site 17,Executive,3,1,2
+2025-11-03,Site 18,Billing & receivables,3,3,5
+2025-11-03,Site 18,Executive,3,2,2
+2025-11-03,Site 19,Billing & receivables,3,3,6
+2025-11-03,Site 19,Executive,3,3,7
+2025-11-10,Site 01,Billing & receivables,3,2,3
+2025-11-10,Site 01,Executive,3,2,3
+2025-11-10,Site 02,Billing & receivables,3,3,6
+2025-11-10,Site 02,Executive,3,3,5
+2025-11-10,Site 03,Billing & receivables,3,2,2
+2025-11-10,Site 03,Executive,3,1,2
+2025-11-10,Site 04,Billing & receivables,3,1,1
+2025-11-10,Site 04,Executive,3,2,7
+2025-11-10,Site 05,Billing & receivables,3,2,2
+2025-11-10,Site 05,Executive,3,2,2
+2025-11-10,Site 06,Billing & receivables,3,1,1
+2025-11-10,Site 06,Executive,3,3,8
+2025-11-10,Site 07,Billing & receivables,3,1,2
+2025-11-10,Site 07,Executive,3,2,4
+2025-11-10,Site 08,Billing & receivables,3,2,2
+2025-11-10,Site 08,Executive,3,1,1
+2025-11-10,Site 09,Billing & receivables,3,2,3
+2025-11-10,Site 09,Executive,3,0,0
+2025-11-10,Site 10,Billing & receivables,3,2,2
+2025-11-10,Site 10,Executive,3,3,5
+2025-11-10,Site 11,Billing & receivables,3,3,4
+2025-11-10,Site 11,Executive,3,2,5
+2025-11-10,Site 12,Billing & receivables,3,2,2
+2025-11-10,Site 12,Executive,3,2,4
+2025-11-10,Site 13,Billing & receivables,3,2,7
+2025-11-10,Site 13,Executive,3,2,2
+2025-11-10,Site 14,Billing & receivables,3,2,3
+2025-11-10,Site 14,Executive,3,1,5
+2025-11-10,Site 15,Billing & receivables,3,1,1
+2025-11-10,Site 15,Executive,3,0,0
+2025-11-10,Site 16,Billing & receivables,3,3,5
+2025-11-10,Site 16,Executive,3,2,3
+2025-11-10,Site 17,Billing & receivables,3,2,4
+2025-11-10,Site 17,Executive,3,0,0
+2025-11-10,Site 18,Billing & receivables,3,2,2
+2025-11-10,Site 18,Executive,3,2,3
+2025-11-10,Site 19,Billing & receivables,3,3,8
+2025-11-10,Site 19,Executive,3,2,4
+2025-11-17,Site 01,Billing & receivables,3,2,4
+2025-11-17,Site 01,Executive,3,2,4
+2025-11-17,Site 02,Billing & receivables,3,2,2
+2025-11-17,Site 02,Executive,3,1,1
+2025-11-17,Site 03,Billing & receivables,3,1,2
+2025-11-17,Site 03,Executive,3,3,3
+2025-11-17,Site 04,Billing & receivables,3,2,6
+2025-11-17,Site 04,Executive,3,1,4
+2025-11-17,Site 05,Billing & receivables,3,2,5
+2025-11-17,Site 05,Executive,3,1,1
+2025-11-17,Site 06,Billing & receivables,3,3,3
+2025-11-17,Site 06,Executive,3,1,3
+2025-11-17,Site 07,Billing & receivables,3,2,2
+2025-11-17,Site 07,Executive,3,2,2
+2025-11-17,Site 08,Billing & receivables,3,2,2
+2025-11-17,Site 08,Executive,3,3,4
+2025-11-17,Site 09,Billing & receivables,3,2,2
+2025-11-17,Site 09,Executive,3,1,1
+2025-11-17,Site 10,Billing & receivables,3,3,4
+2025-11-17,Site 10,Executive,3,3,8
+2025-11-17,Site 11,Billing & receivables,3,1,2
+2025-11-17,Site 11,Executive,3,3,6
+2025-11-17,Site 12,Billing & receivables,3,2,5
+2025-11-17,Site 12,Executive,3,3,5
+2025-11-17,Site 13,Billing & receivables,3,3,3
+2025-11-17,Site 13,Executive,3,3,8
+2025-11-17,Site 14,Billing & receivables,3,1,2
+2025-11-17,Site 14,Executive,3,1,1
+2025-11-17,Site 15,Billing & receivables,3,1,1
+2025-11-17,Site 15,Executive,3,2,2
+2025-11-17,Site 16,Billing & receivables,3,2,4
+2025-11-17,Site 16,Executive,3,2,4
+2025-11-17,Site 17,Billing & receivables,3,2,2
+2025-11-17,Site 17,Executive,3,1,2
+2025-11-17,Site 18,Billing & receivables,3,1,2
+2025-11-17,Site 18,Executive,3,3,4
+2025-11-17,Site 19,Billing & receivables,3,1,1
+2025-11-17,Site 19,Executive,3,3,7
+2025-11-24,Site 01,Billing & receivables,3,1,4
+2025-11-24,Site 01,Executive,3,2,2
+2025-11-24,Site 02,Billing & receivables,3,3,3
+2025-11-24,Site 02,Executive,3,2,5
+2025-11-24,Site 03,Billing & receivables,3,2,3
+2025-11-24,Site 03,Executive,3,3,3
+2025-11-24,Site 04,Billing & receivables,3,2,2
+2025-11-24,Site 04,Executive,3,2,3
+2025-11-24,Site 05,Billing & receivables,3,2,2
+2025-11-24,Site 05,Executive,3,2,2
+2025-11-24,Site 06,Billing & receivables,3,3,4
+2025-11-24,Site 06,Executive,3,3,5
+2025-11-24,Site 07,Billing & receivables,3,3,4
+2025-11-24,Site 07,Executive,3,3,7
+2025-11-24,Site 08,Billing & receivables,3,1,2
+2025-11-24,Site 08,Executive,3,2,2
+2025-11-24,Site 09,Billing & receivables,3,1,1
+2025-11-24,Site 09,Executive,3,2,2
+2025-11-24,Site 10,Billing & receivables,3,1,2
+2025-11-24,Site 10,Executive,3,3,6
+2025-11-24,Site 11,Billing & receivables,3,2,3
+2025-11-24,Site 11,Executive,3,3,5
+2025-11-24,Site 12,Billing & receivables,3,1,1
+2025-11-24,Site 12,Executive,3,1,2
+2025-11-24,Site 13,Billing & receivables,3,1,3
+2025-11-24,Site 13,Executive,3,3,7
+2025-11-24,Site 14,Billing & receivables,3,0,0
+2025-11-24,Site 14,Executive,3,2,2
+2025-11-24,Site 15,Billing & receivables,3,1,2
+2025-11-24,Site 15,Executive,3,1,1
+2025-11-24,Site 16,Billing & receivables,3,3,5
+2025-11-24,Site 16,Executive,3,2,3
+2025-11-24,Site 17,Billing & receivables,3,2,3
+2025-11-24,Site 17,Executive,3,3,5
+2025-11-24,Site 18,Billing & receivables,3,3,4
+2025-11-24,Site 18,Executive,3,1,1
+2025-11-24,Site 19,Billing & receivables,3,3,5
+2025-11-24,Site 19,Executive,3,1,2
+2025-12-01,Site 01,Billing & receivables,3,3,6
+2025-12-01,Site 01,Executive,3,1,1
+2025-12-01,Site 02,Billing & receivables,3,3,6
+2025-12-01,Site 02,Executive,3,2,4
+2025-12-01,Site 03,Billing & receivables,3,2,5
+2025-12-01,Site 03,Executive,3,3,5
+2025-12-01,Site 04,Billing & receivables,3,3,4
+2025-12-01,Site 04,Executive,3,3,5
+2025-12-01,Site 05,Billing & receivables,3,3,6
+2025-12-01,Site 05,Executive,3,3,5
+2025-12-01,Site 06,Billing & receivables,3,2,7
+2025-12-01,Site 06,Executive,3,2,4
+2025-12-01,Site 07,Billing & receivables,3,2,3
+2025-12-01,Site 07,Executive,3,1,2
+2025-12-01,Site 08,Billing & receivables,3,2,4
+2025-12-01,Site 08,Executive,3,2,2
+2025-12-01,Site 09,Billing & receivables,3,3,5
+2025-12-01,Site 09,Executive,3,2,2
+2025-12-01,Site 10,Billing & receivables,3,2,5
+2025-12-01,Site 10,Executive,3,2,3
+2025-12-01,Site 11,Billing & receivables,3,1,1
+2025-12-01,Site 11,Executive,3,1,2
+2025-12-01,Site 12,Billing & receivables,3,3,5
+2025-12-01,Site 12,Executive,3,1,2
+2025-12-01,Site 13,Billing & receivables,3,1,1
+2025-12-01,Site 13,Executive,3,2,2
+2025-12-01,Site 14,Billing & receivables,3,2,4
+2025-12-01,Site 14,Executive,3,3,4
+2025-12-01,Site 15,Billing & receivables,3,1,1
+2025-12-01,Site 15,Executive,3,2,4
+2025-12-01,Site 16,Billing & receivables,3,2,2
+2025-12-01,Site 16,Executive,3,2,3
+2025-12-01,Site 17,Billing & receivables,3,3,4
+2025-12-01,Site 17,Executive,3,2,2
+2025-12-01,Site 18,Billing & receivables,3,1,1
+2025-12-01,Site 18,Executive,3,3,5
+2025-12-01,Site 19,Billing & receivables,3,2,2
+2025-12-01,Site 19,Executive,3,2,5
+2025-12-08,Site 01,Billing & receivables,3,2,5
+2025-12-08,Site 01,Executive,3,3,6
+2025-12-08,Site 02,Billing & receivables,3,3,7
+2025-12-08,Site 02,Executive,3,1,1
+2025-12-08,Site 03,Billing & receivables,3,2,3
+2025-12-08,Site 03,Executive,3,2,2
+2025-12-08,Site 04,Billing & receivables,3,3,4
+2025-12-08,Site 04,Executive,3,2,2
+2025-12-08,Site 05,Billing & receivables,3,2,5
+2025-12-08,Site 05,Executive,3,3,5
+2025-12-08,Site 06,Billing & receivables,3,1,1
+2025-12-08,Site 06,Executive,3,3,4
+2025-12-08,Site 07,Billing & receivables,3,2,2
+2025-12-08,Site 07,Executive,3,3,4
+2025-12-08,Site 08,Billing & receivables,3,3,6
+2025-12-08,Site 08,Executive,3,1,1
+2025-12-08,Site 09,Billing & receivables,3,1,3
+2025-12-08,Site 09,Executive,3,2,6
+2025-12-08,Site 10,Billing & receivables,3,2,3
+2025-12-08,Site 10,Executive,3,1,1
+2025-12-08,Site 11,Billing & receivables,3,2,4
+2025-12-08,Site 11,Executive,3,3,8
+2025-12-08,Site 12,Billing & receivables,3,1,1
+2025-12-08,Site 12,Executive,3,3,4
+2025-12-08,Site 13,Billing & receivables,3,2,3
+2025-12-08,Site 13,Executive,3,3,5
+2025-12-08,Site 14,Billing & receivables,3,1,2
+2025-12-08,Site 14,Executive,3,2,5
+2025-12-08,Site 15,Billing & receivables,3,2,2
+2025-12-08,Site 15,Executive,3,2,2
+2025-12-08,Site 16,Billing & receivables,3,2,3
+2025-12-08,Site 16,Executive,3,1,2
+2025-12-08,Site 17,Billing & receivables,3,3,3
+2025-12-08,Site 17,Executive,3,2,3
+2025-12-08,Site 18,Billing & receivables,3,1,1
+2025-12-08,Site 18,Executive,3,1,1
+2025-12-08,Site 19,Billing & receivables,3,1,2
+2025-12-08,Site 19,Executive,3,2,3
+2025-12-15,Site 01,Billing & receivables,3,2,2
+2025-12-15,Site 01,Executive,3,1,1
+2025-12-15,Site 02,Billing & receivables,3,2,4
+2025-12-15,Site 02,Executive,3,3,9
+2025-12-15,Site 03,Billing & receivables,3,3,4
+2025-12-15,Site 03,Executive,3,1,1
+2025-12-15,Site 04,Billing & receivables,3,2,5
+2025-12-15,Site 04,Executive,3,2,2
+2025-12-15,Site 05,Billing & receivables,3,3,7
+2025-12-15,Site 05,Executive,3,3,6
+2025-12-15,Site 06,Billing & receivables,3,1,1
+2025-12-15,Site 06,Executive,3,2,3
+2025-12-15,Site 07,Billing & receivables,3,1,1
+2025-12-15,Site 07,Executive,3,2,3
+2025-12-15,Site 08,Billing & receivables,3,1,2
+2025-12-15,Site 08,Executive,3,2,3
+2025-12-15,Site 09,Billing & receivables,3,3,5
+2025-12-15,Site 09,Executive,3,3,8
+2025-12-15,Site 10,Billing & receivables,3,1,1
+2025-12-15,Site 10,Executive,3,2,7
+2025-12-15,Site 11,Billing & receivables,3,1,1
+2025-12-15,Site 11,Executive,3,1,1
+2025-12-15,Site 12,Billing & receivables,3,1,2
+2025-12-15,Site 12,Executive,3,2,4
+2025-12-15,Site 13,Billing & receivables,3,2,2
+2025-12-15,Site 13,Executive,3,2,3
+2025-12-15,Site 14,Billing & receivables,3,2,2
+2025-12-15,Site 14,Executive,3,1,3
+2025-12-15,Site 15,Billing & receivables,3,3,8
+2025-12-15,Site 15,Executive,3,2,4
+2025-12-15,Site 16,Billing & receivables,3,1,2
+2025-12-15,Site 16,Executive,3,0,0
+2025-12-15,Site 17,Billing & receivables,3,3,7
+2025-12-15,Site 17,Executive,3,1,2
+2025-12-15,Site 18,Billing & receivables,3,2,3
+2025-12-15,Site 18,Executive,3,1,2
+2025-12-15,Site 19,Billing & receivables,3,3,3
+2025-12-15,Site 19,Executive,3,1,3
+2025-12-22,Site 01,Billing & receivables,3,3,5
+2025-12-22,Site 01,Executive,3,1,3
+2025-12-22,Site 02,Billing & receivables,3,3,7
+2025-12-22,Site 02,Executive,3,3,6
+2025-12-22,Site 03,Billing & receivables,3,2,2
+2025-12-22,Site 03,Executive,3,2,4
+2025-12-22,Site 04,Billing & receivables,3,1,3
+2025-12-22,Site 04,Executive,3,3,3
+2025-12-22,Site 05,Billing & receivables,3,2,5
+2025-12-22,Site 05,Executive,3,2,3
+2025-12-22,Site 06,Billing & receivables,3,3,5
+2025-12-22,Site 06,Executive,3,3,4
+2025-12-22,Site 07,Billing & receivables,3,2,2
+2025-12-22,Site 07,Executive,3,1,1
+2025-12-22,Site 08,Billing & receivables,3,3,8
+2025-12-22,Site 08,Executive,3,2,3
+2025-12-22,Site 09,Billing & receivables,3,2,4
+2025-12-22,Site 09,Executive,3,3,3
+2025-12-22,Site 10,Billing & receivables,3,1,1
+2025-12-22,Site 10,Executive,3,3,5
+2025-12-22,Site 11,Billing & receivables,3,2,3
+2025-12-22,Site 11,Executive,3,2,2
+2025-12-22,Site 12,Billing & receivables,3,2,6
+2025-12-22,Site 12,Executive,3,1,3
+2025-12-22,Site 13,Billing & receivables,3,3,7
+2025-12-22,Site 13,Executive,3,3,6
+2025-12-22,Site 14,Billing & receivables,3,2,2
+2025-12-22,Site 14,Executive,3,3,4
+2025-12-22,Site 15,Billing & receivables,3,3,4
+2025-12-22,Site 15,Executive,3,1,1
+2025-12-22,Site 16,Billing & receivables,3,1,5
+2025-12-22,Site 16,Executive,3,3,5
+2025-12-22,Site 17,Billing & receivables,3,3,6
+2025-12-22,Site 17,Executive,3,2,3
+2025-12-22,Site 18,Billing & receivables,3,2,3
+2025-12-22,Site 18,Executive,3,3,4
+2025-12-22,Site 19,Billing & receivables,3,2,2
+2025-12-22,Site 19,Executive,3,2,5
+2025-12-29,Site 01,Billing & receivables,3,3,7
+2025-12-29,Site 01,Executive,3,2,2
+2025-12-29,Site 02,Billing & receivables,3,2,5
+2025-12-29,Site 02,Executive,3,2,2
+2025-12-29,Site 03,Billing & receivables,3,3,3
+2025-12-29,Site 03,Executive,3,1,2
+2025-12-29,Site 04,Billing & receivables,3,3,5
+2025-12-29,Site 04,Executive,3,2,2
+2025-12-29,Site 05,Billing & receivables,3,3,5
+2025-12-29,Site 05,Executive,3,3,6
+2025-12-29,Site 06,Billing & receivables,3,2,2
+2025-12-29,Site 06,Executive,3,3,6
+2025-12-29,Site 07,Billing & receivables,3,1,1
+2025-12-29,Site 07,Executive,3,0,0
+2025-12-29,Site 08,Billing & receivables,3,1,1
+2025-12-29,Site 08,Executive,3,3,3
+2025-12-29,Site 09,Billing & receivables,3,1,2
+2025-12-29,Site 09,Executive,3,2,2
+2025-12-29,Site 10,Billing & receivables,3,3,4
+2025-12-29,Site 10,Executive,3,3,4
+2025-12-29,Site 11,Billing & receivables,3,3,6
+2025-12-29,Site 11,Executive,3,3,4
+2025-12-29,Site 12,Billing & receivables,3,3,8
+2025-12-29,Site 12,Executive,3,0,0
+2025-12-29,Site 13,Billing & receivables,3,2,6
+2025-12-29,Site 13,Executive,3,2,3
+2025-12-29,Site 14,Billing & receivables,3,0,0
+2025-12-29,Site 14,Executive,3,2,3
+2025-12-29,Site 15,Billing & receivables,3,1,1
+2025-12-29,Site 15,Executive,3,2,2
+2025-12-29,Site 16,Billing & receivables,3,3,5
+2025-12-29,Site 16,Executive,3,2,5
+2025-12-29,Site 17,Billing & receivables,3,3,3
+2025-12-29,Site 17,Executive,3,1,1
+2025-12-29,Site 18,Billing & receivables,3,3,4
+2025-12-29,Site 18,Executive,3,1,4
+2025-12-29,Site 19,Billing & receivables,3,3,5
+2025-12-29,Site 19,Executive,3,2,4
+2026-01-05,Site 01,Billing & receivables,3,2,2
+2026-01-05,Site 01,Deadlines & workload,3,1,1
+2026-01-05,Site 01,Executive,3,1,1
+2026-01-05,Site 02,Billing & receivables,3,2,3
+2026-01-05,Site 02,Deadlines & workload,3,1,1
+2026-01-05,Site 02,Executive,3,3,3
+2026-01-05,Site 03,Billing & receivables,3,2,6
+2026-01-05,Site 03,Deadlines & workload,3,2,2
+2026-01-05,Site 03,Executive,3,2,2
+2026-01-05,Site 04,Billing & receivables,3,3,3
+2026-01-05,Site 04,Deadlines & workload,3,2,3
+2026-01-05,Site 04,Executive,3,2,7
+2026-01-05,Site 05,Billing & receivables,3,3,5
+2026-01-05,Site 05,Deadlines & workload,3,1,2
+2026-01-05,Site 05,Executive,3,2,3
+2026-01-05,Site 06,Billing & receivables,3,2,5
+2026-01-05,Site 06,Deadlines & workload,3,3,8
+2026-01-05,Site 06,Executive,3,2,5
+2026-01-05,Site 07,Billing & receivables,3,1,1
+2026-01-05,Site 07,Deadlines & workload,3,2,4
+2026-01-05,Site 07,Executive,3,2,2
+2026-01-05,Site 08,Billing & receivables,3,1,2
+2026-01-05,Site 08,Deadlines & workload,3,0,0
+2026-01-05,Site 08,Executive,3,3,3
+2026-01-05,Site 09,Billing & receivables,3,1,1
+2026-01-05,Site 09,Deadlines & workload,3,0,0
+2026-01-05,Site 09,Executive,3,2,3
+2026-01-05,Site 10,Billing & receivables,3,3,5
+2026-01-05,Site 10,Deadlines & workload,3,3,5
+2026-01-05,Site 10,Executive,3,2,2
+2026-01-05,Site 11,Billing & receivables,3,2,4
+2026-01-05,Site 11,Deadlines & workload,3,1,1
+2026-01-05,Site 11,Executive,3,1,1
+2026-01-05,Site 12,Billing & receivables,3,3,4
+2026-01-05,Site 12,Deadlines & workload,3,3,5
+2026-01-05,Site 12,Executive,3,3,8
+2026-01-05,Site 13,Billing & receivables,3,3,3
+2026-01-05,Site 13,Deadlines & workload,3,1,3
+2026-01-05,Site 13,Executive,3,2,5
+2026-01-05,Site 14,Billing & receivables,3,1,2
+2026-01-05,Site 14,Deadlines & workload,3,1,4
+2026-01-05,Site 14,Executive,3,3,8
+2026-01-05,Site 15,Billing & receivables,3,2,3
+2026-01-05,Site 15,Deadlines & workload,3,3,4
+2026-01-05,Site 15,Executive,3,2,2
+2026-01-05,Site 16,Billing & receivables,3,2,3
+2026-01-05,Site 16,Deadlines & workload,3,2,4
+2026-01-05,Site 16,Executive,3,2,4
+2026-01-05,Site 17,Billing & receivables,3,1,3
+2026-01-05,Site 17,Deadlines & workload,3,2,5
+2026-01-05,Site 17,Executive,3,2,2
+2026-01-05,Site 18,Billing & receivables,3,2,2
+2026-01-05,Site 18,Deadlines & workload,3,3,3
+2026-01-05,Site 18,Executive,3,2,2
+2026-01-05,Site 19,Billing & receivables,3,1,2
+2026-01-05,Site 19,Deadlines & workload,3,1,2
+2026-01-05,Site 19,Executive,3,3,4
+2026-01-12,Site 01,Billing & receivables,3,3,4
+2026-01-12,Site 01,Deadlines & workload,3,3,9
+2026-01-12,Site 01,Executive,3,2,4
+2026-01-12,Site 02,Billing & receivables,3,3,3
+2026-01-12,Site 02,Deadlines & workload,3,2,4
+2026-01-12,Site 02,Executive,3,2,4
+2026-01-12,Site 03,Billing & receivables,3,3,5
+2026-01-12,Site 03,Deadlines & workload,3,1,2
+2026-01-12,Site 03,Executive,3,1,2
+2026-01-12,Site 04,Billing & receivables,3,2,2
+2026-01-12,Site 04,Deadlines & workload,3,2,3
+2026-01-12,Site 04,Executive,3,3,7
+2026-01-12,Site 05,Billing & receivables,3,3,4
+2026-01-12,Site 05,Deadlines & workload,3,3,7
+2026-01-12,Site 05,Executive,3,2,3
+2026-01-12,Site 06,Billing & receivables,3,2,2
+2026-01-12,Site 06,Deadlines & workload,3,3,11
+2026-01-12,Site 06,Executive,3,2,2
+2026-01-12,Site 07,Billing & receivables,3,2,3
+2026-01-12,Site 07,Deadlines & workload,3,1,3
+2026-01-12,Site 07,Executive,3,2,4
+2026-01-12,Site 08,Billing & receivables,3,1,1
+2026-01-12,Site 08,Deadlines & workload,3,3,3
+2026-01-12,Site 08,Executive,3,2,3
+2026-01-12,Site 09,Billing & receivables,3,1,1
+2026-01-12,Site 09,Deadlines & workload,3,0,0
+2026-01-12,Site 09,Executive,3,0,0
+2026-01-12,Site 10,Billing & receivables,3,1,1
+2026-01-12,Site 10,Deadlines & workload,3,2,3
+2026-01-12,Site 10,Executive,3,1,2
+2026-01-12,Site 11,Billing & receivables,3,2,3
+2026-01-12,Site 11,Deadlines & workload,3,3,6
+2026-01-12,Site 11,Executive,3,2,3
+2026-01-12,Site 12,Billing & receivables,3,2,5
+2026-01-12,Site 12,Deadlines & workload,3,3,5
+2026-01-12,Site 12,Executive,3,3,4
+2026-01-12,Site 13,Billing & receivables,3,2,3
+2026-01-12,Site 13,Deadlines & workload,3,2,5
+2026-01-12,Site 13,Executive,3,3,9
+2026-01-12,Site 14,Billing & receivables,3,1,1
+2026-01-12,Site 14,Deadlines & workload,3,1,4
+2026-01-12,Site 14,Executive,3,3,6
+2026-01-12,Site 15,Billing & receivables,3,2,4
+2026-01-12,Site 15,Deadlines & workload,3,3,6
+2026-01-12,Site 15,Executive,3,1,1
+2026-01-12,Site 16,Billing & receivables,3,2,6
+2026-01-12,Site 16,Deadlines & workload,3,3,5
+2026-01-12,Site 16,Executive,3,2,5
+2026-01-12,Site 17,Billing & receivables,3,3,4
+2026-01-12,Site 17,Deadlines & workload,3,2,3
+2026-01-12,Site 17,Executive,3,2,2
+2026-01-12,Site 18,Billing & receivables,3,2,3
+2026-01-12,Site 18,Deadlines & workload,3,2,2
+2026-01-12,Site 18,Executive,3,0,0
+2026-01-12,Site 19,Billing & receivables,3,1,1
+2026-01-12,Site 19,Deadlines & workload,3,2,3
+2026-01-12,Site 19,Executive,3,2,2
+2026-01-19,Site 01,Billing & receivables,3,2,3
+2026-01-19,Site 01,Deadlines & workload,3,1,1
+2026-01-19,Site 01,Executive,3,2,3
+2026-01-19,Site 02,Billing & receivables,3,2,3
+2026-01-19,Site 02,Deadlines & workload,3,3,7
+2026-01-19,Site 02,Executive,3,3,7
+2026-01-19,Site 03,Billing & receivables,3,3,5
+2026-01-19,Site 03,Deadlines & workload,3,2,2
+2026-01-19,Site 03,Executive,3,1,1
+2026-01-19,Site 04,Billing & receivables,3,3,5
+2026-01-19,Site 04,Deadlines & workload,3,1,2
+2026-01-19,Site 04,Executive,3,3,6
+2026-01-19,Site 05,Billing & receivables,3,1,1
+2026-01-19,Site 05,Deadlines & workload,3,3,5
+2026-01-19,Site 05,Executive,3,3,3
+2026-01-19,Site 06,Billing & receivables,3,0,0
+2026-01-19,Site 06,Deadlines & workload,3,2,2
+2026-01-19,Site 06,Executive,3,1,3
+2026-01-19,Site 07,Billing & receivables,3,2,2
+2026-01-19,Site 07,Deadlines & workload,3,2,3
+2026-01-19,Site 07,Executive,3,3,5
+2026-01-19,Site 08,Billing & receivables,3,1,2
+2026-01-19,Site 08,Deadlines & workload,3,2,4
+2026-01-19,Site 08,Executive,3,2,2
+2026-01-19,Site 09,Billing & receivables,3,1,2
+2026-01-19,Site 09,Deadlines & workload,3,3,4
+2026-01-19,Site 09,Executive,3,1,1
+2026-01-19,Site 10,Billing & receivables,3,3,6
+2026-01-19,Site 10,Deadlines & workload,3,1,2
+2026-01-19,Site 10,Executive,3,2,4
+2026-01-19,Site 11,Billing & receivables,3,1,1
+2026-01-19,Site 11,Deadlines & workload,3,2,2
+2026-01-19,Site 11,Executive,3,2,2
+2026-01-19,Site 12,Billing & receivables,3,3,5
+2026-01-19,Site 12,Deadlines & workload,3,2,6
+2026-01-19,Site 12,Executive,3,3,4
+2026-01-19,Site 13,Billing & receivables,3,3,4
+2026-01-19,Site 13,Deadlines & workload,3,3,6
+2026-01-19,Site 13,Executive,3,1,2
+2026-01-19,Site 14,Billing & receivables,3,2,5
+2026-01-19,Site 14,Deadlines & workload,3,2,3
+2026-01-19,Site 14,Executive,3,1,2
+2026-01-19,Site 15,Billing & receivables,3,1,1
+2026-01-19,Site 15,Deadlines & workload,3,1,1
+2026-01-19,Site 15,Executive,3,2,8
+2026-01-19,Site 16,Billing & receivables,3,3,6
+2026-01-19,Site 16,Deadlines & workload,3,1,2
+2026-01-19,Site 16,Executive,3,2,4
+2026-01-19,Site 17,Billing & receivables,3,1,1
+2026-01-19,Site 17,Deadlines & workload,3,2,5
+2026-01-19,Site 17,Executive,3,2,3
+2026-01-19,Site 18,Billing & receivables,3,0,0
+2026-01-19,Site 18,Deadlines & workload,3,2,2
+2026-01-19,Site 18,Executive,3,1,1
+2026-01-19,Site 19,Billing & receivables,3,2,4
+2026-01-19,Site 19,Deadlines & workload,3,1,2
+2026-01-19,Site 19,Executive,3,3,4
+2026-01-26,Site 01,Billing & receivables,3,2,2
+2026-01-26,Site 01,Deadlines & workload,3,3,5
+2026-01-26,Site 01,Executive,3,2,2
+2026-01-26,Site 02,Billing & receivables,3,2,6
+2026-01-26,Site 02,Deadlines & workload,3,0,0
+2026-01-26,Site 02,Executive,3,2,4
+2026-01-26,Site 03,Billing & receivables,3,2,4
+2026-01-26,Site 03,Deadlines & workload,3,1,1
+2026-01-26,Site 03,Executive,3,3,7
+2026-01-26,Site 04,Billing & receivables,3,2,3
+2026-01-26,Site 04,Deadlines & workload,3,2,3
+2026-01-26,Site 04,Executive,3,1,1
+2026-01-26,Site 05,Billing & receivables,3,2,2
+2026-01-26,Site 05,Deadlines & workload,3,1,1
+2026-01-26,Site 05,Executive,3,2,3
+2026-01-26,Site 06,Billing & receivables,3,3,5
+2026-01-26,Site 06,Deadlines & workload,3,1,3
+2026-01-26,Site 06,Executive,3,2,4
+2026-01-26,Site 07,Billing & receivables,3,1,1
+2026-01-26,Site 07,Deadlines & workload,3,1,3
+2026-01-26,Site 07,Executive,3,2,4
+2026-01-26,Site 08,Billing & receivables,3,2,3
+2026-01-26,Site 08,Deadlines & workload,3,1,1
+2026-01-26,Site 08,Executive,3,1,1
+2026-01-26,Site 09,Billing & receivables,3,2,2
+2026-01-26,Site 09,Deadlines & workload,3,3,4
+2026-01-26,Site 09,Executive,3,2,3
+2026-01-26,Site 10,Billing & receivables,3,0,0
+2026-01-26,Site 10,Deadlines & workload,3,1,1
+2026-01-26,Site 10,Executive,3,2,3
+2026-01-26,Site 11,Billing & receivables,3,3,3
+2026-01-26,Site 11,Deadlines & workload,3,2,3
+2026-01-26,Site 11,Executive,3,1,3
+2026-01-26,Site 12,Billing & receivables,3,2,4
+2026-01-26,Site 12,Deadlines & workload,3,3,5
+2026-01-26,Site 12,Executive,3,2,3
+2026-01-26,Site 13,Billing & receivables,3,2,3
+2026-01-26,Site 13,Deadlines & workload,3,2,3
+2026-01-26,Site 13,Executive,3,2,5
+2026-01-26,Site 14,Billing & receivables,3,2,3
+2026-01-26,Site 14,Deadlines & workload,3,2,3
+2026-01-26,Site 14,Executive,3,1,1
+2026-01-26,Site 15,Billing & receivables,3,2,3
+2026-01-26,Site 15,Deadlines & workload,3,2,3
+2026-01-26,Site 15,Executive,3,3,3
+2026-01-26,Site 16,Billing & receivables,3,3,6
+2026-01-26,Site 16,Deadlines & workload,3,2,3
+2026-01-26,Site 16,Executive,3,3,6
+2026-01-26,Site 17,Billing & receivables,3,0,0
+2026-01-26,Site 17,Deadlines & workload,3,2,2
+2026-01-26,Site 17,Executive,3,3,4
+2026-01-26,Site 18,Billing & receivables,3,2,2
+2026-01-26,Site 18,Deadlines & workload,3,3,5
+2026-01-26,Site 18,Executive,3,1,2
+2026-01-26,Site 19,Billing & receivables,3,1,1
+2026-01-26,Site 19,Deadlines & workload,3,2,4
+2026-01-26,Site 19,Executive,3,3,5
+2026-02-02,Site 01,Billing & receivables,3,3,5
+2026-02-02,Site 01,Deadlines & workload,3,1,2
+2026-02-02,Site 01,Executive,3,1,1
+2026-02-02,Site 02,Billing & receivables,3,1,2
+2026-02-02,Site 02,Deadlines & workload,3,1,1
+2026-02-02,Site 02,Executive,3,2,3
+2026-02-02,Site 03,Billing & receivables,3,3,4
+2026-02-02,Site 03,Deadlines & workload,3,3,5
+2026-02-02,Site 03,Executive,3,3,4
+2026-02-02,Site 04,Billing & receivables,3,2,2
+2026-02-02,Site 04,Deadlines & workload,3,2,3
+2026-02-02,Site 04,Executive,3,2,3
+2026-02-02,Site 05,Billing & receivables,3,2,3
+2026-02-02,Site 05,Deadlines & workload,3,3,6
+2026-02-02,Site 05,Executive,3,1,1
+2026-02-02,Site 06,Billing & receivables,3,2,5
+2026-02-02,Site 06,Deadlines & workload,3,2,2
+2026-02-02,Site 06,Executive,3,2,6
+2026-02-02,Site 07,Billing & receivables,3,2,5
+2026-02-02,Site 07,Deadlines & workload,3,0,0
+2026-02-02,Site 07,Executive,3,2,4
+2026-02-02,Site 08,Billing & receivables,3,2,3
+2026-02-02,Site 08,Deadlines & workload,3,1,2
+2026-02-02,Site 08,Executive,3,1,1
+2026-02-02,Site 09,Billing & receivables,3,2,2
+2026-02-02,Site 09,Deadlines & workload,3,2,3
+2026-02-02,Site 09,Executive,3,2,3
+2026-02-02,Site 10,Billing & receivables,3,2,3
+2026-02-02,Site 10,Deadlines & workload,3,2,2
+2026-02-02,Site 10,Executive,3,2,2
+2026-02-02,Site 11,Billing & receivables,3,1,2
+2026-02-02,Site 11,Deadlines & workload,3,3,4
+2026-02-02,Site 11,Executive,3,2,4
+2026-02-02,Site 12,Billing & receivables,3,1,2
+2026-02-02,Site 12,Deadlines & workload,3,2,3
+2026-02-02,Site 12,Executive,3,1,2
+2026-02-02,Site 13,Billing & receivables,3,1,1
+2026-02-02,Site 13,Deadlines & workload,3,2,4
+2026-02-02,Site 13,Executive,3,1,1
+2026-02-02,Site 14,Billing & receivables,3,2,4
+2026-02-02,Site 14,Deadlines & workload,3,2,2
+2026-02-02,Site 14,Executive,3,1,1
+2026-02-02,Site 15,Billing & receivables,3,3,5
+2026-02-02,Site 15,Deadlines & workload,3,1,2
+2026-02-02,Site 15,Executive,3,0,0
+2026-02-02,Site 16,Billing & receivables,3,1,3
+2026-02-02,Site 16,Deadlines & workload,3,3,6
+2026-02-02,Site 16,Executive,3,1,1
+2026-02-02,Site 17,Billing & receivables,3,1,2
+2026-02-02,Site 17,Deadlines & workload,3,3,6
+2026-02-02,Site 17,Executive,3,2,3
+2026-02-02,Site 18,Billing & receivables,3,1,1
+2026-02-02,Site 18,Deadlines & workload,3,1,2
+2026-02-02,Site 18,Executive,3,1,1
+2026-02-02,Site 19,Billing & receivables,3,2,4
+2026-02-02,Site 19,Deadlines & workload,3,1,1
+2026-02-02,Site 19,Executive,3,1,1
+2026-02-09,Site 01,Billing & receivables,3,1,2
+2026-02-09,Site 01,Deadlines & workload,3,3,4
+2026-02-09,Site 01,Executive,3,3,5
+2026-02-09,Site 02,Billing & receivables,3,3,8
+2026-02-09,Site 02,Deadlines & workload,3,2,6
+2026-02-09,Site 02,Executive,3,2,4
+2026-02-09,Site 03,Billing & receivables,3,2,2
+2026-02-09,Site 03,Deadlines & workload,3,2,6
+2026-02-09,Site 03,Executive,3,3,3
+2026-02-09,Site 04,Billing & receivables,3,3,7
+2026-02-09,Site 04,Deadlines & workload,3,3,5
+2026-02-09,Site 04,Executive,3,0,0
+2026-02-09,Site 05,Billing & receivables,3,2,5
+2026-02-09,Site 05,Deadlines & workload,3,3,6
+2026-02-09,Site 05,Executive,3,3,4
+2026-02-09,Site 06,Billing & receivables,3,3,5
+2026-02-09,Site 06,Deadlines & workload,3,2,5
+2026-02-09,Site 06,Executive,3,2,5
+2026-02-09,Site 07,Billing & receivables,3,2,2
+2026-02-09,Site 07,Deadlines & workload,3,1,1
+2026-02-09,Site 07,Executive,3,1,1
+2026-02-09,Site 08,Billing & receivables,3,2,3
+2026-02-09,Site 08,Deadlines & workload,3,3,4
+2026-02-09,Site 08,Executive,3,2,3
+2026-02-09,Site 09,Billing & receivables,3,2,4
+2026-02-09,Site 09,Deadlines & workload,3,2,4
+2026-02-09,Site 09,Executive,3,2,2
+2026-02-09,Site 10,Billing & receivables,3,2,3
+2026-02-09,Site 10,Deadlines & workload,3,3,6
+2026-02-09,Site 10,Executive,3,1,1
+2026-02-09,Site 11,Billing & receivables,3,2,3
+2026-02-09,Site 11,Deadlines & workload,3,2,2
+2026-02-09,Site 11,Executive,3,2,2
+2026-02-09,Site 12,Billing & receivables,3,3,7
+2026-02-09,Site 12,Deadlines & workload,3,2,3
+2026-02-09,Site 12,Executive,3,3,4
+2026-02-09,Site 13,Billing & receivables,3,2,4
+2026-02-09,Site 13,Deadlines & workload,3,2,2
+2026-02-09,Site 13,Executive,3,3,4
+2026-02-09,Site 14,Billing & receivables,3,1,2
+2026-02-09,Site 14,Deadlines & workload,3,1,1
+2026-02-09,Site 14,Executive,3,1,2
+2026-02-09,Site 15,Billing & receivables,3,3,4
+2026-02-09,Site 15,Deadlines & workload,3,1,2
+2026-02-09,Site 15,Executive,3,3,3
+2026-02-09,Site 16,Billing & receivables,3,2,3
+2026-02-09,Site 16,Deadlines & workload,3,2,3
+2026-02-09,Site 16,Executive,3,3,3
+2026-02-09,Site 17,Billing & receivables,3,2,3
+2026-02-09,Site 17,Deadlines & workload,3,2,3
+2026-02-09,Site 17,Executive,3,3,7
+2026-02-09,Site 18,Billing & receivables,3,3,7
+2026-02-09,Site 18,Deadlines & workload,3,1,1
+2026-02-09,Site 18,Executive,3,1,2
+2026-02-09,Site 19,Billing & receivables,3,3,6
+2026-02-09,Site 19,Deadlines & workload,3,2,2
+2026-02-09,Site 19,Executive,3,2,3
+2026-02-16,Site 01,Billing & receivables,3,3,8
+2026-02-16,Site 01,Deadlines & workload,3,3,6
+2026-02-16,Site 01,Executive,3,1,2
+2026-02-16,Site 02,Billing & receivables,3,2,2
+2026-02-16,Site 02,Deadlines & workload,3,3,3
+2026-02-16,Site 02,Executive,3,2,3
+2026-02-16,Site 03,Billing & receivables,3,2,2
+2026-02-16,Site 03,Deadlines & workload,3,1,1
+2026-02-16,Site 03,Executive,3,2,3
+2026-02-16,Site 04,Billing & receivables,3,1,1
+2026-02-16,Site 04,Deadlines & workload,3,1,2
+2026-02-16,Site 04,Executive,3,3,4
+2026-02-16,Site 05,Billing & receivables,3,2,3
+2026-02-16,Site 05,Deadlines & workload,3,3,3
+2026-02-16,Site 05,Executive,3,2,2
+2026-02-16,Site 06,Billing & receivables,3,2,4
+2026-02-16,Site 06,Deadlines & workload,3,2,3
+2026-02-16,Site 06,Executive,3,3,7
+2026-02-16,Site 07,Billing & receivables,3,1,1
+2026-02-16,Site 07,Deadlines & workload,3,2,4
+2026-02-16,Site 07,Executive,3,3,3
+2026-02-16,Site 08,Billing & receivables,3,0,0
+2026-02-16,Site 08,Deadlines & workload,3,1,3
+2026-02-16,Site 08,Executive,3,2,4
+2026-02-16,Site 09,Billing & receivables,3,1,1
+2026-02-16,Site 09,Deadlines & workload,3,3,4
+2026-02-16,Site 09,Executive,3,1,1
+2026-02-16,Site 10,Billing & receivables,3,2,5
+2026-02-16,Site 10,Deadlines & workload,3,2,4
+2026-02-16,Site 10,Executive,3,1,1
+2026-02-16,Site 11,Billing & receivables,3,1,2
+2026-02-16,Site 11,Deadlines & workload,3,1,2
+2026-02-16,Site 11,Executive,3,1,2
+2026-02-16,Site 12,Billing & receivables,3,1,1
+2026-02-16,Site 12,Deadlines & workload,3,3,5
+2026-02-16,Site 12,Executive,3,2,2
+2026-02-16,Site 13,Billing & receivables,3,3,5
+2026-02-16,Site 13,Deadlines & workload,3,3,6
+2026-02-16,Site 13,Executive,3,2,2
+2026-02-16,Site 14,Billing & receivables,3,2,4
+2026-02-16,Site 14,Deadlines & workload,3,1,1
+2026-02-16,Site 14,Executive,3,2,5
+2026-02-16,Site 15,Billing & receivables,3,1,1
+2026-02-16,Site 15,Deadlines & workload,3,2,3
+2026-02-16,Site 15,Executive,3,3,6
+2026-02-16,Site 16,Billing & receivables,3,3,5
+2026-02-16,Site 16,Deadlines & workload,3,2,5
+2026-02-16,Site 16,Executive,3,2,2
+2026-02-16,Site 17,Billing & receivables,3,1,4
+2026-02-16,Site 17,Deadlines & workload,3,2,2
+2026-02-16,Site 17,Executive,3,0,0
+2026-02-16,Site 18,Billing & receivables,3,3,3
+2026-02-16,Site 18,Deadlines & workload,3,1,2
+2026-02-16,Site 18,Executive,3,3,5
+2026-02-16,Site 19,Billing & receivables,3,3,5
+2026-02-16,Site 19,Deadlines & workload,3,3,3
+2026-02-16,Site 19,Executive,3,1,1
+2026-02-23,Site 01,Billing & receivables,3,3,4
+2026-02-23,Site 01,Deadlines & workload,3,1,3
+2026-02-23,Site 01,Executive,3,3,4
+2026-02-23,Site 02,Billing & receivables,3,2,3
+2026-02-23,Site 02,Deadlines & workload,3,2,2
+2026-02-23,Site 02,Executive,3,2,4
+2026-02-23,Site 03,Billing & receivables,3,3,3
+2026-02-23,Site 03,Deadlines & workload,3,3,5
+2026-02-23,Site 03,Executive,3,2,2
+2026-02-23,Site 04,Billing & receivables,3,2,6
+2026-02-23,Site 04,Deadlines & workload,3,3,5
+2026-02-23,Site 04,Executive,3,3,5
+2026-02-23,Site 05,Billing & receivables,3,3,6
+2026-02-23,Site 05,Deadlines & workload,3,2,3
+2026-02-23,Site 05,Executive,3,2,4
+2026-02-23,Site 06,Billing & receivables,3,2,2
+2026-02-23,Site 06,Deadlines & workload,3,1,3
+2026-02-23,Site 06,Executive,3,3,6
+2026-02-23,Site 07,Billing & receivables,3,2,3
+2026-02-23,Site 07,Deadlines & workload,3,1,1
+2026-02-23,Site 07,Executive,3,1,1
+2026-02-23,Site 08,Billing & receivables,3,2,5
+2026-02-23,Site 08,Deadlines & workload,3,1,2
+2026-02-23,Site 08,Executive,3,0,0
+2026-02-23,Site 09,Billing & receivables,3,2,3
+2026-02-23,Site 09,Deadlines & workload,3,2,4
+2026-02-23,Site 09,Executive,3,1,1
+2026-02-23,Site 10,Billing & receivables,3,2,3
+2026-02-23,Site 10,Deadlines & workload,3,3,4
+2026-02-23,Site 10,Executive,3,1,2
+2026-02-23,Site 11,Billing & receivables,3,2,4
+2026-02-23,Site 11,Deadlines & workload,3,1,1
+2026-02-23,Site 11,Executive,3,2,3
+2026-02-23,Site 12,Billing & receivables,3,2,3
+2026-02-23,Site 12,Deadlines & workload,3,2,3
+2026-02-23,Site 12,Executive,3,1,1
+2026-02-23,Site 13,Billing & receivables,3,2,4
+2026-02-23,Site 13,Deadlines & workload,3,2,5
+2026-02-23,Site 13,Executive,3,3,5
+2026-02-23,Site 14,Billing & receivables,3,1,2
+2026-02-23,Site 14,Deadlines & workload,3,2,4
+2026-02-23,Site 14,Executive,3,1,1
+2026-02-23,Site 15,Billing & receivables,3,2,3
+2026-02-23,Site 15,Deadlines & workload,3,1,2
+2026-02-23,Site 15,Executive,3,2,4
+2026-02-23,Site 16,Billing & receivables,3,2,4
+2026-02-23,Site 16,Deadlines & workload,3,2,3
+2026-02-23,Site 16,Executive,3,2,7
+2026-02-23,Site 17,Billing & receivables,3,2,3
+2026-02-23,Site 17,Deadlines & workload,3,3,4
+2026-02-23,Site 17,Executive,3,3,5
+2026-02-23,Site 18,Billing & receivables,3,2,3
+2026-02-23,Site 18,Deadlines & workload,3,2,2
+2026-02-23,Site 18,Executive,3,3,6
+2026-02-23,Site 19,Billing & receivables,3,0,0
+2026-02-23,Site 19,Deadlines & workload,3,2,2
+2026-02-23,Site 19,Executive,3,2,2
+2026-03-02,Site 01,Billing & receivables,3,2,5
+2026-03-02,Site 01,Deadlines & workload,3,1,1
+2026-03-02,Site 01,Executive,3,2,5
+2026-03-02,Site 01,Site performance,3,2,2
+2026-03-02,Site 02,Billing & receivables,3,1,4
+2026-03-02,Site 02,Deadlines & workload,3,1,1
+2026-03-02,Site 02,Executive,3,1,3
+2026-03-02,Site 02,Site performance,3,2,6
+2026-03-02,Site 03,Billing & receivables,3,3,4
+2026-03-02,Site 03,Deadlines & workload,3,2,3
+2026-03-02,Site 03,Executive,3,3,7
+2026-03-02,Site 03,Site performance,3,2,2
+2026-03-02,Site 04,Billing & receivables,3,0,0
+2026-03-02,Site 04,Deadlines & workload,3,2,4
+2026-03-02,Site 04,Executive,3,3,7
+2026-03-02,Site 04,Site performance,3,3,5
+2026-03-02,Site 05,Billing & receivables,3,3,4
+2026-03-02,Site 05,Deadlines & workload,3,3,3
+2026-03-02,Site 05,Executive,3,3,4
+2026-03-02,Site 05,Site performance,3,2,3
+2026-03-02,Site 06,Billing & receivables,3,1,1
+2026-03-02,Site 06,Deadlines & workload,3,1,1
+2026-03-02,Site 06,Executive,3,2,4
+2026-03-02,Site 06,Site performance,3,3,5
+2026-03-02,Site 07,Billing & receivables,3,2,2
+2026-03-02,Site 07,Deadlines & workload,3,3,4
+2026-03-02,Site 07,Executive,3,3,5
+2026-03-02,Site 07,Site performance,3,1,1
+2026-03-02,Site 08,Billing & receivables,3,1,2
+2026-03-02,Site 08,Deadlines & workload,3,2,3
+2026-03-02,Site 08,Executive,3,2,2
+2026-03-02,Site 08,Site performance,3,2,2
+2026-03-02,Site 09,Billing & receivables,3,2,5
+2026-03-02,Site 09,Deadlines & workload,3,3,9
+2026-03-02,Site 09,Executive,3,2,2
+2026-03-02,Site 09,Site performance,3,2,3
+2026-03-02,Site 10,Billing & receivables,3,2,2
+2026-03-02,Site 10,Deadlines & workload,3,2,3
+2026-03-02,Site 10,Executive,3,2,6
+2026-03-02,Site 10,Site performance,3,3,8
+2026-03-02,Site 11,Billing & receivables,3,3,4
+2026-03-02,Site 11,Deadlines & workload,3,1,1
+2026-03-02,Site 11,Executive,3,3,4
+2026-03-02,Site 11,Site performance,3,2,3
+2026-03-02,Site 12,Billing & receivables,3,3,4
+2026-03-02,Site 12,Deadlines & workload,3,1,4
+2026-03-02,Site 12,Executive,3,3,5
+2026-03-02,Site 12,Site performance,3,1,1
+2026-03-02,Site 13,Billing & receivables,3,3,5
+2026-03-02,Site 13,Deadlines & workload,3,1,1
+2026-03-02,Site 13,Executive,3,2,3
+2026-03-02,Site 13,Site performance,3,1,1
+2026-03-02,Site 14,Billing & receivables,3,2,2
+2026-03-02,Site 14,Deadlines & workload,3,2,3
+2026-03-02,Site 14,Executive,3,1,2
+2026-03-02,Site 14,Site performance,3,2,2
+2026-03-02,Site 15,Billing & receivables,3,2,3
+2026-03-02,Site 15,Deadlines & workload,3,2,5
+2026-03-02,Site 15,Executive,3,2,3
+2026-03-02,Site 15,Site performance,3,1,2
+2026-03-02,Site 16,Billing & receivables,3,3,6
+2026-03-02,Site 16,Deadlines & workload,3,2,4
+2026-03-02,Site 16,Executive,3,2,4
+2026-03-02,Site 16,Site performance,3,2,4
+2026-03-02,Site 17,Billing & receivables,3,0,0
+2026-03-02,Site 17,Deadlines & workload,3,2,2
+2026-03-02,Site 17,Executive,3,3,4
+2026-03-02,Site 17,Site performance,3,2,4
+2026-03-02,Site 18,Billing & receivables,3,2,7
+2026-03-02,Site 18,Deadlines & workload,3,1,1
+2026-03-02,Site 18,Executive,3,2,3
+2026-03-02,Site 18,Site performance,3,1,3
+2026-03-02,Site 19,Billing & receivables,3,3,4
+2026-03-02,Site 19,Deadlines & workload,3,1,2
+2026-03-02,Site 19,Executive,3,1,2
+2026-03-02,Site 19,Site performance,3,2,6
+2026-03-09,Site 01,Billing & receivables,3,3,8
+2026-03-09,Site 01,Deadlines & workload,3,3,5
+2026-03-09,Site 01,Executive,3,2,4
+2026-03-09,Site 01,Site performance,3,1,2
+2026-03-09,Site 02,Billing & receivables,3,2,2
+2026-03-09,Site 02,Deadlines & workload,3,2,2
+2026-03-09,Site 02,Executive,3,2,3
+2026-03-09,Site 02,Site performance,3,1,1
+2026-03-09,Site 03,Billing & receivables,3,2,3
+2026-03-09,Site 03,Deadlines & workload,3,3,3
+2026-03-09,Site 03,Executive,3,2,4
+2026-03-09,Site 03,Site performance,3,2,4
+2026-03-09,Site 04,Billing & receivables,3,2,2
+2026-03-09,Site 04,Deadlines & workload,3,2,3
+2026-03-09,Site 04,Executive,3,2,6
+2026-03-09,Site 04,Site performance,3,2,3
+2026-03-09,Site 05,Billing & receivables,3,3,4
+2026-03-09,Site 05,Deadlines & workload,3,1,1
+2026-03-09,Site 05,Executive,3,2,4
+2026-03-09,Site 05,Site performance,3,2,2
+2026-03-09,Site 06,Billing & receivables,3,3,6
+2026-03-09,Site 06,Deadlines & workload,3,2,4
+2026-03-09,Site 06,Executive,3,1,2
+2026-03-09,Site 06,Site performance,3,3,4
+2026-03-09,Site 07,Billing & receivables,3,0,0
+2026-03-09,Site 07,Deadlines & workload,3,1,4
+2026-03-09,Site 07,Executive,3,1,3
+2026-03-09,Site 07,Site performance,3,2,2
+2026-03-09,Site 08,Billing & receivables,3,0,0
+2026-03-09,Site 08,Deadlines & workload,3,2,2
+2026-03-09,Site 08,Executive,3,3,3
+2026-03-09,Site 08,Site performance,3,3,6
+2026-03-09,Site 09,Billing & receivables,3,2,3
+2026-03-09,Site 09,Deadlines & workload,3,3,4
+2026-03-09,Site 09,Executive,3,2,3
+2026-03-09,Site 09,Site performance,3,2,2
+2026-03-09,Site 10,Billing & receivables,3,2,3
+2026-03-09,Site 10,Deadlines & workload,3,3,4
+2026-03-09,Site 10,Executive,3,3,5
+2026-03-09,Site 10,Site performance,3,2,6
+2026-03-09,Site 11,Billing & receivables,3,1,2
+2026-03-09,Site 11,Deadlines & workload,3,1,1
+2026-03-09,Site 11,Executive,3,3,6
+2026-03-09,Site 11,Site performance,3,2,3
+2026-03-09,Site 12,Billing & receivables,3,1,3
+2026-03-09,Site 12,Deadlines & workload,3,3,4
+2026-03-09,Site 12,Executive,3,1,3
+2026-03-09,Site 12,Site performance,3,0,0
+2026-03-09,Site 13,Billing & receivables,3,3,3
+2026-03-09,Site 13,Deadlines & workload,3,3,3
+2026-03-09,Site 13,Executive,3,3,7
+2026-03-09,Site 13,Site performance,3,2,2
+2026-03-09,Site 14,Billing & receivables,3,1,1
+2026-03-09,Site 14,Deadlines & workload,3,2,6
+2026-03-09,Site 14,Executive,3,1,2
+2026-03-09,Site 14,Site performance,3,3,4
+2026-03-09,Site 15,Billing & receivables,3,2,4
+2026-03-09,Site 15,Deadlines & workload,3,1,2
+2026-03-09,Site 15,Executive,3,1,2
+2026-03-09,Site 15,Site performance,3,0,0
+2026-03-09,Site 16,Billing & receivables,3,3,5
+2026-03-09,Site 16,Deadlines & workload,3,2,3
+2026-03-09,Site 16,Executive,3,2,6
+2026-03-09,Site 16,Site performance,3,1,2
+2026-03-09,Site 17,Billing & receivables,3,2,5
+2026-03-09,Site 17,Deadlines & workload,3,3,4
+2026-03-09,Site 17,Executive,3,2,4
+2026-03-09,Site 17,Site performance,3,3,4
+2026-03-09,Site 18,Billing & receivables,3,2,2
+2026-03-09,Site 18,Deadlines & workload,3,1,1
+2026-03-09,Site 18,Executive,3,2,4
+2026-03-09,Site 18,Site performance,3,2,4
+2026-03-09,Site 19,Billing & receivables,3,2,3
+2026-03-09,Site 19,Deadlines & workload,3,2,3
+2026-03-09,Site 19,Executive,3,1,1
+2026-03-09,Site 19,Site performance,3,2,4
+2026-03-16,Site 01,Billing & receivables,3,3,5
+2026-03-16,Site 01,Deadlines & workload,3,2,2
+2026-03-16,Site 01,Executive,3,0,0
+2026-03-16,Site 01,Site performance,3,2,5
+2026-03-16,Site 02,Billing & receivables,3,2,4
+2026-03-16,Site 02,Deadlines & workload,3,1,1
+2026-03-16,Site 02,Executive,3,3,4
+2026-03-16,Site 02,Site performance,3,0,0
+2026-03-16,Site 03,Billing & receivables,3,2,7
+2026-03-16,Site 03,Deadlines & workload,3,3,5
+2026-03-16,Site 03,Executive,3,3,6
+2026-03-16,Site 03,Site performance,3,1,1
+2026-03-16,Site 04,Billing & receivables,3,3,4
+2026-03-16,Site 04,Deadlines & workload,3,2,2
+2026-03-16,Site 04,Executive,3,0,0
+2026-03-16,Site 04,Site performance,3,2,3
+2026-03-16,Site 05,Billing & receivables,3,2,3
+2026-03-16,Site 05,Deadlines & workload,3,3,4
+2026-03-16,Site 05,Executive,3,2,4
+2026-03-16,Site 05,Site performance,3,3,7
+2026-03-16,Site 06,Billing & receivables,3,1,1
+2026-03-16,Site 06,Deadlines & workload,3,2,4
+2026-03-16,Site 06,Executive,3,2,5
+2026-03-16,Site 06,Site performance,3,3,8
+2026-03-16,Site 07,Billing & receivables,3,2,2
+2026-03-16,Site 07,Deadlines & workload,3,2,5
+2026-03-16,Site 07,Executive,3,2,3
+2026-03-16,Site 07,Site performance,3,1,1
+2026-03-16,Site 08,Billing & receivables,3,1,1
+2026-03-16,Site 08,Deadlines & workload,3,2,5
+2026-03-16,Site 08,Executive,3,3,6
+2026-03-16,Site 08,Site performance,3,2,3
+2026-03-16,Site 09,Billing & receivables,3,2,3
+2026-03-16,Site 09,Deadlines & workload,3,2,2
+2026-03-16,Site 09,Executive,3,2,4
+2026-03-16,Site 09,Site performance,3,2,2
+2026-03-16,Site 10,Billing & receivables,3,2,2
+2026-03-16,Site 10,Deadlines & workload,3,1,1
+2026-03-16,Site 10,Executive,3,2,2
+2026-03-16,Site 10,Site performance,3,1,2
+2026-03-16,Site 11,Billing & receivables,3,3,5
+2026-03-16,Site 11,Deadlines & workload,3,2,2
+2026-03-16,Site 11,Executive,3,2,4
+2026-03-16,Site 11,Site performance,3,2,2
+2026-03-16,Site 12,Billing & receivables,3,2,2
+2026-03-16,Site 12,Deadlines & workload,3,2,4
+2026-03-16,Site 12,Executive,3,2,5
+2026-03-16,Site 12,Site performance,3,0,0
+2026-03-16,Site 13,Billing & receivables,3,3,4
+2026-03-16,Site 13,Deadlines & workload,3,3,4
+2026-03-16,Site 13,Executive,3,2,4
+2026-03-16,Site 13,Site performance,3,1,1
+2026-03-16,Site 14,Billing & receivables,3,2,3
+2026-03-16,Site 14,Deadlines & workload,3,2,2
+2026-03-16,Site 14,Executive,3,2,2
+2026-03-16,Site 14,Site performance,3,0,0
+2026-03-16,Site 15,Billing & receivables,3,2,2
+2026-03-16,Site 15,Deadlines & workload,3,1,2
+2026-03-16,Site 15,Executive,3,2,4
+2026-03-16,Site 15,Site performance,3,0,0
+2026-03-16,Site 16,Billing & receivables,3,2,3
+2026-03-16,Site 16,Deadlines & workload,3,1,2
+2026-03-16,Site 16,Executive,3,1,4
+2026-03-16,Site 16,Site performance,3,2,6
+2026-03-16,Site 17,Billing & receivables,3,1,1
+2026-03-16,Site 17,Deadlines & workload,3,2,3
+2026-03-16,Site 17,Executive,3,2,2
+2026-03-16,Site 17,Site performance,3,2,2
+2026-03-16,Site 18,Billing & receivables,3,2,3
+2026-03-16,Site 18,Deadlines & workload,3,2,3
+2026-03-16,Site 18,Executive,3,2,4
+2026-03-16,Site 18,Site performance,3,2,2
+2026-03-16,Site 19,Billing & receivables,3,2,2
+2026-03-16,Site 19,Deadlines & workload,3,2,3
+2026-03-16,Site 19,Executive,3,3,5
+2026-03-16,Site 19,Site performance,3,2,3
+2026-03-23,Site 01,Billing & receivables,3,1,1
+2026-03-23,Site 01,Deadlines & workload,3,2,4
+2026-03-23,Site 01,Executive,3,3,3
+2026-03-23,Site 01,Site performance,3,0,0
+2026-03-23,Site 02,Billing & receivables,3,3,3
+2026-03-23,Site 02,Deadlines & workload,3,3,3
+2026-03-23,Site 02,Executive,3,1,5
+2026-03-23,Site 02,Site performance,3,3,6
+2026-03-23,Site 03,Billing & receivables,3,2,6
+2026-03-23,Site 03,Deadlines & workload,3,3,5
+2026-03-23,Site 03,Executive,3,3,4
+2026-03-23,Site 03,Site performance,3,2,3
+2026-03-23,Site 04,Billing & receivables,3,2,3
+2026-03-23,Site 04,Deadlines & workload,3,2,4
+2026-03-23,Site 04,Executive,3,2,3
+2026-03-23,Site 04,Site performance,3,2,3
+2026-03-23,Site 05,Billing & receivables,3,1,1
+2026-03-23,Site 05,Deadlines & workload,3,2,5
+2026-03-23,Site 05,Executive,3,3,5
+2026-03-23,Site 05,Site performance,3,3,5
+2026-03-23,Site 06,Billing & receivables,3,2,6
+2026-03-23,Site 06,Deadlines & workload,3,3,5
+2026-03-23,Site 06,Executive,3,2,3
+2026-03-23,Site 06,Site performance,3,2,4
+2026-03-23,Site 07,Billing & receivables,3,2,3
+2026-03-23,Site 07,Deadlines & workload,3,1,2
+2026-03-23,Site 07,Executive,3,2,3
+2026-03-23,Site 07,Site performance,3,2,4
+2026-03-23,Site 08,Billing & receivables,3,3,7
+2026-03-23,Site 08,Deadlines & workload,3,2,4
+2026-03-23,Site 08,Executive,3,0,0
+2026-03-23,Site 08,Site performance,3,2,2
+2026-03-23,Site 09,Billing & receivables,3,2,7
+2026-03-23,Site 09,Deadlines & workload,3,1,3
+2026-03-23,Site 09,Executive,3,3,4
+2026-03-23,Site 09,Site performance,3,1,1
+2026-03-23,Site 10,Billing & receivables,3,3,8
+2026-03-23,Site 10,Deadlines & workload,3,3,5
+2026-03-23,Site 10,Executive,3,2,2
+2026-03-23,Site 10,Site performance,3,2,2
+2026-03-23,Site 11,Billing & receivables,3,2,2
+2026-03-23,Site 11,Deadlines & workload,3,3,5
+2026-03-23,Site 11,Executive,3,2,2
+2026-03-23,Site 11,Site performance,3,1,1
+2026-03-23,Site 12,Billing & receivables,3,2,5
+2026-03-23,Site 12,Deadlines & workload,3,2,3
+2026-03-23,Site 12,Executive,3,3,3
+2026-03-23,Site 12,Site performance,3,1,1
+2026-03-23,Site 13,Billing & receivables,3,3,4
+2026-03-23,Site 13,Deadlines & workload,3,1,1
+2026-03-23,Site 13,Executive,3,3,7
+2026-03-23,Site 13,Site performance,3,0,0
+2026-03-23,Site 14,Billing & receivables,3,3,6
+2026-03-23,Site 14,Deadlines & workload,3,1,2
+2026-03-23,Site 14,Executive,3,1,2
+2026-03-23,Site 14,Site performance,3,1,1
+2026-03-23,Site 15,Billing & receivables,3,1,1
+2026-03-23,Site 15,Deadlines & workload,3,3,5
+2026-03-23,Site 15,Executive,3,3,6
+2026-03-23,Site 15,Site performance,3,0,0
+2026-03-23,Site 16,Billing & receivables,3,3,3
+2026-03-23,Site 16,Deadlines & workload,3,2,2
+2026-03-23,Site 16,Executive,3,2,4
+2026-03-23,Site 16,Site performance,3,2,4
+2026-03-23,Site 17,Billing & receivables,3,2,4
+2026-03-23,Site 17,Deadlines & workload,3,3,5
+2026-03-23,Site 17,Executive,3,1,1
+2026-03-23,Site 17,Site performance,3,2,4
+2026-03-23,Site 18,Billing & receivables,3,1,2
+2026-03-23,Site 18,Deadlines & workload,3,3,4
+2026-03-23,Site 18,Executive,3,1,2
+2026-03-23,Site 18,Site performance,3,3,6
+2026-03-23,Site 19,Billing & receivables,3,2,6
+2026-03-23,Site 19,Deadlines & workload,3,0,0
+2026-03-23,Site 19,Executive,3,2,2
+2026-03-23,Site 19,Site performance,3,3,4
+2026-03-30,Site 01,Billing & receivables,3,2,2
+2026-03-30,Site 01,Deadlines & workload,3,3,5
+2026-03-30,Site 01,Executive,3,3,4
+2026-03-30,Site 01,Site performance,3,2,4
+2026-03-30,Site 02,Billing & receivables,3,1,4
+2026-03-30,Site 02,Deadlines & workload,3,3,5
+2026-03-30,Site 02,Executive,3,2,4
+2026-03-30,Site 02,Site performance,3,3,10
+2026-03-30,Site 03,Billing & receivables,3,1,3
+2026-03-30,Site 03,Deadlines & workload,3,2,5
+2026-03-30,Site 03,Executive,3,3,4
+2026-03-30,Site 03,Site performance,3,2,7
+2026-03-30,Site 04,Billing & receivables,3,3,5
+2026-03-30,Site 04,Deadlines & workload,3,3,5
+2026-03-30,Site 04,Executive,3,3,4
+2026-03-30,Site 04,Site performance,3,1,1
+2026-03-30,Site 05,Billing & receivables,3,2,2
+2026-03-30,Site 05,Deadlines & workload,3,3,5
+2026-03-30,Site 05,Executive,3,3,3
+2026-03-30,Site 05,Site performance,3,2,2
+2026-03-30,Site 06,Billing & receivables,3,3,5
+2026-03-30,Site 06,Deadlines & workload,3,3,5
+2026-03-30,Site 06,Executive,3,2,5
+2026-03-30,Site 06,Site performance,3,2,4
+2026-03-30,Site 07,Billing & receivables,3,2,3
+2026-03-30,Site 07,Deadlines & workload,3,3,3
+2026-03-30,Site 07,Executive,3,2,4
+2026-03-30,Site 07,Site performance,3,1,1
+2026-03-30,Site 08,Billing & receivables,3,1,1
+2026-03-30,Site 08,Deadlines & workload,3,0,0
+2026-03-30,Site 08,Executive,3,2,6
+2026-03-30,Site 08,Site performance,3,3,5
+2026-03-30,Site 09,Billing & receivables,3,1,1
+2026-03-30,Site 09,Deadlines & workload,3,2,3
+2026-03-30,Site 09,Executive,3,1,3
+2026-03-30,Site 09,Site performance,3,0,0
+2026-03-30,Site 10,Billing & receivables,3,0,0
+2026-03-30,Site 10,Deadlines & workload,3,0,0
+2026-03-30,Site 10,Executive,3,3,4
+2026-03-30,Site 10,Site performance,3,2,2
+2026-03-30,Site 11,Billing & receivables,3,2,3
+2026-03-30,Site 11,Deadlines & workload,3,3,3
+2026-03-30,Site 11,Executive,3,2,5
+2026-03-30,Site 11,Site performance,3,2,2
+2026-03-30,Site 12,Billing & receivables,3,2,3
+2026-03-30,Site 12,Deadlines & workload,3,2,2
+2026-03-30,Site 12,Executive,3,1,2
+2026-03-30,Site 12,Site performance,3,1,1
+2026-03-30,Site 13,Billing & receivables,3,1,2
+2026-03-30,Site 13,Deadlines & workload,3,2,2
+2026-03-30,Site 13,Executive,3,2,2
+2026-03-30,Site 13,Site performance,3,1,1
+2026-03-30,Site 14,Billing & receivables,3,1,2
+2026-03-30,Site 14,Deadlines & workload,3,2,4
+2026-03-30,Site 14,Executive,3,1,3
+2026-03-30,Site 14,Site performance,3,1,1
+2026-03-30,Site 15,Billing & receivables,3,1,1
+2026-03-30,Site 15,Deadlines & workload,3,2,2
+2026-03-30,Site 15,Executive,3,1,3
+2026-03-30,Site 15,Site performance,3,0,0
+2026-03-30,Site 16,Billing & receivables,3,2,2
+2026-03-30,Site 16,Deadlines & workload,3,1,2
+2026-03-30,Site 16,Executive,3,3,3
+2026-03-30,Site 16,Site performance,3,1,1
+2026-03-30,Site 17,Billing & receivables,3,1,1
+2026-03-30,Site 17,Deadlines & workload,3,2,3
+2026-03-30,Site 17,Executive,3,2,2
+2026-03-30,Site 17,Site performance,3,2,2
+2026-03-30,Site 18,Billing & receivables,3,3,3
+2026-03-30,Site 18,Deadlines & workload,3,0,0
+2026-03-30,Site 18,Executive,3,2,3
+2026-03-30,Site 18,Site performance,3,2,3
+2026-03-30,Site 19,Billing & receivables,3,2,3
+2026-03-30,Site 19,Deadlines & workload,3,1,2
+2026-03-30,Site 19,Executive,3,2,2
+2026-03-30,Site 19,Site performance,3,1,1
+2026-04-06,Site 01,Billing & receivables,3,2,4
+2026-04-06,Site 01,Deadlines & workload,3,2,5
+2026-04-06,Site 01,Executive,3,3,8
+2026-04-06,Site 01,Site performance,3,0,0
+2026-04-06,Site 02,Billing & receivables,3,2,3
+2026-04-06,Site 02,Deadlines & workload,3,2,2
+2026-04-06,Site 02,Executive,3,2,3
+2026-04-06,Site 02,Site performance,3,2,2
+2026-04-06,Site 03,Billing & receivables,3,1,2
+2026-04-06,Site 03,Deadlines & workload,3,2,2
+2026-04-06,Site 03,Executive,3,2,4
+2026-04-06,Site 03,Site performance,3,2,2
+2026-04-06,Site 04,Billing & receivables,3,3,5
+2026-04-06,Site 04,Deadlines & workload,3,2,3
+2026-04-06,Site 04,Executive,3,2,2
+2026-04-06,Site 04,Site performance,3,1,1
+2026-04-06,Site 05,Billing & receivables,3,3,4
+2026-04-06,Site 05,Deadlines & workload,3,3,4
+2026-04-06,Site 05,Executive,3,1,1
+2026-04-06,Site 05,Site performance,3,2,5
+2026-04-06,Site 06,Billing & receivables,3,2,6
+2026-04-06,Site 06,Deadlines & workload,3,2,6
+2026-04-06,Site 06,Executive,3,3,4
+2026-04-06,Site 06,Site performance,3,2,3
+2026-04-06,Site 07,Billing & receivables,3,2,2
+2026-04-06,Site 07,Deadlines & workload,3,2,2
+2026-04-06,Site 07,Executive,3,3,4
+2026-04-06,Site 07,Site performance,3,3,8
+2026-04-06,Site 08,Billing & receivables,3,1,2
+2026-04-06,Site 08,Deadlines & workload,3,2,3
+2026-04-06,Site 08,Executive,3,2,3
+2026-04-06,Site 08,Site performance,3,3,6
+2026-04-06,Site 09,Billing & receivables,3,1,1
+2026-04-06,Site 09,Deadlines & workload,3,3,4
+2026-04-06,Site 09,Executive,3,3,4
+2026-04-06,Site 09,Site performance,3,2,5
+2026-04-06,Site 10,Billing & receivables,3,3,6
+2026-04-06,Site 10,Deadlines & workload,3,2,6
+2026-04-06,Site 10,Executive,3,2,4
+2026-04-06,Site 10,Site performance,3,3,4
+2026-04-06,Site 11,Billing & receivables,3,2,3
+2026-04-06,Site 11,Deadlines & workload,3,1,2
+2026-04-06,Site 11,Executive,3,1,3
+2026-04-06,Site 11,Site performance,3,1,3
+2026-04-06,Site 12,Billing & receivables,3,2,3
+2026-04-06,Site 12,Deadlines & workload,3,2,4
+2026-04-06,Site 12,Executive,3,3,8
+2026-04-06,Site 12,Site performance,3,2,3
+2026-04-06,Site 13,Billing & receivables,3,3,6
+2026-04-06,Site 13,Deadlines & workload,3,3,5
+2026-04-06,Site 13,Executive,3,3,5
+2026-04-06,Site 13,Site performance,3,0,0
+2026-04-06,Site 14,Billing & receivables,3,1,2
+2026-04-06,Site 14,Deadlines & workload,3,1,2
+2026-04-06,Site 14,Executive,3,1,2
+2026-04-06,Site 14,Site performance,3,1,1
+2026-04-06,Site 15,Billing & receivables,3,3,5
+2026-04-06,Site 15,Deadlines & workload,3,1,1
+2026-04-06,Site 15,Executive,3,2,2
+2026-04-06,Site 15,Site performance,3,2,2
+2026-04-06,Site 16,Billing & receivables,3,2,3
+2026-04-06,Site 16,Deadlines & workload,3,2,5
+2026-04-06,Site 16,Executive,3,1,1
+2026-04-06,Site 16,Site performance,3,3,6
+2026-04-06,Site 17,Billing & receivables,3,2,3
+2026-04-06,Site 17,Deadlines & workload,3,3,3
+2026-04-06,Site 17,Executive,3,2,3
+2026-04-06,Site 17,Site performance,3,2,2
+2026-04-06,Site 18,Billing & receivables,3,1,1
+2026-04-06,Site 18,Deadlines & workload,3,2,3
+2026-04-06,Site 18,Executive,3,2,2
+2026-04-06,Site 18,Site performance,3,2,2
+2026-04-06,Site 19,Billing & receivables,3,2,2
+2026-04-06,Site 19,Deadlines & workload,3,2,2
+2026-04-06,Site 19,Executive,3,2,3
+2026-04-06,Site 19,Site performance,3,2,4
+2026-04-13,Site 01,Billing & receivables,3,3,4
+2026-04-13,Site 01,Deadlines & workload,3,3,8
+2026-04-13,Site 01,Executive,3,1,1
+2026-04-13,Site 01,Site performance,3,2,3
+2026-04-13,Site 02,Billing & receivables,3,3,6
+2026-04-13,Site 02,Deadlines & workload,3,1,1
+2026-04-13,Site 02,Executive,3,3,6
+2026-04-13,Site 02,Site performance,3,2,4
+2026-04-13,Site 03,Billing & receivables,3,2,2
+2026-04-13,Site 03,Deadlines & workload,3,2,2
+2026-04-13,Site 03,Executive,3,1,1
+2026-04-13,Site 03,Site performance,3,2,4
+2026-04-13,Site 04,Billing & receivables,3,0,0
+2026-04-13,Site 04,Deadlines & workload,3,3,5
+2026-04-13,Site 04,Executive,3,2,2
+2026-04-13,Site 04,Site performance,3,3,5
+2026-04-13,Site 05,Billing & receivables,3,2,3
+2026-04-13,Site 05,Deadlines & workload,3,2,5
+2026-04-13,Site 05,Executive,3,3,9
+2026-04-13,Site 05,Site performance,3,1,1
+2026-04-13,Site 06,Billing & receivables,3,0,0
+2026-04-13,Site 06,Deadlines & workload,3,3,4
+2026-04-13,Site 06,Executive,3,2,4
+2026-04-13,Site 06,Site performance,3,2,5
+2026-04-13,Site 07,Billing & receivables,3,1,1
+2026-04-13,Site 07,Deadlines & workload,3,2,3
+2026-04-13,Site 07,Executive,3,2,3
+2026-04-13,Site 07,Site performance,3,1,1
+2026-04-13,Site 08,Billing & receivables,3,2,3
+2026-04-13,Site 08,Deadlines & workload,3,2,4
+2026-04-13,Site 08,Executive,3,3,4
+2026-04-13,Site 08,Site performance,3,2,4
+2026-04-13,Site 09,Billing & receivables,3,3,6
+2026-04-13,Site 09,Deadlines & workload,3,1,2
+2026-04-13,Site 09,Executive,3,1,2
+2026-04-13,Site 09,Site performance,3,2,3
+2026-04-13,Site 10,Billing & receivables,3,2,3
+2026-04-13,Site 10,Deadlines & workload,3,3,5
+2026-04-13,Site 10,Executive,3,2,4
+2026-04-13,Site 10,Site performance,3,3,5
+2026-04-13,Site 11,Billing & receivables,3,1,1
+2026-04-13,Site 11,Deadlines & workload,3,3,6
+2026-04-13,Site 11,Executive,3,2,5
+2026-04-13,Site 11,Site performance,3,3,4
+2026-04-13,Site 12,Billing & receivables,3,2,2
+2026-04-13,Site 12,Deadlines & workload,3,3,7
+2026-04-13,Site 12,Executive,3,1,5
+2026-04-13,Site 12,Site performance,3,1,1
+2026-04-13,Site 13,Billing & receivables,3,2,8
+2026-04-13,Site 13,Deadlines & workload,3,1,1
+2026-04-13,Site 13,Executive,3,3,3
+2026-04-13,Site 13,Site performance,3,1,1
+2026-04-13,Site 14,Billing & receivables,3,2,5
+2026-04-13,Site 14,Deadlines & workload,3,3,4
+2026-04-13,Site 14,Executive,3,1,1
+2026-04-13,Site 14,Site performance,3,1,1
+2026-04-13,Site 15,Billing & receivables,3,0,0
+2026-04-13,Site 15,Deadlines & workload,3,3,3
+2026-04-13,Site 15,Executive,3,3,5
+2026-04-13,Site 15,Site performance,3,0,0
+2026-04-13,Site 16,Billing & receivables,3,3,5
+2026-04-13,Site 16,Deadlines & workload,3,2,5
+2026-04-13,Site 16,Executive,3,2,4
+2026-04-13,Site 16,Site performance,3,1,1
+2026-04-13,Site 17,Billing & receivables,3,1,2
+2026-04-13,Site 17,Deadlines & workload,3,2,3
+2026-04-13,Site 17,Executive,3,1,2
+2026-04-13,Site 17,Site performance,3,1,1
+2026-04-13,Site 18,Billing & receivables,3,2,2
+2026-04-13,Site 18,Deadlines & workload,3,1,2
+2026-04-13,Site 18,Executive,3,3,4
+2026-04-13,Site 18,Site performance,3,3,3
+2026-04-13,Site 19,Billing & receivables,3,2,2
+2026-04-13,Site 19,Deadlines & workload,3,3,8
+2026-04-13,Site 19,Executive,3,1,1
+2026-04-13,Site 19,Site performance,3,2,4
+2026-04-20,Site 01,Billing & receivables,3,2,2
+2026-04-20,Site 01,Deadlines & workload,3,1,1
+2026-04-20,Site 01,Executive,3,1,2
+2026-04-20,Site 01,Site performance,3,2,4
+2026-04-20,Site 02,Billing & receivables,3,2,5
+2026-04-20,Site 02,Deadlines & workload,3,3,5
+2026-04-20,Site 02,Executive,3,0,0
+2026-04-20,Site 02,Site performance,3,2,8
+2026-04-20,Site 03,Billing & receivables,3,3,9
+2026-04-20,Site 03,Deadlines & workload,3,1,2
+2026-04-20,Site 03,Executive,3,2,3
+2026-04-20,Site 03,Site performance,3,2,2
+2026-04-20,Site 04,Billing & receivables,3,2,3
+2026-04-20,Site 04,Deadlines & workload,3,2,6
+2026-04-20,Site 04,Executive,3,2,2
+2026-04-20,Site 04,Site performance,3,2,5
+2026-04-20,Site 05,Billing & receivables,3,2,3
+2026-04-20,Site 05,Deadlines & workload,3,3,4
+2026-04-20,Site 05,Executive,3,2,2
+2026-04-20,Site 05,Site performance,3,2,4
+2026-04-20,Site 06,Billing & receivables,3,3,6
+2026-04-20,Site 06,Deadlines & workload,3,3,7
+2026-04-20,Site 06,Executive,3,2,7
+2026-04-20,Site 06,Site performance,3,2,3
+2026-04-20,Site 07,Billing & receivables,3,2,3
+2026-04-20,Site 07,Deadlines & workload,3,3,3
+2026-04-20,Site 07,Executive,3,2,4
+2026-04-20,Site 07,Site performance,3,1,2
+2026-04-20,Site 08,Billing & receivables,3,2,2
+2026-04-20,Site 08,Deadlines & workload,3,3,4
+2026-04-20,Site 08,Executive,3,3,7
+2026-04-20,Site 08,Site performance,3,2,4
+2026-04-20,Site 09,Billing & receivables,3,2,3
+2026-04-20,Site 09,Deadlines & workload,3,2,2
+2026-04-20,Site 09,Executive,3,2,2
+2026-04-20,Site 09,Site performance,3,2,4
+2026-04-20,Site 10,Billing & receivables,3,3,3
+2026-04-20,Site 10,Deadlines & workload,3,2,4
+2026-04-20,Site 10,Executive,3,1,1
+2026-04-20,Site 10,Site performance,3,2,5
+2026-04-20,Site 11,Billing & receivables,3,1,1
+2026-04-20,Site 11,Deadlines & workload,3,2,3
+2026-04-20,Site 11,Executive,3,1,3
+2026-04-20,Site 11,Site performance,3,3,5
+2026-04-20,Site 12,Billing & receivables,3,2,7
+2026-04-20,Site 12,Deadlines & workload,3,3,5
+2026-04-20,Site 12,Executive,3,2,3
+2026-04-20,Site 12,Site performance,3,2,2
+2026-04-20,Site 13,Billing & receivables,3,2,2
+2026-04-20,Site 13,Deadlines & workload,3,2,3
+2026-04-20,Site 13,Executive,3,3,5
+2026-04-20,Site 13,Site performance,3,0,0
+2026-04-20,Site 14,Billing & receivables,3,2,5
+2026-04-20,Site 14,Deadlines & workload,3,1,2
+2026-04-20,Site 14,Executive,3,2,4
+2026-04-20,Site 14,Site performance,3,0,0
+2026-04-20,Site 15,Billing & receivables,3,3,5
+2026-04-20,Site 15,Deadlines & workload,3,1,3
+2026-04-20,Site 15,Executive,3,0,0
+2026-04-20,Site 15,Site performance,3,2,2
+2026-04-20,Site 16,Billing & receivables,3,1,1
+2026-04-20,Site 16,Deadlines & workload,3,2,2
+2026-04-20,Site 16,Executive,3,2,2
+2026-04-20,Site 16,Site performance,3,1,1
+2026-04-20,Site 17,Billing & receivables,3,1,1
+2026-04-20,Site 17,Deadlines & workload,3,3,4
+2026-04-20,Site 17,Executive,3,1,1
+2026-04-20,Site 17,Site performance,3,3,5
+2026-04-20,Site 18,Billing & receivables,3,3,5
+2026-04-20,Site 18,Deadlines & workload,3,2,4
+2026-04-20,Site 18,Executive,3,1,2
+2026-04-20,Site 18,Site performance,3,3,4
+2026-04-20,Site 19,Billing & receivables,3,3,3
+2026-04-20,Site 19,Deadlines & workload,3,1,1
+2026-04-20,Site 19,Executive,3,1,1
+2026-04-20,Site 19,Site performance,3,1,1
+2026-04-27,Site 01,Billing & receivables,3,3,5
+2026-04-27,Site 01,Deadlines & workload,3,3,4
+2026-04-27,Site 01,Executive,3,3,4
+2026-04-27,Site 01,Site performance,3,2,4
+2026-04-27,Site 02,Billing & receivables,3,2,3
+2026-04-27,Site 02,Deadlines & workload,3,2,2
+2026-04-27,Site 02,Executive,3,3,6
+2026-04-27,Site 02,Site performance,3,2,6
+2026-04-27,Site 03,Billing & receivables,3,1,1
+2026-04-27,Site 03,Deadlines & workload,3,2,4
+2026-04-27,Site 03,Executive,3,2,3
+2026-04-27,Site 03,Site performance,3,2,3
+2026-04-27,Site 04,Billing & receivables,3,2,2
+2026-04-27,Site 04,Deadlines & workload,3,2,2
+2026-04-27,Site 04,Executive,3,3,6
+2026-04-27,Site 04,Site performance,3,2,2
+2026-04-27,Site 05,Billing & receivables,3,3,6
+2026-04-27,Site 05,Deadlines & workload,3,3,3
+2026-04-27,Site 05,Executive,3,0,0
+2026-04-27,Site 05,Site performance,3,2,4
+2026-04-27,Site 06,Billing & receivables,3,3,6
+2026-04-27,Site 06,Deadlines & workload,3,3,8
+2026-04-27,Site 06,Executive,3,2,2
+2026-04-27,Site 06,Site performance,3,2,3
+2026-04-27,Site 07,Billing & receivables,3,2,2
+2026-04-27,Site 07,Deadlines & workload,3,1,3
+2026-04-27,Site 07,Executive,3,2,4
+2026-04-27,Site 07,Site performance,3,3,7
+2026-04-27,Site 08,Billing & receivables,3,1,1
+2026-04-27,Site 08,Deadlines & workload,3,2,2
+2026-04-27,Site 08,Executive,3,1,1
+2026-04-27,Site 08,Site performance,3,3,6
+2026-04-27,Site 09,Billing & receivables,3,2,2
+2026-04-27,Site 09,Deadlines & workload,3,1,1
+2026-04-27,Site 09,Executive,3,3,3
+2026-04-27,Site 09,Site performance,3,2,6
+2026-04-27,Site 10,Billing & receivables,3,2,2
+2026-04-27,Site 10,Deadlines & workload,3,2,3
+2026-04-27,Site 10,Executive,3,3,5
+2026-04-27,Site 10,Site performance,3,2,3
+2026-04-27,Site 11,Billing & receivables,3,3,5
+2026-04-27,Site 11,Deadlines & workload,3,1,3
+2026-04-27,Site 11,Executive,3,1,1
+2026-04-27,Site 11,Site performance,3,3,4
+2026-04-27,Site 12,Billing & receivables,3,2,3
+2026-04-27,Site 12,Deadlines & workload,3,3,5
+2026-04-27,Site 12,Executive,3,1,3
+2026-04-27,Site 12,Site performance,3,0,0
+2026-04-27,Site 13,Billing & receivables,3,3,6
+2026-04-27,Site 13,Deadlines & workload,3,2,2
+2026-04-27,Site 13,Executive,3,2,4
+2026-04-27,Site 13,Site performance,3,0,0
+2026-04-27,Site 14,Billing & receivables,3,2,2
+2026-04-27,Site 14,Deadlines & workload,3,2,3
+2026-04-27,Site 14,Executive,3,3,3
+2026-04-27,Site 14,Site performance,3,2,2
+2026-04-27,Site 15,Billing & receivables,3,2,3
+2026-04-27,Site 15,Deadlines & workload,3,2,2
+2026-04-27,Site 15,Executive,3,2,3
+2026-04-27,Site 15,Site performance,3,1,1
+2026-04-27,Site 16,Billing & receivables,3,2,4
+2026-04-27,Site 16,Deadlines & workload,3,2,2
+2026-04-27,Site 16,Executive,3,2,3
+2026-04-27,Site 16,Site performance,3,2,5
+2026-04-27,Site 17,Billing & receivables,3,2,6
+2026-04-27,Site 17,Deadlines & workload,3,2,2
+2026-04-27,Site 17,Executive,3,1,3
+2026-04-27,Site 17,Site performance,3,1,3
+2026-04-27,Site 18,Billing & receivables,3,1,1
+2026-04-27,Site 18,Deadlines & workload,3,2,2
+2026-04-27,Site 18,Executive,3,1,1
+2026-04-27,Site 18,Site performance,3,0,0
+2026-04-27,Site 19,Billing & receivables,3,3,4
+2026-04-27,Site 19,Deadlines & workload,3,2,3
+2026-04-27,Site 19,Executive,3,2,2
+2026-04-27,Site 19,Site performance,3,3,9
+2026-05-04,Site 01,Billing & receivables,3,1,2
+2026-05-04,Site 01,Deadlines & workload,3,2,5
+2026-05-04,Site 01,Executive,3,3,5
+2026-05-04,Site 01,Site performance,3,3,4
+2026-05-04,Site 02,Billing & receivables,3,2,3
+2026-05-04,Site 02,Deadlines & workload,3,2,2
+2026-05-04,Site 02,Executive,3,3,3
+2026-05-04,Site 02,Site performance,3,2,4
+2026-05-04,Site 03,Billing & receivables,3,2,3
+2026-05-04,Site 03,Deadlines & workload,3,3,8
+2026-05-04,Site 03,Executive,3,2,2
+2026-05-04,Site 03,Site performance,3,2,2
+2026-05-04,Site 04,Billing & receivables,3,2,2
+2026-05-04,Site 04,Deadlines & workload,3,2,4
+2026-05-04,Site 04,Executive,3,2,4
+2026-05-04,Site 04,Site performance,3,1,1
+2026-05-04,Site 05,Billing & receivables,3,3,6
+2026-05-04,Site 05,Deadlines & workload,3,2,2
+2026-05-04,Site 05,Executive,3,3,5
+2026-05-04,Site 05,Site performance,3,3,5
+2026-05-04,Site 06,Billing & receivables,3,2,2
+2026-05-04,Site 06,Deadlines & workload,3,2,4
+2026-05-04,Site 06,Executive,3,2,6
+2026-05-04,Site 06,Site performance,3,3,4
+2026-05-04,Site 07,Billing & receivables,3,2,2
+2026-05-04,Site 07,Deadlines & workload,3,2,3
+2026-05-04,Site 07,Executive,3,1,5
+2026-05-04,Site 07,Site performance,3,1,1
+2026-05-04,Site 08,Billing & receivables,3,1,2
+2026-05-04,Site 08,Deadlines & workload,3,2,3
+2026-05-04,Site 08,Executive,3,3,6
+2026-05-04,Site 08,Site performance,3,3,5
+2026-05-04,Site 09,Billing & receivables,3,1,2
+2026-05-04,Site 09,Deadlines & workload,3,3,3
+2026-05-04,Site 09,Executive,3,1,1
+2026-05-04,Site 09,Site performance,3,2,3
+2026-05-04,Site 10,Billing & receivables,3,3,4
+2026-05-04,Site 10,Deadlines & workload,3,1,1
+2026-05-04,Site 10,Executive,3,2,6
+2026-05-04,Site 10,Site performance,3,2,4
+2026-05-04,Site 11,Billing & receivables,3,3,3
+2026-05-04,Site 11,Deadlines & workload,3,2,2
+2026-05-04,Site 11,Executive,3,1,3
+2026-05-04,Site 11,Site performance,3,2,3
+2026-05-04,Site 12,Billing & receivables,3,2,3
+2026-05-04,Site 12,Deadlines & workload,3,3,5
+2026-05-04,Site 12,Executive,3,2,3
+2026-05-04,Site 12,Site performance,3,0,0
+2026-05-04,Site 13,Billing & receivables,3,1,1
+2026-05-04,Site 13,Deadlines & workload,3,2,2
+2026-05-04,Site 13,Executive,3,3,7
+2026-05-04,Site 13,Site performance,3,2,2
+2026-05-04,Site 14,Billing & receivables,3,2,2
+2026-05-04,Site 14,Deadlines & workload,3,1,2
+2026-05-04,Site 14,Executive,3,2,3
+2026-05-04,Site 14,Site performance,3,1,1
+2026-05-04,Site 15,Billing & receivables,3,0,0
+2026-05-04,Site 15,Deadlines & workload,3,1,1
+2026-05-04,Site 15,Executive,3,1,1
+2026-05-04,Site 15,Site performance,3,0,0
+2026-05-04,Site 16,Billing & receivables,3,3,4
+2026-05-04,Site 16,Deadlines & workload,3,3,6
+2026-05-04,Site 16,Executive,3,2,4
+2026-05-04,Site 16,Site performance,3,2,2
+2026-05-04,Site 17,Billing & receivables,3,1,1
+2026-05-04,Site 17,Deadlines & workload,3,2,4
+2026-05-04,Site 17,Executive,3,2,2
+2026-05-04,Site 17,Site performance,3,3,3
+2026-05-04,Site 18,Billing & receivables,3,2,3
+2026-05-04,Site 18,Deadlines & workload,3,0,0
+2026-05-04,Site 18,Executive,3,1,2
+2026-05-04,Site 18,Site performance,3,3,4
+2026-05-04,Site 19,Billing & receivables,3,2,2
+2026-05-04,Site 19,Deadlines & workload,3,1,1
+2026-05-04,Site 19,Executive,3,2,3
+2026-05-04,Site 19,Site performance,3,1,1
+2026-05-11,Site 01,Billing & receivables,3,1,1
+2026-05-11,Site 01,Deadlines & workload,3,3,3
+2026-05-11,Site 01,Executive,3,2,3
+2026-05-11,Site 01,Site performance,3,2,2
+2026-05-11,Site 02,Billing & receivables,3,2,4
+2026-05-11,Site 02,Deadlines & workload,3,1,2
+2026-05-11,Site 02,Executive,3,1,1
+2026-05-11,Site 02,Site performance,3,3,5
+2026-05-11,Site 03,Billing & receivables,3,2,3
+2026-05-11,Site 03,Deadlines & workload,3,3,3
+2026-05-11,Site 03,Executive,3,3,3
+2026-05-11,Site 03,Site performance,3,2,2
+2026-05-11,Site 04,Billing & receivables,3,3,9
+2026-05-11,Site 04,Deadlines & workload,3,3,4
+2026-05-11,Site 04,Executive,3,1,2
+2026-05-11,Site 04,Site performance,3,2,4
+2026-05-11,Site 05,Billing & receivables,3,2,2
+2026-05-11,Site 05,Deadlines & workload,3,1,2
+2026-05-11,Site 05,Executive,3,2,5
+2026-05-11,Site 05,Site performance,3,1,1
+2026-05-11,Site 06,Billing & receivables,3,0,0
+2026-05-11,Site 06,Deadlines & workload,3,3,3
+2026-05-11,Site 06,Executive,3,0,0
+2026-05-11,Site 06,Site performance,3,3,6
+2026-05-11,Site 07,Billing & receivables,3,1,1
+2026-05-11,Site 07,Deadlines & workload,3,3,4
+2026-05-11,Site 07,Executive,3,2,4
+2026-05-11,Site 07,Site performance,3,1,2
+2026-05-11,Site 08,Billing & receivables,3,2,2
+2026-05-11,Site 08,Deadlines & workload,3,2,2
+2026-05-11,Site 08,Executive,3,2,2
+2026-05-11,Site 08,Site performance,3,3,5
+2026-05-11,Site 09,Billing & receivables,3,3,4
+2026-05-11,Site 09,Deadlines & workload,3,3,7
+2026-05-11,Site 09,Executive,3,2,4
+2026-05-11,Site 09,Site performance,3,2,3
+2026-05-11,Site 10,Billing & receivables,3,3,4
+2026-05-11,Site 10,Deadlines & workload,3,2,3
+2026-05-11,Site 10,Executive,3,2,3
+2026-05-11,Site 10,Site performance,3,3,4
+2026-05-11,Site 11,Billing & receivables,3,2,4
+2026-05-11,Site 11,Deadlines & workload,3,1,1
+2026-05-11,Site 11,Executive,3,2,2
+2026-05-11,Site 11,Site performance,3,2,4
+2026-05-11,Site 12,Billing & receivables,3,2,4
+2026-05-11,Site 12,Deadlines & workload,3,3,5
+2026-05-11,Site 12,Executive,3,1,2
+2026-05-11,Site 12,Site performance,3,3,3
+2026-05-11,Site 13,Billing & receivables,3,1,2
+2026-05-11,Site 13,Deadlines & workload,3,2,4
+2026-05-11,Site 13,Executive,3,3,5
+2026-05-11,Site 13,Site performance,3,1,2
+2026-05-11,Site 14,Billing & receivables,3,2,2
+2026-05-11,Site 14,Deadlines & workload,3,2,5
+2026-05-11,Site 14,Executive,3,1,2
+2026-05-11,Site 14,Site performance,3,2,2
+2026-05-11,Site 15,Billing & receivables,3,1,1
+2026-05-11,Site 15,Deadlines & workload,3,2,3
+2026-05-11,Site 15,Executive,3,0,0
+2026-05-11,Site 15,Site performance,3,2,5
+2026-05-11,Site 16,Billing & receivables,3,2,6
+2026-05-11,Site 16,Deadlines & workload,3,2,2
+2026-05-11,Site 16,Executive,3,3,4
+2026-05-11,Site 16,Site performance,3,3,10
+2026-05-11,Site 17,Billing & receivables,3,1,2
+2026-05-11,Site 17,Deadlines & workload,3,3,4
+2026-05-11,Site 17,Executive,3,2,3
+2026-05-11,Site 17,Site performance,3,2,2
+2026-05-11,Site 18,Billing & receivables,3,2,3
+2026-05-11,Site 18,Deadlines & workload,3,2,3
+2026-05-11,Site 18,Executive,3,3,7
+2026-05-11,Site 18,Site performance,3,2,2
+2026-05-11,Site 19,Billing & receivables,3,1,2
+2026-05-11,Site 19,Deadlines & workload,3,3,7
+2026-05-11,Site 19,Executive,3,1,1
+2026-05-11,Site 19,Site performance,3,1,3
+2026-05-18,Site 01,Billing & receivables,3,2,3
+2026-05-18,Site 01,Deadlines & workload,3,0,0
+2026-05-18,Site 01,Executive,3,3,7
+2026-05-18,Site 01,Site performance,3,1,1
+2026-05-18,Site 02,Billing & receivables,3,3,3
+2026-05-18,Site 02,Deadlines & workload,3,1,1
+2026-05-18,Site 02,Executive,3,1,3
+2026-05-18,Site 02,Site performance,3,3,4
+2026-05-18,Site 03,Billing & receivables,3,1,1
+2026-05-18,Site 03,Deadlines & workload,3,3,5
+2026-05-18,Site 03,Executive,3,3,6
+2026-05-18,Site 03,Site performance,3,2,3
+2026-05-18,Site 04,Billing & receivables,3,1,2
+2026-05-18,Site 04,Deadlines & workload,3,3,5
+2026-05-18,Site 04,Executive,3,3,6
+2026-05-18,Site 04,Site performance,3,3,5
+2026-05-18,Site 05,Billing & receivables,3,2,4
+2026-05-18,Site 05,Deadlines & workload,3,2,2
+2026-05-18,Site 05,Executive,3,1,1
+2026-05-18,Site 05,Site performance,3,1,4
+2026-05-18,Site 06,Billing & receivables,3,1,1
+2026-05-18,Site 06,Deadlines & workload,3,2,2
+2026-05-18,Site 06,Executive,3,1,1
+2026-05-18,Site 06,Site performance,3,2,2
+2026-05-18,Site 07,Billing & receivables,3,1,2
+2026-05-18,Site 07,Deadlines & workload,3,3,3
+2026-05-18,Site 07,Executive,3,2,6
+2026-05-18,Site 07,Site performance,3,2,2
+2026-05-18,Site 08,Billing & receivables,3,1,4
+2026-05-18,Site 08,Deadlines & workload,3,1,1
+2026-05-18,Site 08,Executive,3,2,2
+2026-05-18,Site 08,Site performance,3,1,1
+2026-05-18,Site 09,Billing & receivables,3,3,6
+2026-05-18,Site 09,Deadlines & workload,3,1,2
+2026-05-18,Site 09,Executive,3,2,3
+2026-05-18,Site 09,Site performance,3,1,2
+2026-05-18,Site 10,Billing & receivables,3,3,5
+2026-05-18,Site 10,Deadlines & workload,3,2,3
+2026-05-18,Site 10,Executive,3,1,2
+2026-05-18,Site 10,Site performance,3,2,2
+2026-05-18,Site 11,Billing & receivables,3,2,2
+2026-05-18,Site 11,Deadlines & workload,3,1,2
+2026-05-18,Site 11,Executive,3,2,4
+2026-05-18,Site 11,Site performance,3,1,1
+2026-05-18,Site 12,Billing & receivables,3,1,2
+2026-05-18,Site 12,Deadlines & workload,3,1,1
+2026-05-18,Site 12,Executive,3,3,5
+2026-05-18,Site 12,Site performance,3,1,1
+2026-05-18,Site 13,Billing & receivables,3,3,5
+2026-05-18,Site 13,Deadlines & workload,3,2,2
+2026-05-18,Site 13,Executive,3,2,2
+2026-05-18,Site 13,Site performance,3,3,8
+2026-05-18,Site 14,Billing & receivables,3,2,5
+2026-05-18,Site 14,Deadlines & workload,3,1,1
+2026-05-18,Site 14,Executive,3,1,3
+2026-05-18,Site 14,Site performance,3,3,4
+2026-05-18,Site 15,Billing & receivables,3,2,2
+2026-05-18,Site 15,Deadlines & workload,3,3,5
+2026-05-18,Site 15,Executive,3,1,1
+2026-05-18,Site 15,Site performance,3,3,5
+2026-05-18,Site 16,Billing & receivables,3,1,1
+2026-05-18,Site 16,Deadlines & workload,3,3,3
+2026-05-18,Site 16,Executive,3,2,3
+2026-05-18,Site 16,Site performance,3,2,4
+2026-05-18,Site 17,Billing & receivables,3,2,2
+2026-05-18,Site 17,Deadlines & workload,3,1,1
+2026-05-18,Site 17,Executive,3,2,3
+2026-05-18,Site 17,Site performance,3,2,2
+2026-05-18,Site 18,Billing & receivables,3,0,0
+2026-05-18,Site 18,Deadlines & workload,3,3,7
+2026-05-18,Site 18,Executive,3,3,5
+2026-05-18,Site 18,Site performance,3,2,3
+2026-05-18,Site 19,Billing & receivables,3,2,4
+2026-05-18,Site 19,Deadlines & workload,3,2,2
+2026-05-18,Site 19,Executive,3,3,3
+2026-05-18,Site 19,Site performance,3,1,2
+2026-05-25,Site 01,Billing & receivables,3,2,4
+2026-05-25,Site 01,Deadlines & workload,3,3,6
+2026-05-25,Site 01,Executive,3,1,2
+2026-05-25,Site 01,Site performance,3,1,1
+2026-05-25,Site 02,Billing & receivables,3,3,7
+2026-05-25,Site 02,Deadlines & workload,3,1,2
+2026-05-25,Site 02,Executive,3,2,2
+2026-05-25,Site 02,Site performance,3,2,5
+2026-05-25,Site 03,Billing & receivables,3,2,3
+2026-05-25,Site 03,Deadlines & workload,3,3,4
+2026-05-25,Site 03,Executive,3,2,6
+2026-05-25,Site 03,Site performance,3,3,7
+2026-05-25,Site 04,Billing & receivables,3,2,2
+2026-05-25,Site 04,Deadlines & workload,3,2,2
+2026-05-25,Site 04,Executive,3,3,4
+2026-05-25,Site 04,Site performance,3,2,6
+2026-05-25,Site 05,Billing & receivables,3,2,4
+2026-05-25,Site 05,Deadlines & workload,3,3,4
+2026-05-25,Site 05,Executive,3,1,3
+2026-05-25,Site 05,Site performance,3,3,9
+2026-05-25,Site 06,Billing & receivables,3,3,4
+2026-05-25,Site 06,Deadlines & workload,3,2,3
+2026-05-25,Site 06,Executive,3,2,4
+2026-05-25,Site 06,Site performance,3,1,1
+2026-05-25,Site 07,Billing & receivables,3,2,2
+2026-05-25,Site 07,Deadlines & workload,3,2,5
+2026-05-25,Site 07,Executive,3,0,0
+2026-05-25,Site 07,Site performance,3,3,4
+2026-05-25,Site 08,Billing & receivables,3,2,5
+2026-05-25,Site 08,Deadlines & workload,3,2,4
+2026-05-25,Site 08,Executive,3,1,1
+2026-05-25,Site 08,Site performance,3,3,6
+2026-05-25,Site 09,Billing & receivables,3,2,4
+2026-05-25,Site 09,Deadlines & workload,3,2,3
+2026-05-25,Site 09,Executive,3,1,2
+2026-05-25,Site 09,Site performance,3,1,1
+2026-05-25,Site 10,Billing & receivables,3,1,4
+2026-05-25,Site 10,Deadlines & workload,3,1,1
+2026-05-25,Site 10,Executive,3,3,5
+2026-05-25,Site 10,Site performance,3,2,3
+2026-05-25,Site 11,Billing & receivables,3,0,0
+2026-05-25,Site 11,Deadlines & workload,3,2,4
+2026-05-25,Site 11,Executive,3,2,3
+2026-05-25,Site 11,Site performance,3,3,7
+2026-05-25,Site 12,Billing & receivables,3,3,3
+2026-05-25,Site 12,Deadlines & workload,3,3,8
+2026-05-25,Site 12,Executive,3,1,1
+2026-05-25,Site 12,Site performance,3,1,2
+2026-05-25,Site 13,Billing & receivables,3,1,1
+2026-05-25,Site 13,Deadlines & workload,3,2,4
+2026-05-25,Site 13,Executive,3,3,6
+2026-05-25,Site 13,Site performance,3,2,2
+2026-05-25,Site 14,Billing & receivables,3,2,2
+2026-05-25,Site 14,Deadlines & workload,3,2,4
+2026-05-25,Site 14,Executive,3,2,4
+2026-05-25,Site 14,Site performance,3,2,2
+2026-05-25,Site 15,Billing & receivables,3,3,3
+2026-05-25,Site 15,Deadlines & workload,3,2,2
+2026-05-25,Site 15,Executive,3,2,2
+2026-05-25,Site 15,Site performance,3,2,2
+2026-05-25,Site 16,Billing & receivables,3,3,9
+2026-05-25,Site 16,Deadlines & workload,3,2,4
+2026-05-25,Site 16,Executive,3,1,3
+2026-05-25,Site 16,Site performance,3,2,4
+2026-05-25,Site 17,Billing & receivables,3,3,5
+2026-05-25,Site 17,Deadlines & workload,3,3,4
+2026-05-25,Site 17,Executive,3,3,4
+2026-05-25,Site 17,Site performance,3,2,4
+2026-05-25,Site 18,Billing & receivables,3,2,3
+2026-05-25,Site 18,Deadlines & workload,3,3,3
+2026-05-25,Site 18,Executive,3,2,2
+2026-05-25,Site 18,Site performance,3,2,2
+2026-05-25,Site 19,Billing & receivables,3,2,2
+2026-05-25,Site 19,Deadlines & workload,3,2,2
+2026-05-25,Site 19,Executive,3,3,5
+2026-05-25,Site 19,Site performance,3,2,3
+2026-06-01,Site 01,Billing & receivables,3,2,3
+2026-06-01,Site 01,Deadlines & workload,3,2,2
+2026-06-01,Site 01,Executive,3,2,4
+2026-06-01,Site 01,Site performance,3,3,7
+2026-06-01,Site 02,Billing & receivables,3,1,1
+2026-06-01,Site 02,Deadlines & workload,3,1,1
+2026-06-01,Site 02,Executive,3,2,2
+2026-06-01,Site 02,Site performance,3,2,4
+2026-06-01,Site 03,Billing & receivables,3,1,1
+2026-06-01,Site 03,Deadlines & workload,3,3,6
+2026-06-01,Site 03,Executive,3,2,2
+2026-06-01,Site 03,Site performance,3,0,0
+2026-06-01,Site 04,Billing & receivables,3,1,2
+2026-06-01,Site 04,Deadlines & workload,3,2,2
+2026-06-01,Site 04,Executive,3,3,4
+2026-06-01,Site 04,Site performance,3,3,4
+2026-06-01,Site 05,Billing & receivables,3,2,3
+2026-06-01,Site 05,Deadlines & workload,3,1,1
+2026-06-01,Site 05,Executive,3,2,2
+2026-06-01,Site 05,Site performance,3,2,2
+2026-06-01,Site 06,Billing & receivables,3,3,5
+2026-06-01,Site 06,Deadlines & workload,3,3,3
+2026-06-01,Site 06,Executive,3,1,2
+2026-06-01,Site 06,Site performance,3,1,1
+2026-06-01,Site 07,Billing & receivables,3,2,3
+2026-06-01,Site 07,Deadlines & workload,3,3,5
+2026-06-01,Site 07,Executive,3,2,4
+2026-06-01,Site 07,Site performance,3,2,3
+2026-06-01,Site 08,Billing & receivables,3,2,2
+2026-06-01,Site 08,Deadlines & workload,3,0,0
+2026-06-01,Site 08,Executive,3,2,3
+2026-06-01,Site 08,Site performance,3,2,3
+2026-06-01,Site 09,Billing & receivables,3,2,2
+2026-06-01,Site 09,Deadlines & workload,3,2,2
+2026-06-01,Site 09,Executive,3,1,2
+2026-06-01,Site 09,Site performance,3,3,4
+2026-06-01,Site 10,Billing & receivables,3,2,4
+2026-06-01,Site 10,Deadlines & workload,3,2,5
+2026-06-01,Site 10,Executive,3,2,2
+2026-06-01,Site 10,Site performance,3,3,5
+2026-06-01,Site 11,Billing & receivables,3,2,2
+2026-06-01,Site 11,Deadlines & workload,3,2,3
+2026-06-01,Site 11,Executive,3,0,0
+2026-06-01,Site 11,Site performance,3,3,3
+2026-06-01,Site 12,Billing & receivables,3,3,7
+2026-06-01,Site 12,Deadlines & workload,3,1,1
+2026-06-01,Site 12,Executive,3,1,2
+2026-06-01,Site 12,Site performance,3,3,7
+2026-06-01,Site 13,Billing & receivables,3,3,7
+2026-06-01,Site 13,Deadlines & workload,3,2,3
+2026-06-01,Site 13,Executive,3,1,2
+2026-06-01,Site 13,Site performance,3,3,8
+2026-06-01,Site 14,Billing & receivables,3,3,3
+2026-06-01,Site 14,Deadlines & workload,3,2,3
+2026-06-01,Site 14,Executive,3,2,2
+2026-06-01,Site 14,Site performance,3,2,4
+2026-06-01,Site 15,Billing & receivables,3,2,2
+2026-06-01,Site 15,Deadlines & workload,3,0,0
+2026-06-01,Site 15,Executive,3,2,2
+2026-06-01,Site 15,Site performance,3,3,5
+2026-06-01,Site 16,Billing & receivables,3,2,2
+2026-06-01,Site 16,Deadlines & workload,3,2,4
+2026-06-01,Site 16,Executive,3,2,7
+2026-06-01,Site 16,Site performance,3,2,6
+2026-06-01,Site 17,Billing & receivables,3,2,2
+2026-06-01,Site 17,Deadlines & workload,3,2,3
+2026-06-01,Site 17,Executive,3,3,3
+2026-06-01,Site 17,Site performance,3,2,3
+2026-06-01,Site 18,Billing & receivables,3,2,3
+2026-06-01,Site 18,Deadlines & workload,3,1,1
+2026-06-01,Site 18,Executive,3,3,4
+2026-06-01,Site 18,Site performance,3,2,3
+2026-06-01,Site 19,Billing & receivables,3,3,4
+2026-06-01,Site 19,Deadlines & workload,3,2,3
+2026-06-01,Site 19,Executive,3,3,4
+2026-06-01,Site 19,Site performance,3,2,3
+2026-06-08,Site 01,Billing & receivables,3,2,6
+2026-06-08,Site 01,Deadlines & workload,3,1,4
+2026-06-08,Site 01,Executive,3,2,2
+2026-06-08,Site 01,Site performance,3,3,3
+2026-06-08,Site 02,Billing & receivables,3,2,4
+2026-06-08,Site 02,Deadlines & workload,3,2,4
+2026-06-08,Site 02,Executive,3,3,8
+2026-06-08,Site 02,Site performance,3,1,1
+2026-06-08,Site 03,Billing & receivables,3,2,2
+2026-06-08,Site 03,Deadlines & workload,3,2,4
+2026-06-08,Site 03,Executive,3,1,2
+2026-06-08,Site 03,Site performance,3,2,6
+2026-06-08,Site 04,Billing & receivables,3,2,3
+2026-06-08,Site 04,Deadlines & workload,3,2,2
+2026-06-08,Site 04,Executive,3,3,6
+2026-06-08,Site 04,Site performance,3,3,7
+2026-06-08,Site 05,Billing & receivables,3,1,2
+2026-06-08,Site 05,Deadlines & workload,3,2,2
+2026-06-08,Site 05,Executive,3,0,0
+2026-06-08,Site 05,Site performance,3,2,2
+2026-06-08,Site 06,Billing & receivables,3,2,6
+2026-06-08,Site 06,Deadlines & workload,3,2,3
+2026-06-08,Site 06,Executive,3,3,4
+2026-06-08,Site 06,Site performance,3,2,3
+2026-06-08,Site 07,Billing & receivables,3,2,2
+2026-06-08,Site 07,Deadlines & workload,3,3,7
+2026-06-08,Site 07,Executive,3,2,3
+2026-06-08,Site 07,Site performance,3,1,1
+2026-06-08,Site 08,Billing & receivables,3,3,3
+2026-06-08,Site 08,Deadlines & workload,3,3,4
+2026-06-08,Site 08,Executive,3,1,1
+2026-06-08,Site 08,Site performance,3,2,4
+2026-06-08,Site 09,Billing & receivables,3,2,5
+2026-06-08,Site 09,Deadlines & workload,3,3,7
+2026-06-08,Site 09,Executive,3,1,1
+2026-06-08,Site 09,Site performance,3,1,1
+2026-06-08,Site 10,Billing & receivables,3,2,2
+2026-06-08,Site 10,Deadlines & workload,3,3,7
+2026-06-08,Site 10,Executive,3,3,4
+2026-06-08,Site 10,Site performance,3,2,2
+2026-06-08,Site 11,Billing & receivables,3,0,0
+2026-06-08,Site 11,Deadlines & workload,3,1,1
+2026-06-08,Site 11,Executive,3,2,2
+2026-06-08,Site 11,Site performance,3,2,3
+2026-06-08,Site 12,Billing & receivables,3,1,1
+2026-06-08,Site 12,Deadlines & workload,3,1,1
+2026-06-08,Site 12,Executive,3,3,6
+2026-06-08,Site 12,Site performance,3,2,3
+2026-06-08,Site 13,Billing & receivables,3,2,3
+2026-06-08,Site 13,Deadlines & workload,3,1,1
+2026-06-08,Site 13,Executive,3,0,0
+2026-06-08,Site 13,Site performance,3,3,10
+2026-06-08,Site 14,Billing & receivables,3,2,4
+2026-06-08,Site 14,Deadlines & workload,3,2,3
+2026-06-08,Site 14,Executive,3,2,2
+2026-06-08,Site 14,Site performance,3,2,3
+2026-06-08,Site 15,Billing & receivables,3,2,3
+2026-06-08,Site 15,Deadlines & workload,3,2,2
+2026-06-08,Site 15,Executive,3,3,5
+2026-06-08,Site 15,Site performance,3,2,6
+2026-06-08,Site 16,Billing & receivables,3,2,5
+2026-06-08,Site 16,Deadlines & workload,3,1,2
+2026-06-08,Site 16,Executive,3,1,1
+2026-06-08,Site 16,Site performance,3,2,3
+2026-06-08,Site 17,Billing & receivables,3,2,3
+2026-06-08,Site 17,Deadlines & workload,3,3,4
+2026-06-08,Site 17,Executive,3,2,4
+2026-06-08,Site 17,Site performance,3,2,2
+2026-06-08,Site 18,Billing & receivables,3,2,2
+2026-06-08,Site 18,Deadlines & workload,3,1,1
+2026-06-08,Site 18,Executive,3,3,6
+2026-06-08,Site 18,Site performance,3,1,3
+2026-06-08,Site 19,Billing & receivables,3,1,1
+2026-06-08,Site 19,Deadlines & workload,3,2,2
+2026-06-08,Site 19,Executive,3,1,1
+2026-06-08,Site 19,Site performance,3,2,2
+2026-06-15,Site 01,Billing & receivables,3,2,3
+2026-06-15,Site 01,Deadlines & workload,3,3,7
+2026-06-15,Site 01,Executive,3,2,2
+2026-06-15,Site 01,Site performance,3,2,4
+2026-06-15,Site 02,Billing & receivables,3,2,3
+2026-06-15,Site 02,Deadlines & workload,3,2,2
+2026-06-15,Site 02,Executive,3,2,5
+2026-06-15,Site 02,Site performance,3,1,1
+2026-06-15,Site 03,Billing & receivables,3,1,1
+2026-06-15,Site 03,Deadlines & workload,3,2,4
+2026-06-15,Site 03,Executive,3,2,2
+2026-06-15,Site 03,Site performance,3,2,3
+2026-06-15,Site 04,Billing & receivables,3,2,3
+2026-06-15,Site 04,Deadlines & workload,3,3,9
+2026-06-15,Site 04,Executive,3,2,2
+2026-06-15,Site 04,Site performance,3,3,5
+2026-06-15,Site 05,Billing & receivables,3,2,4
+2026-06-15,Site 05,Deadlines & workload,3,2,3
+2026-06-15,Site 05,Executive,3,2,4
+2026-06-15,Site 05,Site performance,3,3,5
+2026-06-15,Site 06,Billing & receivables,3,2,4
+2026-06-15,Site 06,Deadlines & workload,3,3,3
+2026-06-15,Site 06,Executive,3,1,1
+2026-06-15,Site 06,Site performance,3,2,4
+2026-06-15,Site 07,Billing & receivables,3,2,2
+2026-06-15,Site 07,Deadlines & workload,3,2,3
+2026-06-15,Site 07,Executive,3,2,3
+2026-06-15,Site 07,Site performance,3,2,4
+2026-06-15,Site 08,Billing & receivables,3,2,3
+2026-06-15,Site 08,Deadlines & workload,3,2,3
+2026-06-15,Site 08,Executive,3,0,0
+2026-06-15,Site 08,Site performance,3,3,3
+2026-06-15,Site 09,Billing & receivables,3,2,3
+2026-06-15,Site 09,Deadlines & workload,3,2,5
+2026-06-15,Site 09,Executive,3,0,0
+2026-06-15,Site 09,Site performance,3,2,3
+2026-06-15,Site 10,Billing & receivables,3,2,5
+2026-06-15,Site 10,Deadlines & workload,3,1,1
+2026-06-15,Site 10,Executive,3,2,5
+2026-06-15,Site 10,Site performance,3,1,1
+2026-06-15,Site 11,Billing & receivables,3,2,3
+2026-06-15,Site 11,Deadlines & workload,3,0,0
+2026-06-15,Site 11,Executive,3,2,2
+2026-06-15,Site 11,Site performance,3,2,2
+2026-06-15,Site 12,Billing & receivables,3,1,1
+2026-06-15,Site 12,Deadlines & workload,3,1,2
+2026-06-15,Site 12,Executive,3,1,1
+2026-06-15,Site 12,Site performance,3,3,4
+2026-06-15,Site 13,Billing & receivables,3,2,2
+2026-06-15,Site 13,Deadlines & workload,3,1,1
+2026-06-15,Site 13,Executive,3,3,6
+2026-06-15,Site 13,Site performance,3,3,5
+2026-06-15,Site 14,Billing & receivables,3,1,1
+2026-06-15,Site 14,Deadlines & workload,3,3,4
+2026-06-15,Site 14,Executive,3,2,2
+2026-06-15,Site 14,Site performance,3,2,6
+2026-06-15,Site 15,Billing & receivables,3,2,3
+2026-06-15,Site 15,Deadlines & workload,3,2,2
+2026-06-15,Site 15,Executive,3,1,2
+2026-06-15,Site 15,Site performance,3,0,0
+2026-06-15,Site 16,Billing & receivables,3,2,3
+2026-06-15,Site 16,Deadlines & workload,3,3,7
+2026-06-15,Site 16,Executive,3,3,7
+2026-06-15,Site 16,Site performance,3,3,3
+2026-06-15,Site 17,Billing & receivables,3,2,2
+2026-06-15,Site 17,Deadlines & workload,3,2,2
+2026-06-15,Site 17,Executive,3,3,3
+2026-06-15,Site 17,Site performance,3,1,2
+2026-06-15,Site 18,Billing & receivables,3,1,1
+2026-06-15,Site 18,Deadlines & workload,3,0,0
+2026-06-15,Site 18,Executive,3,2,7
+2026-06-15,Site 18,Site performance,3,1,1
+2026-06-15,Site 19,Billing & receivables,3,0,0
+2026-06-15,Site 19,Deadlines & workload,3,3,5
+2026-06-15,Site 19,Executive,3,1,1
+2026-06-15,Site 19,Site performance,3,3,5
+2026-06-22,Site 01,Billing & receivables,3,2,5
+2026-06-22,Site 01,Deadlines & workload,3,1,2
+2026-06-22,Site 01,Executive,3,2,5
+2026-06-22,Site 01,Site performance,3,1,3
+2026-06-22,Site 02,Billing & receivables,3,2,2
+2026-06-22,Site 02,Deadlines & workload,3,2,2
+2026-06-22,Site 02,Executive,3,3,5
+2026-06-22,Site 02,Site performance,3,3,4
+2026-06-22,Site 03,Billing & receivables,3,3,4
+2026-06-22,Site 03,Deadlines & workload,3,2,3
+2026-06-22,Site 03,Executive,3,2,3
+2026-06-22,Site 03,Site performance,3,1,1
+2026-06-22,Site 04,Billing & receivables,3,2,3
+2026-06-22,Site 04,Deadlines & workload,3,0,0
+2026-06-22,Site 04,Executive,3,1,2
+2026-06-22,Site 04,Site performance,3,2,3
+2026-06-22,Site 05,Billing & receivables,3,3,5
+2026-06-22,Site 05,Deadlines & workload,3,1,3
+2026-06-22,Site 05,Executive,3,2,2
+2026-06-22,Site 05,Site performance,3,3,7
+2026-06-22,Site 06,Billing & receivables,3,3,5
+2026-06-22,Site 06,Deadlines & workload,3,3,5
+2026-06-22,Site 06,Executive,3,3,3
+2026-06-22,Site 06,Site performance,3,2,4
+2026-06-22,Site 07,Billing & receivables,3,3,4
+2026-06-22,Site 07,Deadlines & workload,3,1,1
+2026-06-22,Site 07,Executive,3,1,1
+2026-06-22,Site 07,Site performance,3,3,4
+2026-06-22,Site 08,Billing & receivables,3,1,1
+2026-06-22,Site 08,Deadlines & workload,3,2,4
+2026-06-22,Site 08,Executive,3,2,4
+2026-06-22,Site 08,Site performance,3,1,1
+2026-06-22,Site 09,Billing & receivables,3,2,2
+2026-06-22,Site 09,Deadlines & workload,3,1,1
+2026-06-22,Site 09,Executive,3,2,3
+2026-06-22,Site 09,Site performance,3,3,3
+2026-06-22,Site 10,Billing & receivables,3,1,4
+2026-06-22,Site 10,Deadlines & workload,3,2,3
+2026-06-22,Site 10,Executive,3,3,6
+2026-06-22,Site 10,Site performance,3,3,5
+2026-06-22,Site 11,Billing & receivables,3,2,4
+2026-06-22,Site 11,Deadlines & workload,3,2,4
+2026-06-22,Site 11,Executive,3,3,9
+2026-06-22,Site 11,Site performance,3,2,4
+2026-06-22,Site 12,Billing & receivables,3,2,2
+2026-06-22,Site 12,Deadlines & workload,3,3,6
+2026-06-22,Site 12,Executive,3,2,2
+2026-06-22,Site 12,Site performance,3,3,3
+2026-06-22,Site 13,Billing & receivables,3,2,2
+2026-06-22,Site 13,Deadlines & workload,3,2,3
+2026-06-22,Site 13,Executive,3,0,0
+2026-06-22,Site 13,Site performance,3,2,4
+2026-06-22,Site 14,Billing & receivables,3,1,1
+2026-06-22,Site 14,Deadlines & workload,3,2,3
+2026-06-22,Site 14,Executive,3,2,5
+2026-06-22,Site 14,Site performance,3,2,2
+2026-06-22,Site 15,Billing & receivables,3,1,2
+2026-06-22,Site 15,Deadlines & workload,3,2,2
+2026-06-22,Site 15,Executive,3,2,3
+2026-06-22,Site 15,Site performance,3,2,2
+2026-06-22,Site 16,Billing & receivables,3,3,5
+2026-06-22,Site 16,Deadlines & workload,3,2,2
+2026-06-22,Site 16,Executive,3,3,3
+2026-06-22,Site 16,Site performance,3,2,3
+2026-06-22,Site 17,Billing & receivables,3,3,9
+2026-06-22,Site 17,Deadlines & workload,3,2,2
+2026-06-22,Site 17,Executive,3,3,6
+2026-06-22,Site 17,Site performance,3,3,6
+2026-06-22,Site 18,Billing & receivables,3,2,5
+2026-06-22,Site 18,Deadlines & workload,3,0,0
+2026-06-22,Site 18,Executive,3,3,4
+2026-06-22,Site 18,Site performance,3,2,3
+2026-06-22,Site 19,Billing & receivables,3,2,3
+2026-06-22,Site 19,Deadlines & workload,3,1,1
+2026-06-22,Site 19,Executive,3,2,4
+2026-06-22,Site 19,Site performance,3,1,1
+2026-06-29,Site 01,Billing & receivables,3,1,1
+2026-06-29,Site 01,Deadlines & workload,3,2,5
+2026-06-29,Site 01,Executive,3,2,5
+2026-06-29,Site 01,Site performance,3,2,4
+2026-06-29,Site 02,Billing & receivables,3,2,4
+2026-06-29,Site 02,Deadlines & workload,3,3,5
+2026-06-29,Site 02,Executive,3,3,10
+2026-06-29,Site 02,Site performance,3,1,2
+2026-06-29,Site 03,Billing & receivables,3,2,3
+2026-06-29,Site 03,Deadlines & workload,3,3,6
+2026-06-29,Site 03,Executive,3,1,2
+2026-06-29,Site 03,Site performance,3,1,1
+2026-06-29,Site 04,Billing & receivables,3,0,0
+2026-06-29,Site 04,Deadlines & workload,3,2,3
+2026-06-29,Site 04,Executive,3,2,2
+2026-06-29,Site 04,Site performance,3,3,9
+2026-06-29,Site 05,Billing & receivables,3,1,1
+2026-06-29,Site 05,Deadlines & workload,3,2,3
+2026-06-29,Site 05,Executive,3,2,2
+2026-06-29,Site 05,Site performance,3,1,1
+2026-06-29,Site 06,Billing & receivables,3,3,6
+2026-06-29,Site 06,Deadlines & workload,3,1,1
+2026-06-29,Site 06,Executive,3,2,4
+2026-06-29,Site 06,Site performance,3,2,2
+2026-06-29,Site 07,Billing & receivables,3,2,3
+2026-06-29,Site 07,Deadlines & workload,3,3,4
+2026-06-29,Site 07,Executive,3,2,3
+2026-06-29,Site 07,Site performance,3,3,8
+2026-06-29,Site 08,Billing & receivables,3,2,5
+2026-06-29,Site 08,Deadlines & workload,3,1,1
+2026-06-29,Site 08,Executive,3,1,1
+2026-06-29,Site 08,Site performance,3,0,0
+2026-06-29,Site 09,Billing & receivables,3,3,4
+2026-06-29,Site 09,Deadlines & workload,3,2,3
+2026-06-29,Site 09,Executive,3,2,3
+2026-06-29,Site 09,Site performance,3,2,2
+2026-06-29,Site 10,Billing & receivables,3,2,2
+2026-06-29,Site 10,Deadlines & workload,3,1,2
+2026-06-29,Site 10,Executive,3,3,4
+2026-06-29,Site 10,Site performance,3,3,5
+2026-06-29,Site 11,Billing & receivables,3,2,3
+2026-06-29,Site 11,Deadlines & workload,3,2,5
+2026-06-29,Site 11,Executive,3,1,4
+2026-06-29,Site 11,Site performance,3,2,5
+2026-06-29,Site 12,Billing & receivables,3,2,6
+2026-06-29,Site 12,Deadlines & workload,3,1,1
+2026-06-29,Site 12,Executive,3,3,5
+2026-06-29,Site 12,Site performance,3,1,1
+2026-06-29,Site 13,Billing & receivables,3,2,4
+2026-06-29,Site 13,Deadlines & workload,3,1,1
+2026-06-29,Site 13,Executive,3,2,2
+2026-06-29,Site 13,Site performance,3,1,3
+2026-06-29,Site 14,Billing & receivables,3,3,8
+2026-06-29,Site 14,Deadlines & workload,3,2,2
+2026-06-29,Site 14,Executive,3,1,1
+2026-06-29,Site 14,Site performance,3,2,2
+2026-06-29,Site 15,Billing & receivables,3,1,1
+2026-06-29,Site 15,Deadlines & workload,3,3,3
+2026-06-29,Site 15,Executive,3,1,2
+2026-06-29,Site 15,Site performance,3,1,1
+2026-06-29,Site 16,Billing & receivables,3,2,4
+2026-06-29,Site 16,Deadlines & workload,3,2,3
+2026-06-29,Site 16,Executive,3,3,6
+2026-06-29,Site 16,Site performance,3,2,3
+2026-06-29,Site 17,Billing & receivables,3,2,4
+2026-06-29,Site 17,Deadlines & workload,3,1,1
+2026-06-29,Site 17,Executive,3,1,2
+2026-06-29,Site 17,Site performance,3,2,4
+2026-06-29,Site 18,Billing & receivables,3,2,2
+2026-06-29,Site 18,Deadlines & workload,3,2,3
+2026-06-29,Site 18,Executive,3,2,4
+2026-06-29,Site 18,Site performance,3,2,2
+2026-06-29,Site 19,Billing & receivables,3,3,4
+2026-06-29,Site 19,Deadlines & workload,3,2,3
+2026-06-29,Site 19,Executive,3,2,3
+2026-06-29,Site 19,Site performance,3,2,5
+2026-07-06,Site 01,Billing & receivables,3,2,2
+2026-07-06,Site 01,Deadlines & workload,3,3,5
+2026-07-06,Site 01,Executive,3,2,2
+2026-07-06,Site 01,Site performance,3,2,3
+2026-07-06,Site 02,Billing & receivables,3,3,4
+2026-07-06,Site 02,Deadlines & workload,3,1,1
+2026-07-06,Site 02,Executive,3,2,2
+2026-07-06,Site 02,Site performance,3,3,7
+2026-07-06,Site 03,Billing & receivables,3,1,2
+2026-07-06,Site 03,Deadlines & workload,3,1,1
+2026-07-06,Site 03,Executive,3,3,3
+2026-07-06,Site 03,Site performance,3,2,4
+2026-07-06,Site 04,Billing & receivables,3,3,4
+2026-07-06,Site 04,Deadlines & workload,3,1,1
+2026-07-06,Site 04,Executive,3,3,6
+2026-07-06,Site 04,Site performance,3,3,3
+2026-07-06,Site 05,Billing & receivables,3,2,5
+2026-07-06,Site 05,Deadlines & workload,3,3,6
+2026-07-06,Site 05,Executive,3,1,2
+2026-07-06,Site 05,Site performance,3,2,2
+2026-07-06,Site 06,Billing & receivables,3,2,2
+2026-07-06,Site 06,Deadlines & workload,3,2,3
+2026-07-06,Site 06,Executive,3,3,3
+2026-07-06,Site 06,Site performance,3,2,3
+2026-07-06,Site 07,Billing & receivables,3,1,2
+2026-07-06,Site 07,Deadlines & workload,3,3,8
+2026-07-06,Site 07,Executive,3,2,3
+2026-07-06,Site 07,Site performance,3,2,3
+2026-07-06,Site 08,Billing & receivables,3,3,5
+2026-07-06,Site 08,Deadlines & workload,3,1,1
+2026-07-06,Site 08,Executive,3,1,1
+2026-07-06,Site 08,Site performance,3,0,0
+2026-07-06,Site 09,Billing & receivables,3,3,5
+2026-07-06,Site 09,Deadlines & workload,3,2,5
+2026-07-06,Site 09,Executive,3,1,3
+2026-07-06,Site 09,Site performance,3,2,3
+2026-07-06,Site 10,Billing & receivables,3,2,4
+2026-07-06,Site 10,Deadlines & workload,3,2,3
+2026-07-06,Site 10,Executive,3,1,2
+2026-07-06,Site 10,Site performance,3,2,2
+2026-07-06,Site 11,Billing & receivables,3,1,1
+2026-07-06,Site 11,Deadlines & workload,3,3,3
+2026-07-06,Site 11,Executive,3,3,6
+2026-07-06,Site 11,Site performance,3,2,5
+2026-07-06,Site 12,Billing & receivables,3,3,6
+2026-07-06,Site 12,Deadlines & workload,3,2,4
+2026-07-06,Site 12,Executive,3,3,5
+2026-07-06,Site 12,Site performance,3,2,3
+2026-07-06,Site 13,Billing & receivables,3,2,5
+2026-07-06,Site 13,Deadlines & workload,3,2,3
+2026-07-06,Site 13,Executive,3,3,4
+2026-07-06,Site 13,Site performance,3,2,6
+2026-07-06,Site 14,Billing & receivables,3,1,3
+2026-07-06,Site 14,Deadlines & workload,3,1,2
+2026-07-06,Site 14,Executive,3,1,1
+2026-07-06,Site 14,Site performance,3,1,1
+2026-07-06,Site 15,Billing & receivables,3,2,2
+2026-07-06,Site 15,Deadlines & workload,3,2,3
+2026-07-06,Site 15,Executive,3,1,1
+2026-07-06,Site 15,Site performance,3,3,4
+2026-07-06,Site 16,Billing & receivables,3,3,4
+2026-07-06,Site 16,Deadlines & workload,3,2,4
+2026-07-06,Site 16,Executive,3,2,6
+2026-07-06,Site 16,Site performance,3,2,6
+2026-07-06,Site 17,Billing & receivables,3,3,6
+2026-07-06,Site 17,Deadlines & workload,3,1,1
+2026-07-06,Site 17,Executive,3,1,1
+2026-07-06,Site 17,Site performance,3,2,2
+2026-07-06,Site 18,Billing & receivables,3,2,4
+2026-07-06,Site 18,Deadlines & workload,3,3,3
+2026-07-06,Site 18,Executive,3,1,2
+2026-07-06,Site 18,Site performance,3,0,0
+2026-07-06,Site 19,Billing & receivables,3,2,2
+2026-07-06,Site 19,Deadlines & workload,3,1,1
+2026-07-06,Site 19,Executive,3,2,6
+2026-07-06,Site 19,Site performance,3,3,4
+2026-07-13,Site 01,Billing & receivables,3,1,1
+2026-07-13,Site 01,Deadlines & workload,3,1,1
+2026-07-13,Site 01,Executive,3,2,2
+2026-07-13,Site 01,Site performance,3,2,3
+2026-07-13,Site 02,Billing & receivables,3,2,2
+2026-07-13,Site 02,Deadlines & workload,3,2,2
+2026-07-13,Site 02,Executive,3,2,3
+2026-07-13,Site 02,Site performance,3,1,2
+2026-07-13,Site 03,Billing & receivables,3,2,2
+2026-07-13,Site 03,Deadlines & workload,3,1,1
+2026-07-13,Site 03,Executive,3,2,3
+2026-07-13,Site 03,Site performance,3,2,2
+2026-07-13,Site 04,Billing & receivables,3,2,6
+2026-07-13,Site 04,Deadlines & workload,3,2,3
+2026-07-13,Site 04,Executive,3,2,2
+2026-07-13,Site 04,Site performance,3,2,9
+2026-07-13,Site 05,Billing & receivables,3,1,2
+2026-07-13,Site 05,Deadlines & workload,3,3,8
+2026-07-13,Site 05,Executive,3,3,4
+2026-07-13,Site 05,Site performance,3,2,4
+2026-07-13,Site 06,Billing & receivables,3,3,7
+2026-07-13,Site 06,Deadlines & workload,3,3,9
+2026-07-13,Site 06,Executive,3,3,3
+2026-07-13,Site 06,Site performance,3,3,3
+2026-07-13,Site 07,Billing & receivables,3,2,4
+2026-07-13,Site 07,Deadlines & workload,3,2,3
+2026-07-13,Site 07,Executive,3,3,6
+2026-07-13,Site 07,Site performance,3,3,6
+2026-07-13,Site 08,Billing & receivables,3,2,2
+2026-07-13,Site 08,Deadlines & workload,3,1,2
+2026-07-13,Site 08,Executive,3,2,4
+2026-07-13,Site 08,Site performance,3,3,3
+2026-07-13,Site 09,Billing & receivables,3,1,2
+2026-07-13,Site 09,Deadlines & workload,3,1,1
+2026-07-13,Site 09,Executive,3,2,2
+2026-07-13,Site 09,Site performance,3,2,2
+2026-07-13,Site 10,Billing & receivables,3,1,2
+2026-07-13,Site 10,Deadlines & workload,3,1,2
+2026-07-13,Site 10,Executive,3,3,4
+2026-07-13,Site 10,Site performance,3,2,2
+2026-07-13,Site 11,Billing & receivables,3,2,6
+2026-07-13,Site 11,Deadlines & workload,3,2,2
+2026-07-13,Site 11,Executive,3,3,5
+2026-07-13,Site 11,Site performance,3,2,3
+2026-07-13,Site 12,Billing & receivables,3,2,2
+2026-07-13,Site 12,Deadlines & workload,3,2,6
+2026-07-13,Site 12,Executive,3,2,3
+2026-07-13,Site 12,Site performance,3,2,2
+2026-07-13,Site 13,Billing & receivables,3,1,1
+2026-07-13,Site 13,Deadlines & workload,3,3,4
+2026-07-13,Site 13,Executive,3,3,6
+2026-07-13,Site 13,Site performance,3,3,3
+2026-07-13,Site 14,Billing & receivables,3,2,3
+2026-07-13,Site 14,Deadlines & workload,3,2,7
+2026-07-13,Site 14,Executive,3,2,3
+2026-07-13,Site 14,Site performance,3,2,2
+2026-07-13,Site 15,Billing & receivables,3,1,2
+2026-07-13,Site 15,Deadlines & workload,3,2,2
+2026-07-13,Site 15,Executive,3,1,2
+2026-07-13,Site 15,Site performance,3,1,1
+2026-07-13,Site 16,Billing & receivables,3,1,3
+2026-07-13,Site 16,Deadlines & workload,3,3,3
+2026-07-13,Site 16,Executive,3,2,2
+2026-07-13,Site 16,Site performance,3,2,5
+2026-07-13,Site 17,Billing & receivables,3,1,3
+2026-07-13,Site 17,Deadlines & workload,3,1,1
+2026-07-13,Site 17,Executive,3,3,4
+2026-07-13,Site 17,Site performance,3,3,7
+2026-07-13,Site 18,Billing & receivables,3,1,1
+2026-07-13,Site 18,Deadlines & workload,3,2,5
+2026-07-13,Site 18,Executive,3,3,6
+2026-07-13,Site 18,Site performance,3,2,5
+2026-07-13,Site 19,Billing & receivables,3,3,4
+2026-07-13,Site 19,Deadlines & workload,3,2,2
+2026-07-13,Site 19,Executive,3,1,1
+2026-07-13,Site 19,Site performance,3,2,2
+2026-07-20,Site 01,Billing & receivables,3,3,4
+2026-07-20,Site 01,Deadlines & workload,3,3,4
+2026-07-20,Site 01,Executive,3,3,3
+2026-07-20,Site 01,Site performance,3,2,3
+2026-07-20,Site 02,Billing & receivables,3,2,3
+2026-07-20,Site 02,Deadlines & workload,3,2,4
+2026-07-20,Site 02,Executive,3,2,3
+2026-07-20,Site 02,Site performance,3,3,3
+2026-07-20,Site 03,Billing & receivables,3,1,2
+2026-07-20,Site 03,Deadlines & workload,3,3,4
+2026-07-20,Site 03,Executive,3,0,0
+2026-07-20,Site 03,Site performance,3,1,2
+2026-07-20,Site 04,Billing & receivables,3,2,4
+2026-07-20,Site 04,Deadlines & workload,3,3,6
+2026-07-20,Site 04,Executive,3,2,5
+2026-07-20,Site 04,Site performance,3,2,7
+2026-07-20,Site 05,Billing & receivables,3,1,2
+2026-07-20,Site 05,Deadlines & workload,3,2,3
+2026-07-20,Site 05,Executive,3,1,1
+2026-07-20,Site 05,Site performance,3,3,7
+2026-07-20,Site 06,Billing & receivables,3,2,2
+2026-07-20,Site 06,Deadlines & workload,3,2,2
+2026-07-20,Site 06,Executive,3,2,4
+2026-07-20,Site 06,Site performance,3,2,2
+2026-07-20,Site 07,Billing & receivables,3,2,3
+2026-07-20,Site 07,Deadlines & workload,3,1,2
+2026-07-20,Site 07,Executive,3,2,6
+2026-07-20,Site 07,Site performance,3,3,4
+2026-07-20,Site 08,Billing & receivables,3,2,2
+2026-07-20,Site 08,Deadlines & workload,3,2,2
+2026-07-20,Site 08,Executive,3,1,1
+2026-07-20,Site 08,Site performance,3,1,2
+2026-07-20,Site 09,Billing & receivables,3,3,3
+2026-07-20,Site 09,Deadlines & workload,3,2,2
+2026-07-20,Site 09,Executive,3,1,1
+2026-07-20,Site 09,Site performance,3,3,8
+2026-07-20,Site 10,Billing & receivables,3,2,4
+2026-07-20,Site 10,Deadlines & workload,3,2,3
+2026-07-20,Site 10,Executive,3,3,8
+2026-07-20,Site 10,Site performance,3,3,5
+2026-07-20,Site 11,Billing & receivables,3,2,4
+2026-07-20,Site 11,Deadlines & workload,3,2,3
+2026-07-20,Site 11,Executive,3,3,3
+2026-07-20,Site 11,Site performance,3,0,0
+2026-07-20,Site 12,Billing & receivables,3,1,1
+2026-07-20,Site 12,Deadlines & workload,3,3,6
+2026-07-20,Site 12,Executive,3,2,4
+2026-07-20,Site 12,Site performance,3,2,3
+2026-07-20,Site 13,Billing & receivables,3,3,5
+2026-07-20,Site 13,Deadlines & workload,3,3,4
+2026-07-20,Site 13,Executive,3,1,2
+2026-07-20,Site 13,Site performance,3,1,2
+2026-07-20,Site 14,Billing & receivables,3,3,3
+2026-07-20,Site 14,Deadlines & workload,3,1,1
+2026-07-20,Site 14,Executive,3,2,5
+2026-07-20,Site 14,Site performance,3,2,2
+2026-07-20,Site 15,Billing & receivables,3,3,4
+2026-07-20,Site 15,Deadlines & workload,3,0,0
+2026-07-20,Site 15,Executive,3,2,2
+2026-07-20,Site 15,Site performance,3,1,1
+2026-07-20,Site 16,Billing & receivables,3,2,2
+2026-07-20,Site 16,Deadlines & workload,3,2,3
+2026-07-20,Site 16,Executive,3,2,6
+2026-07-20,Site 16,Site performance,3,2,4
+2026-07-20,Site 17,Billing & receivables,3,1,2
+2026-07-20,Site 17,Deadlines & workload,3,2,3
+2026-07-20,Site 17,Executive,3,2,4
+2026-07-20,Site 17,Site performance,3,2,3
+2026-07-20,Site 18,Billing & receivables,3,3,5
+2026-07-20,Site 18,Deadlines & workload,3,2,3
+2026-07-20,Site 18,Executive,3,2,2
+2026-07-20,Site 18,Site performance,3,0,0
+2026-07-20,Site 19,Billing & receivables,3,2,2
+2026-07-20,Site 19,Deadlines & workload,3,3,4
+2026-07-20,Site 19,Executive,3,2,3
+2026-07-20,Site 19,Site performance,3,0,0
+2026-07-27,Site 01,Billing & receivables,3,3,8
+2026-07-27,Site 01,Deadlines & workload,3,2,2
+2026-07-27,Site 01,Executive,3,3,7
+2026-07-27,Site 01,Site performance,3,3,9
+2026-07-27,Site 02,Billing & receivables,3,2,2
+2026-07-27,Site 02,Deadlines & workload,3,2,4
+2026-07-27,Site 02,Executive,3,3,4
+2026-07-27,Site 02,Site performance,3,2,2
+2026-07-27,Site 03,Billing & receivables,3,3,6
+2026-07-27,Site 03,Deadlines & workload,3,2,6
+2026-07-27,Site 03,Executive,3,2,4
+2026-07-27,Site 03,Site performance,3,1,1
+2026-07-27,Site 04,Billing & receivables,3,1,3
+2026-07-27,Site 04,Deadlines & workload,3,3,6
+2026-07-27,Site 04,Executive,3,2,6
+2026-07-27,Site 04,Site performance,3,1,3
+2026-07-27,Site 05,Billing & receivables,3,2,2
+2026-07-27,Site 05,Deadlines & workload,3,2,3
+2026-07-27,Site 05,Executive,3,3,3
+2026-07-27,Site 05,Site performance,3,2,2
+2026-07-27,Site 06,Billing & receivables,3,2,2
+2026-07-27,Site 06,Deadlines & workload,3,0,0
+2026-07-27,Site 06,Executive,3,3,3
+2026-07-27,Site 06,Site performance,3,3,6
+2026-07-27,Site 07,Billing & receivables,3,1,1
+2026-07-27,Site 07,Deadlines & workload,3,2,2
+2026-07-27,Site 07,Executive,3,2,2
+2026-07-27,Site 07,Site performance,3,2,3
+2026-07-27,Site 08,Billing & receivables,3,1,4
+2026-07-27,Site 08,Deadlines & workload,3,2,5
+2026-07-27,Site 08,Executive,3,2,2
+2026-07-27,Site 08,Site performance,3,3,3
+2026-07-27,Site 09,Billing & receivables,3,1,3
+2026-07-27,Site 09,Deadlines & workload,3,0,0
+2026-07-27,Site 09,Executive,3,2,4
+2026-07-27,Site 09,Site performance,3,1,1
+2026-07-27,Site 10,Billing & receivables,3,2,6
+2026-07-27,Site 10,Deadlines & workload,3,1,1
+2026-07-27,Site 10,Executive,3,2,4
+2026-07-27,Site 10,Site performance,3,2,5
+2026-07-27,Site 11,Billing & receivables,3,1,2
+2026-07-27,Site 11,Deadlines & workload,3,2,3
+2026-07-27,Site 11,Executive,3,1,1
+2026-07-27,Site 11,Site performance,3,1,2
+2026-07-27,Site 12,Billing & receivables,3,1,2
+2026-07-27,Site 12,Deadlines & workload,3,1,1
+2026-07-27,Site 12,Executive,3,2,7
+2026-07-27,Site 12,Site performance,3,2,3
+2026-07-27,Site 13,Billing & receivables,3,1,2
+2026-07-27,Site 13,Deadlines & workload,3,2,4
+2026-07-27,Site 13,Executive,3,1,2
+2026-07-27,Site 13,Site performance,3,1,1
+2026-07-27,Site 14,Billing & receivables,3,2,2
+2026-07-27,Site 14,Deadlines & workload,3,1,2
+2026-07-27,Site 14,Executive,3,3,3
+2026-07-27,Site 14,Site performance,3,3,3
+2026-07-27,Site 15,Billing & receivables,3,1,1
+2026-07-27,Site 15,Deadlines & workload,3,1,1
+2026-07-27,Site 15,Executive,3,2,3
+2026-07-27,Site 15,Site performance,3,0,0
+2026-07-27,Site 16,Billing & receivables,3,1,1
+2026-07-27,Site 16,Deadlines & workload,3,2,3
+2026-07-27,Site 16,Executive,3,2,2
+2026-07-27,Site 16,Site performance,3,3,6
+2026-07-27,Site 17,Billing & receivables,3,1,1
+2026-07-27,Site 17,Deadlines & workload,3,2,4
+2026-07-27,Site 17,Executive,3,1,1
+2026-07-27,Site 17,Site performance,3,3,4
+2026-07-27,Site 18,Billing & receivables,3,3,4
+2026-07-27,Site 18,Deadlines & workload,3,2,2
+2026-07-27,Site 18,Executive,3,2,3
+2026-07-27,Site 18,Site performance,3,3,4
+2026-07-27,Site 19,Billing & receivables,3,2,2
+2026-07-27,Site 19,Deadlines & workload,3,1,2
+2026-07-27,Site 19,Executive,3,2,3
+2026-07-27,Site 19,Site performance,3,2,2
+2026-08-03,Site 01,Billing & receivables,3,3,3
+2026-08-03,Site 01,Deadlines & workload,3,3,4
+2026-08-03,Site 01,Executive,3,3,5
+2026-08-03,Site 01,Site performance,3,0,0
+2026-08-03,Site 02,Billing & receivables,3,3,4
+2026-08-03,Site 02,Deadlines & workload,3,2,2
+2026-08-03,Site 02,Executive,3,2,4
+2026-08-03,Site 02,Site performance,3,2,3
+2026-08-03,Site 03,Billing & receivables,3,2,4
+2026-08-03,Site 03,Deadlines & workload,3,2,3
+2026-08-03,Site 03,Executive,3,2,2
+2026-08-03,Site 03,Site performance,3,2,4
+2026-08-03,Site 04,Billing & receivables,3,2,3
+2026-08-03,Site 04,Deadlines & workload,3,3,12
+2026-08-03,Site 04,Executive,3,1,3
+2026-08-03,Site 04,Site performance,3,3,4
+2026-08-03,Site 05,Billing & receivables,3,1,3
+2026-08-03,Site 05,Deadlines & workload,3,3,5
+2026-08-03,Site 05,Executive,3,1,1
+2026-08-03,Site 05,Site performance,3,2,2
+2026-08-03,Site 06,Billing & receivables,3,1,5
+2026-08-03,Site 06,Deadlines & workload,3,3,3
+2026-08-03,Site 06,Executive,3,3,6
+2026-08-03,Site 06,Site performance,3,3,3
+2026-08-03,Site 07,Billing & receivables,3,1,1
+2026-08-03,Site 07,Deadlines & workload,3,2,4
+2026-08-03,Site 07,Executive,3,3,4
+2026-08-03,Site 07,Site performance,3,3,5
+2026-08-03,Site 08,Billing & receivables,3,1,1
+2026-08-03,Site 08,Deadlines & workload,3,2,3
+2026-08-03,Site 08,Executive,3,1,3
+2026-08-03,Site 08,Site performance,3,3,3
+2026-08-03,Site 09,Billing & receivables,3,0,0
+2026-08-03,Site 09,Deadlines & workload,3,1,1
+2026-08-03,Site 09,Executive,3,2,2
+2026-08-03,Site 09,Site performance,3,1,1
+2026-08-03,Site 10,Billing & receivables,3,2,6
+2026-08-03,Site 10,Deadlines & workload,3,2,4
+2026-08-03,Site 10,Executive,3,1,2
+2026-08-03,Site 10,Site performance,3,2,2
+2026-08-03,Site 11,Billing & receivables,3,2,3
+2026-08-03,Site 11,Deadlines & workload,3,2,3
+2026-08-03,Site 11,Executive,3,2,2
+2026-08-03,Site 11,Site performance,3,3,5
+2026-08-03,Site 12,Billing & receivables,3,2,2
+2026-08-03,Site 12,Deadlines & workload,3,3,8
+2026-08-03,Site 12,Executive,3,1,2
+2026-08-03,Site 12,Site performance,3,2,5
+2026-08-03,Site 13,Billing & receivables,3,1,2
+2026-08-03,Site 13,Deadlines & workload,3,3,4
+2026-08-03,Site 13,Executive,3,1,1
+2026-08-03,Site 13,Site performance,3,2,4
+2026-08-03,Site 14,Billing & receivables,3,1,1
+2026-08-03,Site 14,Deadlines & workload,3,3,3
+2026-08-03,Site 14,Executive,3,3,4
+2026-08-03,Site 14,Site performance,3,2,4
+2026-08-03,Site 15,Billing & receivables,3,3,5
+2026-08-03,Site 15,Deadlines & workload,3,2,6
+2026-08-03,Site 15,Executive,3,1,3
+2026-08-03,Site 15,Site performance,3,1,1
+2026-08-03,Site 16,Billing & receivables,3,2,3
+2026-08-03,Site 16,Deadlines & workload,3,1,1
+2026-08-03,Site 16,Executive,3,2,5
+2026-08-03,Site 16,Site performance,3,3,4
+2026-08-03,Site 17,Billing & receivables,3,2,4
+2026-08-03,Site 17,Deadlines & workload,3,3,7
+2026-08-03,Site 17,Executive,3,2,3
+2026-08-03,Site 17,Site performance,3,1,1
+2026-08-03,Site 18,Billing & receivables,3,1,1
+2026-08-03,Site 18,Deadlines & workload,3,2,5
+2026-08-03,Site 18,Executive,3,1,3
+2026-08-03,Site 18,Site performance,3,2,5
+2026-08-03,Site 19,Billing & receivables,3,3,3
+2026-08-03,Site 19,Deadlines & workload,3,2,2
+2026-08-03,Site 19,Executive,3,3,4
+2026-08-03,Site 19,Site performance,3,3,6
+2026-08-10,Site 01,Billing & receivables,3,2,2
+2026-08-10,Site 01,Deadlines & workload,3,3,6
+2026-08-10,Site 01,Executive,3,3,5
+2026-08-10,Site 01,Site performance,3,3,3
+2026-08-10,Site 02,Billing & receivables,3,1,1
+2026-08-10,Site 02,Deadlines & workload,3,3,4
+2026-08-10,Site 02,Executive,3,1,1
+2026-08-10,Site 02,Site performance,3,3,5
+2026-08-10,Site 03,Billing & receivables,3,2,6
+2026-08-10,Site 03,Deadlines & workload,3,3,5
+2026-08-10,Site 03,Executive,3,3,6
+2026-08-10,Site 03,Site performance,3,1,1
+2026-08-10,Site 04,Billing & receivables,3,2,4
+2026-08-10,Site 04,Deadlines & workload,3,0,0
+2026-08-10,Site 04,Executive,3,3,7
+2026-08-10,Site 04,Site performance,3,3,5
+2026-08-10,Site 05,Billing & receivables,3,1,1
+2026-08-10,Site 05,Deadlines & workload,3,2,3
+2026-08-10,Site 05,Executive,3,1,1
+2026-08-10,Site 05,Site performance,3,2,3
+2026-08-10,Site 06,Billing & receivables,3,1,1
+2026-08-10,Site 06,Deadlines & workload,3,3,9
+2026-08-10,Site 06,Executive,3,2,4
+2026-08-10,Site 06,Site performance,3,3,8
+2026-08-10,Site 07,Billing & receivables,3,3,7
+2026-08-10,Site 07,Deadlines & workload,3,1,2
+2026-08-10,Site 07,Executive,3,2,6
+2026-08-10,Site 07,Site performance,3,3,6
+2026-08-10,Site 08,Billing & receivables,3,1,2
+2026-08-10,Site 08,Deadlines & workload,3,0,0
+2026-08-10,Site 08,Executive,3,2,4
+2026-08-10,Site 08,Site performance,3,0,0
+2026-08-10,Site 09,Billing & receivables,3,3,3
+2026-08-10,Site 09,Deadlines & workload,3,3,5
+2026-08-10,Site 09,Executive,3,3,6
+2026-08-10,Site 09,Site performance,3,3,4
+2026-08-10,Site 10,Billing & receivables,3,3,5
+2026-08-10,Site 10,Deadlines & workload,3,3,5
+2026-08-10,Site 10,Executive,3,2,2
+2026-08-10,Site 10,Site performance,3,2,2
+2026-08-10,Site 11,Billing & receivables,3,3,5
+2026-08-10,Site 11,Deadlines & workload,3,3,4
+2026-08-10,Site 11,Executive,3,3,5
+2026-08-10,Site 11,Site performance,3,2,5
+2026-08-10,Site 12,Billing & receivables,3,1,2
+2026-08-10,Site 12,Deadlines & workload,3,3,6
+2026-08-10,Site 12,Executive,3,3,5
+2026-08-10,Site 12,Site performance,3,2,4
+2026-08-10,Site 13,Billing & receivables,3,1,2
+2026-08-10,Site 13,Deadlines & workload,3,1,3
+2026-08-10,Site 13,Executive,3,3,3
+2026-08-10,Site 13,Site performance,3,2,4
+2026-08-10,Site 14,Billing & receivables,3,2,6
+2026-08-10,Site 14,Deadlines & workload,3,1,1
+2026-08-10,Site 14,Executive,3,2,2
+2026-08-10,Site 14,Site performance,3,1,1
+2026-08-10,Site 15,Billing & receivables,3,2,5
+2026-08-10,Site 15,Deadlines & workload,3,1,1
+2026-08-10,Site 15,Executive,3,2,3
+2026-08-10,Site 15,Site performance,3,2,3
+2026-08-10,Site 16,Billing & receivables,3,2,5
+2026-08-10,Site 16,Deadlines & workload,3,3,6
+2026-08-10,Site 16,Executive,3,2,3
+2026-08-10,Site 16,Site performance,3,3,4
+2026-08-10,Site 17,Billing & receivables,3,3,6
+2026-08-10,Site 17,Deadlines & workload,3,0,0
+2026-08-10,Site 17,Executive,3,2,3
+2026-08-10,Site 17,Site performance,3,2,3
+2026-08-10,Site 18,Billing & receivables,3,1,2
+2026-08-10,Site 18,Deadlines & workload,3,1,1
+2026-08-10,Site 18,Executive,3,1,1
+2026-08-10,Site 18,Site performance,3,3,4
+2026-08-10,Site 19,Billing & receivables,3,3,4
+2026-08-10,Site 19,Deadlines & workload,3,3,7
+2026-08-10,Site 19,Executive,3,1,3
+2026-08-10,Site 19,Site performance,3,2,3
+2026-08-17,Site 01,Billing & receivables,3,3,4
+2026-08-17,Site 01,Deadlines & workload,3,2,3
+2026-08-17,Site 01,Executive,3,1,2
+2026-08-17,Site 01,Site performance,3,1,3
+2026-08-17,Site 02,Billing & receivables,3,1,2
+2026-08-17,Site 02,Deadlines & workload,3,2,2
+2026-08-17,Site 02,Executive,3,3,6
+2026-08-17,Site 02,Site performance,3,3,4
+2026-08-17,Site 03,Billing & receivables,3,2,3
+2026-08-17,Site 03,Deadlines & workload,3,3,3
+2026-08-17,Site 03,Executive,3,1,1
+2026-08-17,Site 03,Site performance,3,1,2
+2026-08-17,Site 04,Billing & receivables,3,1,2
+2026-08-17,Site 04,Deadlines & workload,3,1,2
+2026-08-17,Site 04,Executive,3,3,4
+2026-08-17,Site 04,Site performance,3,1,1
+2026-08-17,Site 05,Billing & receivables,3,1,2
+2026-08-17,Site 05,Deadlines & workload,3,1,1
+2026-08-17,Site 05,Executive,3,2,2
+2026-08-17,Site 05,Site performance,3,2,2
+2026-08-17,Site 06,Billing & receivables,3,3,7
+2026-08-17,Site 06,Deadlines & workload,3,2,3
+2026-08-17,Site 06,Executive,3,0,0
+2026-08-17,Site 06,Site performance,3,3,3
+2026-08-17,Site 07,Billing & receivables,3,2,5
+2026-08-17,Site 07,Deadlines & workload,3,2,3
+2026-08-17,Site 07,Executive,3,2,3
+2026-08-17,Site 07,Site performance,3,3,5
+2026-08-17,Site 08,Billing & receivables,3,3,5
+2026-08-17,Site 08,Deadlines & workload,3,1,1
+2026-08-17,Site 08,Executive,3,2,3
+2026-08-17,Site 08,Site performance,3,2,3
+2026-08-17,Site 09,Billing & receivables,3,3,6
+2026-08-17,Site 09,Deadlines & workload,3,2,2
+2026-08-17,Site 09,Executive,3,3,5
+2026-08-17,Site 09,Site performance,3,1,1
+2026-08-17,Site 10,Billing & receivables,3,3,3
+2026-08-17,Site 10,Deadlines & workload,3,2,4
+2026-08-17,Site 10,Executive,3,3,3
+2026-08-17,Site 10,Site performance,3,2,4
+2026-08-17,Site 11,Billing & receivables,3,2,2
+2026-08-17,Site 11,Deadlines & workload,3,2,2
+2026-08-17,Site 11,Executive,3,2,2
+2026-08-17,Site 11,Site performance,3,3,5
+2026-08-17,Site 12,Billing & receivables,3,2,4
+2026-08-17,Site 12,Deadlines & workload,3,3,3
+2026-08-17,Site 12,Executive,3,3,6
+2026-08-17,Site 12,Site performance,3,3,6
+2026-08-17,Site 13,Billing & receivables,3,1,1
+2026-08-17,Site 13,Deadlines & workload,3,1,3
+2026-08-17,Site 13,Executive,3,2,4
+2026-08-17,Site 13,Site performance,3,2,5
+2026-08-17,Site 14,Billing & receivables,3,2,3
+2026-08-17,Site 14,Deadlines & workload,3,2,4
+2026-08-17,Site 14,Executive,3,1,3
+2026-08-17,Site 14,Site performance,3,2,4
+2026-08-17,Site 15,Billing & receivables,3,2,2
+2026-08-17,Site 15,Deadlines & workload,3,1,1
+2026-08-17,Site 15,Executive,3,2,3
+2026-08-17,Site 15,Site performance,3,3,5
+2026-08-17,Site 16,Billing & receivables,3,3,4
+2026-08-17,Site 16,Deadlines & workload,3,2,2
+2026-08-17,Site 16,Executive,3,3,5
+2026-08-17,Site 16,Site performance,3,2,4
+2026-08-17,Site 17,Billing & receivables,3,1,2
+2026-08-17,Site 17,Deadlines & workload,3,3,5
+2026-08-17,Site 17,Executive,3,1,1
+2026-08-17,Site 17,Site performance,3,2,2
+2026-08-17,Site 18,Billing & receivables,3,3,4
+2026-08-17,Site 18,Deadlines & workload,3,2,4
+2026-08-17,Site 18,Executive,3,2,4
+2026-08-17,Site 18,Site performance,3,0,0
+2026-08-17,Site 19,Billing & receivables,3,1,1
+2026-08-17,Site 19,Deadlines & workload,3,2,5
+2026-08-17,Site 19,Executive,3,2,3
+2026-08-17,Site 19,Site performance,3,2,5
+2026-08-24,Site 01,Billing & receivables,3,3,5
+2026-08-24,Site 01,Deadlines & workload,3,3,8
+2026-08-24,Site 01,Executive,3,3,5
+2026-08-24,Site 01,Site performance,3,2,4
+2026-08-24,Site 02,Billing & receivables,3,1,1
+2026-08-24,Site 02,Deadlines & workload,3,3,6
+2026-08-24,Site 02,Executive,3,2,2
+2026-08-24,Site 02,Site performance,3,3,7
+2026-08-24,Site 03,Billing & receivables,3,1,2
+2026-08-24,Site 03,Deadlines & workload,3,1,1
+2026-08-24,Site 03,Executive,3,3,3
+2026-08-24,Site 03,Site performance,3,2,7
+2026-08-24,Site 04,Billing & receivables,3,2,2
+2026-08-24,Site 04,Deadlines & workload,3,2,7
+2026-08-24,Site 04,Executive,3,2,5
+2026-08-24,Site 04,Site performance,3,2,4
+2026-08-24,Site 05,Billing & receivables,3,1,1
+2026-08-24,Site 05,Deadlines & workload,3,3,5
+2026-08-24,Site 05,Executive,3,3,5
+2026-08-24,Site 05,Site performance,3,2,3
+2026-08-24,Site 06,Billing & receivables,3,1,1
+2026-08-24,Site 06,Deadlines & workload,3,2,2
+2026-08-24,Site 06,Executive,3,3,5
+2026-08-24,Site 06,Site performance,3,3,6
+2026-08-24,Site 07,Billing & receivables,3,1,1
+2026-08-24,Site 07,Deadlines & workload,3,0,0
+2026-08-24,Site 07,Executive,3,2,3
+2026-08-24,Site 07,Site performance,3,2,5
+2026-08-24,Site 08,Billing & receivables,3,3,6
+2026-08-24,Site 08,Deadlines & workload,3,1,2
+2026-08-24,Site 08,Executive,3,3,5
+2026-08-24,Site 08,Site performance,3,2,2
+2026-08-24,Site 09,Billing & receivables,3,2,3
+2026-08-24,Site 09,Deadlines & workload,3,3,4
+2026-08-24,Site 09,Executive,3,2,2
+2026-08-24,Site 09,Site performance,3,1,1
+2026-08-24,Site 10,Billing & receivables,3,2,6
+2026-08-24,Site 10,Deadlines & workload,3,2,2
+2026-08-24,Site 10,Executive,3,2,5
+2026-08-24,Site 10,Site performance,3,2,2
+2026-08-24,Site 11,Billing & receivables,3,1,1
+2026-08-24,Site 11,Deadlines & workload,3,2,4
+2026-08-24,Site 11,Executive,3,1,2
+2026-08-24,Site 11,Site performance,3,2,3
+2026-08-24,Site 12,Billing & receivables,3,2,4
+2026-08-24,Site 12,Deadlines & workload,3,3,8
+2026-08-24,Site 12,Executive,3,2,4
+2026-08-24,Site 12,Site performance,3,3,3
+2026-08-24,Site 13,Billing & receivables,3,2,6
+2026-08-24,Site 13,Deadlines & workload,3,3,3
+2026-08-24,Site 13,Executive,3,3,7
+2026-08-24,Site 13,Site performance,3,1,2
+2026-08-24,Site 14,Billing & receivables,3,2,2
+2026-08-24,Site 14,Deadlines & workload,3,0,0
+2026-08-24,Site 14,Executive,3,2,3
+2026-08-24,Site 14,Site performance,3,2,3
+2026-08-24,Site 15,Billing & receivables,3,1,3
+2026-08-24,Site 15,Deadlines & workload,3,1,1
+2026-08-24,Site 15,Executive,3,1,1
+2026-08-24,Site 15,Site performance,3,1,2
+2026-08-24,Site 16,Billing & receivables,3,1,1
+2026-08-24,Site 16,Deadlines & workload,3,2,5
+2026-08-24,Site 16,Executive,3,2,5
+2026-08-24,Site 16,Site performance,3,2,4
+2026-08-24,Site 17,Billing & receivables,3,1,1
+2026-08-24,Site 17,Deadlines & workload,3,3,4
+2026-08-24,Site 17,Executive,3,1,2
+2026-08-24,Site 17,Site performance,3,1,1
+2026-08-24,Site 18,Billing & receivables,3,0,0
+2026-08-24,Site 18,Deadlines & workload,3,3,4
+2026-08-24,Site 18,Executive,3,3,5
+2026-08-24,Site 18,Site performance,3,3,3
+2026-08-24,Site 19,Billing & receivables,3,3,4
+2026-08-24,Site 19,Deadlines & workload,3,2,4
+2026-08-24,Site 19,Executive,3,3,4
+2026-08-24,Site 19,Site performance,3,2,3
+2026-08-31,Site 01,Billing & receivables,3,2,3
+2026-08-31,Site 01,Deadlines & workload,3,3,3
+2026-08-31,Site 01,Executive,3,1,3
+2026-08-31,Site 01,Site performance,3,3,7
+2026-08-31,Site 02,Billing & receivables,3,2,4
+2026-08-31,Site 02,Deadlines & workload,3,1,1
+2026-08-31,Site 02,Executive,3,3,5
+2026-08-31,Site 02,Site performance,3,1,1
+2026-08-31,Site 03,Billing & receivables,3,2,2
+2026-08-31,Site 03,Deadlines & workload,3,2,6
+2026-08-31,Site 03,Executive,3,1,1
+2026-08-31,Site 03,Site performance,3,3,6
+2026-08-31,Site 04,Billing & receivables,3,1,2
+2026-08-31,Site 04,Deadlines & workload,3,3,7
+2026-08-31,Site 04,Executive,3,3,9
+2026-08-31,Site 04,Site performance,3,2,3
+2026-08-31,Site 05,Billing & receivables,3,2,2
+2026-08-31,Site 05,Deadlines & workload,3,3,7
+2026-08-31,Site 05,Executive,3,2,2
+2026-08-31,Site 05,Site performance,3,2,2
+2026-08-31,Site 06,Billing & receivables,3,1,1
+2026-08-31,Site 06,Deadlines & workload,3,2,3
+2026-08-31,Site 06,Executive,3,3,4
+2026-08-31,Site 06,Site performance,3,0,0
+2026-08-31,Site 07,Billing & receivables,3,3,4
+2026-08-31,Site 07,Deadlines & workload,3,1,1
+2026-08-31,Site 07,Executive,3,1,3
+2026-08-31,Site 07,Site performance,3,1,1
+2026-08-31,Site 08,Billing & receivables,3,1,1
+2026-08-31,Site 08,Deadlines & workload,3,0,0
+2026-08-31,Site 08,Executive,3,2,2
+2026-08-31,Site 08,Site performance,3,0,0
+2026-08-31,Site 09,Billing & receivables,3,0,0
+2026-08-31,Site 09,Deadlines & workload,3,2,3
+2026-08-31,Site 09,Executive,3,2,3
+2026-08-31,Site 09,Site performance,3,3,4
+2026-08-31,Site 10,Billing & receivables,3,3,6
+2026-08-31,Site 10,Deadlines & workload,3,2,4
+2026-08-31,Site 10,Executive,3,3,6
+2026-08-31,Site 10,Site performance,3,2,3
+2026-08-31,Site 11,Billing & receivables,3,3,5
+2026-08-31,Site 11,Deadlines & workload,3,1,2
+2026-08-31,Site 11,Executive,3,2,2
+2026-08-31,Site 11,Site performance,3,2,3
+2026-08-31,Site 12,Billing & receivables,3,1,1
+2026-08-31,Site 12,Deadlines & workload,3,1,1
+2026-08-31,Site 12,Executive,3,2,3
+2026-08-31,Site 12,Site performance,3,0,0
+2026-08-31,Site 13,Billing & receivables,3,3,3
+2026-08-31,Site 13,Deadlines & workload,3,2,3
+2026-08-31,Site 13,Executive,3,2,5
+2026-08-31,Site 13,Site performance,3,1,2
+2026-08-31,Site 14,Billing & receivables,3,2,3
+2026-08-31,Site 14,Deadlines & workload,3,2,3
+2026-08-31,Site 14,Executive,3,2,4
+2026-08-31,Site 14,Site performance,3,1,1
+2026-08-31,Site 15,Billing & receivables,3,3,3
+2026-08-31,Site 15,Deadlines & workload,3,1,4
+2026-08-31,Site 15,Executive,3,2,3
+2026-08-31,Site 15,Site performance,3,1,3
+2026-08-31,Site 16,Billing & receivables,3,1,2
+2026-08-31,Site 16,Deadlines & workload,3,1,2
+2026-08-31,Site 16,Executive,3,3,6
+2026-08-31,Site 16,Site performance,3,3,6
+2026-08-31,Site 17,Billing & receivables,3,2,4
+2026-08-31,Site 17,Deadlines & workload,3,3,6
+2026-08-31,Site 17,Executive,3,1,1
+2026-08-31,Site 17,Site performance,3,2,4
+2026-08-31,Site 18,Billing & receivables,3,2,4
+2026-08-31,Site 18,Deadlines & workload,3,3,5
+2026-08-31,Site 18,Executive,3,2,3
+2026-08-31,Site 18,Site performance,3,2,5
+2026-08-31,Site 19,Billing & receivables,3,3,5
+2026-08-31,Site 19,Deadlines & workload,3,3,4
+2026-08-31,Site 19,Executive,3,3,4
+2026-08-31,Site 19,Site performance,3,2,4
+2026-09-07,Site 01,Billing & receivables,3,1,2
+2026-09-07,Site 01,Deadlines & workload,3,2,3
+2026-09-07,Site 01,Executive,3,2,4
+2026-09-07,Site 01,Site performance,3,2,4
+2026-09-07,Site 02,Billing & receivables,3,3,5
+2026-09-07,Site 02,Deadlines & workload,3,3,4
+2026-09-07,Site 02,Executive,3,3,6
+2026-09-07,Site 02,Site performance,3,2,4
+2026-09-07,Site 03,Billing & receivables,3,2,2
+2026-09-07,Site 03,Deadlines & workload,3,1,1
+2026-09-07,Site 03,Executive,3,2,2
+2026-09-07,Site 03,Site performance,3,2,2
+2026-09-07,Site 04,Billing & receivables,3,2,3
+2026-09-07,Site 04,Deadlines & workload,3,2,2
+2026-09-07,Site 04,Executive,3,3,4
+2026-09-07,Site 04,Site performance,3,2,6
+2026-09-07,Site 05,Billing & receivables,3,2,3
+2026-09-07,Site 05,Deadlines & workload,3,2,3
+2026-09-07,Site 05,Executive,3,2,5
+2026-09-07,Site 05,Site performance,3,2,2
+2026-09-07,Site 06,Billing & receivables,3,2,2
+2026-09-07,Site 06,Deadlines & workload,3,1,1
+2026-09-07,Site 06,Executive,3,1,1
+2026-09-07,Site 06,Site performance,3,3,4
+2026-09-07,Site 07,Billing & receivables,3,2,5
+2026-09-07,Site 07,Deadlines & workload,3,1,2
+2026-09-07,Site 07,Executive,3,3,5
+2026-09-07,Site 07,Site performance,3,2,2
+2026-09-07,Site 08,Billing & receivables,3,2,2
+2026-09-07,Site 08,Deadlines & workload,3,2,4
+2026-09-07,Site 08,Executive,3,1,1
+2026-09-07,Site 08,Site performance,3,2,4
+2026-09-07,Site 09,Billing & receivables,3,3,7
+2026-09-07,Site 09,Deadlines & workload,3,1,2
+2026-09-07,Site 09,Executive,3,2,3
+2026-09-07,Site 09,Site performance,3,2,3
+2026-09-07,Site 10,Billing & receivables,3,3,4
+2026-09-07,Site 10,Deadlines & workload,3,1,1
+2026-09-07,Site 10,Executive,3,2,3
+2026-09-07,Site 10,Site performance,3,2,3
+2026-09-07,Site 11,Billing & receivables,3,3,4
+2026-09-07,Site 11,Deadlines & workload,3,2,3
+2026-09-07,Site 11,Executive,3,3,6
+2026-09-07,Site 11,Site performance,3,3,7
+2026-09-07,Site 12,Billing & receivables,3,3,6
+2026-09-07,Site 12,Deadlines & workload,3,3,9
+2026-09-07,Site 12,Executive,3,2,3
+2026-09-07,Site 12,Site performance,3,2,3
+2026-09-07,Site 13,Billing & receivables,3,3,5
+2026-09-07,Site 13,Deadlines & workload,3,0,0
+2026-09-07,Site 13,Executive,3,2,3
+2026-09-07,Site 13,Site performance,3,1,3
+2026-09-07,Site 14,Billing & receivables,3,1,1
+2026-09-07,Site 14,Deadlines & workload,3,2,4
+2026-09-07,Site 14,Executive,3,2,2
+2026-09-07,Site 14,Site performance,3,3,4
+2026-09-07,Site 15,Billing & receivables,3,2,4
+2026-09-07,Site 15,Deadlines & workload,3,2,2
+2026-09-07,Site 15,Executive,3,3,4
+2026-09-07,Site 15,Site performance,3,2,2
+2026-09-07,Site 16,Billing & receivables,3,1,2
+2026-09-07,Site 16,Deadlines & workload,3,3,5
+2026-09-07,Site 16,Executive,3,3,5
+2026-09-07,Site 16,Site performance,3,2,3
+2026-09-07,Site 17,Billing & receivables,3,3,4
+2026-09-07,Site 17,Deadlines & workload,3,2,2
+2026-09-07,Site 17,Executive,3,2,4
+2026-09-07,Site 17,Site performance,3,3,3
+2026-09-07,Site 18,Billing & receivables,3,2,2
+2026-09-07,Site 18,Deadlines & workload,3,2,2
+2026-09-07,Site 18,Executive,3,2,4
+2026-09-07,Site 18,Site performance,3,1,3
+2026-09-07,Site 19,Billing & receivables,3,2,3
+2026-09-07,Site 19,Deadlines & workload,3,2,2
+2026-09-07,Site 19,Executive,3,2,6
+2026-09-07,Site 19,Site performance,3,1,3
+2026-09-14,Site 01,Billing & receivables,3,1,1
+2026-09-14,Site 01,Deadlines & workload,3,2,2
+2026-09-14,Site 01,Executive,3,3,7
+2026-09-14,Site 01,Site performance,3,2,5
+2026-09-14,Site 02,Billing & receivables,3,3,4
+2026-09-14,Site 02,Deadlines & workload,3,1,2
+2026-09-14,Site 02,Executive,3,2,3
+2026-09-14,Site 02,Site performance,3,3,6
+2026-09-14,Site 03,Billing & receivables,3,1,1
+2026-09-14,Site 03,Deadlines & workload,3,2,2
+2026-09-14,Site 03,Executive,3,1,1
+2026-09-14,Site 03,Site performance,3,1,2
+2026-09-14,Site 04,Billing & receivables,3,3,4
+2026-09-14,Site 04,Deadlines & workload,3,3,7
+2026-09-14,Site 04,Executive,3,3,4
+2026-09-14,Site 04,Site performance,3,2,4
+2026-09-14,Site 05,Billing & receivables,3,2,3
+2026-09-14,Site 05,Deadlines & workload,3,3,4
+2026-09-14,Site 05,Executive,3,3,6
+2026-09-14,Site 05,Site performance,3,3,4
+2026-09-14,Site 06,Billing & receivables,3,2,2
+2026-09-14,Site 06,Deadlines & workload,3,2,2
+2026-09-14,Site 06,Executive,3,3,3
+2026-09-14,Site 06,Site performance,3,3,12
+2026-09-14,Site 07,Billing & receivables,3,2,3
+2026-09-14,Site 07,Deadlines & workload,3,2,4
+2026-09-14,Site 07,Executive,3,2,3
+2026-09-14,Site 07,Site performance,3,2,2
+2026-09-14,Site 08,Billing & receivables,3,2,3
+2026-09-14,Site 08,Deadlines & workload,3,2,3
+2026-09-14,Site 08,Executive,3,3,5
+2026-09-14,Site 08,Site performance,3,2,4
+2026-09-14,Site 09,Billing & receivables,3,1,1
+2026-09-14,Site 09,Deadlines & workload,3,2,3
+2026-09-14,Site 09,Executive,3,1,2
+2026-09-14,Site 09,Site performance,3,2,3
+2026-09-14,Site 10,Billing & receivables,3,1,3
+2026-09-14,Site 10,Deadlines & workload,3,2,7
+2026-09-14,Site 10,Executive,3,3,4
+2026-09-14,Site 10,Site performance,3,2,3
+2026-09-14,Site 11,Billing & receivables,3,3,4
+2026-09-14,Site 11,Deadlines & workload,3,0,0
+2026-09-14,Site 11,Executive,3,2,6
+2026-09-14,Site 11,Site performance,3,3,5
+2026-09-14,Site 12,Billing & receivables,3,3,5
+2026-09-14,Site 12,Deadlines & workload,3,2,2
+2026-09-14,Site 12,Executive,3,2,4
+2026-09-14,Site 12,Site performance,3,1,1
+2026-09-14,Site 13,Billing & receivables,3,2,3
+2026-09-14,Site 13,Deadlines & workload,3,1,1
+2026-09-14,Site 13,Executive,3,2,4
+2026-09-14,Site 13,Site performance,3,2,4
+2026-09-14,Site 14,Billing & receivables,3,2,3
+2026-09-14,Site 14,Deadlines & workload,3,1,1
+2026-09-14,Site 14,Executive,3,1,1
+2026-09-14,Site 14,Site performance,3,2,3
+2026-09-14,Site 15,Billing & receivables,3,2,3
+2026-09-14,Site 15,Deadlines & workload,3,2,2
+2026-09-14,Site 15,Executive,3,2,2
+2026-09-14,Site 15,Site performance,3,3,3
+2026-09-14,Site 16,Billing & receivables,3,2,2
+2026-09-14,Site 16,Deadlines & workload,3,1,1
+2026-09-14,Site 16,Executive,3,3,4
+2026-09-14,Site 16,Site performance,3,2,3
+2026-09-14,Site 17,Billing & receivables,3,2,2
+2026-09-14,Site 17,Deadlines & workload,3,2,2
+2026-09-14,Site 17,Executive,3,1,1
+2026-09-14,Site 17,Site performance,3,2,5
+2026-09-14,Site 18,Billing & receivables,3,3,7
+2026-09-14,Site 18,Deadlines & workload,3,3,4
+2026-09-14,Site 18,Executive,3,2,4
+2026-09-14,Site 18,Site performance,3,1,1
+2026-09-14,Site 19,Billing & receivables,3,3,4
+2026-09-14,Site 19,Deadlines & workload,3,2,4
+2026-09-14,Site 19,Executive,3,2,2
+2026-09-14,Site 19,Site performance,3,3,4
+2026-09-21,Site 01,Billing & receivables,3,1,1
+2026-09-21,Site 01,Deadlines & workload,3,1,2
+2026-09-21,Site 01,Executive,3,2,3
+2026-09-21,Site 01,Site performance,3,3,4
+2026-09-21,Site 02,Billing & receivables,3,2,5
+2026-09-21,Site 02,Deadlines & workload,3,1,5
+2026-09-21,Site 02,Executive,3,3,4
+2026-09-21,Site 02,Site performance,3,2,4
+2026-09-21,Site 03,Billing & receivables,3,2,5
+2026-09-21,Site 03,Deadlines & workload,3,3,5
+2026-09-21,Site 03,Executive,3,3,3
+2026-09-21,Site 03,Site performance,3,2,6
+2026-09-21,Site 04,Billing & receivables,3,3,9
+2026-09-21,Site 04,Deadlines & workload,3,3,6
+2026-09-21,Site 04,Executive,3,3,4
+2026-09-21,Site 04,Site performance,3,3,9
+2026-09-21,Site 05,Billing & receivables,3,3,6
+2026-09-21,Site 05,Deadlines & workload,3,3,4
+2026-09-21,Site 05,Executive,3,3,7
+2026-09-21,Site 05,Site performance,3,3,6
+2026-09-21,Site 06,Billing & receivables,3,0,0
+2026-09-21,Site 06,Deadlines & workload,3,3,9
+2026-09-21,Site 06,Executive,3,3,4
+2026-09-21,Site 06,Site performance,3,1,2
+2026-09-21,Site 07,Billing & receivables,3,2,4
+2026-09-21,Site 07,Deadlines & workload,3,2,2
+2026-09-21,Site 07,Executive,3,2,3
+2026-09-21,Site 07,Site performance,3,2,2
+2026-09-21,Site 08,Billing & receivables,3,2,4
+2026-09-21,Site 08,Deadlines & workload,3,2,2
+2026-09-21,Site 08,Executive,3,1,1
+2026-09-21,Site 08,Site performance,3,2,2
+2026-09-21,Site 09,Billing & receivables,3,1,1
+2026-09-21,Site 09,Deadlines & workload,3,3,6
+2026-09-21,Site 09,Executive,3,3,8
+2026-09-21,Site 09,Site performance,3,2,2
+2026-09-21,Site 10,Billing & receivables,3,3,4
+2026-09-21,Site 10,Deadlines & workload,3,3,5
+2026-09-21,Site 10,Executive,3,2,2
+2026-09-21,Site 10,Site performance,3,1,3
+2026-09-21,Site 11,Billing & receivables,3,1,2
+2026-09-21,Site 11,Deadlines & workload,3,3,8
+2026-09-21,Site 11,Executive,3,2,6
+2026-09-21,Site 11,Site performance,3,2,4
+2026-09-21,Site 12,Billing & receivables,3,3,5
+2026-09-21,Site 12,Deadlines & workload,3,2,6
+2026-09-21,Site 12,Executive,3,3,5
+2026-09-21,Site 12,Site performance,3,1,2
+2026-09-21,Site 13,Billing & receivables,3,1,1
+2026-09-21,Site 13,Deadlines & workload,3,3,4
+2026-09-21,Site 13,Executive,3,2,2
+2026-09-21,Site 13,Site performance,3,2,3
+2026-09-21,Site 14,Billing & receivables,3,2,3
+2026-09-21,Site 14,Deadlines & workload,3,2,5
+2026-09-21,Site 14,Executive,3,2,3
+2026-09-21,Site 14,Site performance,3,2,4
+2026-09-21,Site 15,Billing & receivables,3,2,2
+2026-09-21,Site 15,Deadlines & workload,3,2,5
+2026-09-21,Site 15,Executive,3,2,4
+2026-09-21,Site 15,Site performance,3,2,2
+2026-09-21,Site 16,Billing & receivables,3,3,3
+2026-09-21,Site 16,Deadlines & workload,3,2,5
+2026-09-21,Site 16,Executive,3,1,3
+2026-09-21,Site 16,Site performance,3,1,1
+2026-09-21,Site 17,Billing & receivables,3,2,2
+2026-09-21,Site 17,Deadlines & workload,3,2,2
+2026-09-21,Site 17,Executive,3,1,3
+2026-09-21,Site 17,Site performance,3,2,3
+2026-09-21,Site 18,Billing & receivables,3,2,5
+2026-09-21,Site 18,Deadlines & workload,3,2,5
+2026-09-21,Site 18,Executive,3,0,0
+2026-09-21,Site 18,Site performance,3,2,7
+2026-09-21,Site 19,Billing & receivables,3,3,4
+2026-09-21,Site 19,Deadlines & workload,3,2,4
+2026-09-21,Site 19,Executive,3,2,3
+2026-09-21,Site 19,Site performance,3,2,3
+2026-09-28,Site 01,Billing & receivables,3,2,5
+2026-09-28,Site 01,Deadlines & workload,3,3,4
+2026-09-28,Site 01,Executive,3,2,3
+2026-09-28,Site 01,Site performance,3,1,1
+2026-09-28,Site 02,Billing & receivables,3,2,3
+2026-09-28,Site 02,Deadlines & workload,3,3,6
+2026-09-28,Site 02,Executive,3,2,2
+2026-09-28,Site 02,Site performance,3,3,5
+2026-09-28,Site 03,Billing & receivables,3,3,4
+2026-09-28,Site 03,Deadlines & workload,3,2,2
+2026-09-28,Site 03,Executive,3,1,1
+2026-09-28,Site 03,Site performance,3,3,4
+2026-09-28,Site 04,Billing & receivables,3,2,3
+2026-09-28,Site 04,Deadlines & workload,3,3,5
+2026-09-28,Site 04,Executive,3,1,3
+2026-09-28,Site 04,Site performance,3,3,6
+2026-09-28,Site 05,Billing & receivables,3,3,4
+2026-09-28,Site 05,Deadlines & workload,3,1,1
+2026-09-28,Site 05,Executive,3,3,3
+2026-09-28,Site 05,Site performance,3,2,5
+2026-09-28,Site 06,Billing & receivables,3,2,4
+2026-09-28,Site 06,Deadlines & workload,3,2,2
+2026-09-28,Site 06,Executive,3,3,4
+2026-09-28,Site 06,Site performance,3,2,2
+2026-09-28,Site 07,Billing & receivables,3,3,5
+2026-09-28,Site 07,Deadlines & workload,3,0,0
+2026-09-28,Site 07,Executive,3,2,3
+2026-09-28,Site 07,Site performance,3,2,3
+2026-09-28,Site 08,Billing & receivables,3,0,0
+2026-09-28,Site 08,Deadlines & workload,3,2,2
+2026-09-28,Site 08,Executive,3,2,2
+2026-09-28,Site 08,Site performance,3,1,1
+2026-09-28,Site 09,Billing & receivables,3,2,4
+2026-09-28,Site 09,Deadlines & workload,3,0,0
+2026-09-28,Site 09,Executive,3,1,2
+2026-09-28,Site 09,Site performance,3,0,0
+2026-09-28,Site 10,Billing & receivables,3,2,2
+2026-09-28,Site 10,Deadlines & workload,3,3,4
+2026-09-28,Site 10,Executive,3,2,3
+2026-09-28,Site 10,Site performance,3,3,4
+2026-09-28,Site 11,Billing & receivables,3,3,9
+2026-09-28,Site 11,Deadlines & workload,3,2,5
+2026-09-28,Site 11,Executive,3,1,3
+2026-09-28,Site 11,Site performance,3,3,3
+2026-09-28,Site 12,Billing & receivables,3,2,4
+2026-09-28,Site 12,Deadlines & workload,3,2,2
+2026-09-28,Site 12,Executive,3,3,4
+2026-09-28,Site 12,Site performance,3,3,4
+2026-09-28,Site 13,Billing & receivables,3,3,5
+2026-09-28,Site 13,Deadlines & workload,3,2,6
+2026-09-28,Site 13,Executive,3,2,3
+2026-09-28,Site 13,Site performance,3,3,5
+2026-09-28,Site 14,Billing & receivables,3,2,4
+2026-09-28,Site 14,Deadlines & workload,3,1,2
+2026-09-28,Site 14,Executive,3,3,5
+2026-09-28,Site 14,Site performance,3,1,1
+2026-09-28,Site 15,Billing & receivables,3,2,2
+2026-09-28,Site 15,Deadlines & workload,3,3,5
+2026-09-28,Site 15,Executive,3,3,5
+2026-09-28,Site 15,Site performance,3,0,0
+2026-09-28,Site 16,Billing & receivables,3,2,3
+2026-09-28,Site 16,Deadlines & workload,3,3,6
+2026-09-28,Site 16,Executive,3,2,3
+2026-09-28,Site 16,Site performance,3,2,3
+2026-09-28,Site 17,Billing & receivables,3,2,4
+2026-09-28,Site 17,Deadlines & workload,3,2,3
+2026-09-28,Site 17,Executive,3,2,3
+2026-09-28,Site 17,Site performance,3,1,1
+2026-09-28,Site 18,Billing & receivables,3,2,2
+2026-09-28,Site 18,Deadlines & workload,3,2,4
+2026-09-28,Site 18,Executive,3,1,2
+2026-09-28,Site 18,Site performance,3,3,5
+2026-09-28,Site 19,Billing & receivables,3,2,2
+2026-09-28,Site 19,Deadlines & workload,3,1,2
+2026-09-28,Site 19,Executive,3,1,1
+2026-09-28,Site 19,Site performance,3,2,3
+2026-10-05,Site 01,Billing & receivables,3,1,3
+2026-10-05,Site 01,Deadlines & workload,3,3,5
+2026-10-05,Site 01,Executive,3,3,8
+2026-10-05,Site 01,Site performance,3,3,3
+2026-10-05,Site 02,Billing & receivables,3,1,2
+2026-10-05,Site 02,Deadlines & workload,3,1,2
+2026-10-05,Site 02,Executive,3,3,4
+2026-10-05,Site 02,Site performance,3,3,4
+2026-10-05,Site 03,Billing & receivables,3,3,5
+2026-10-05,Site 03,Deadlines & workload,3,2,2
+2026-10-05,Site 03,Executive,3,1,1
+2026-10-05,Site 03,Site performance,3,1,1
+2026-10-05,Site 04,Billing & receivables,3,3,5
+2026-10-05,Site 04,Deadlines & workload,3,2,4
+2026-10-05,Site 04,Executive,3,2,3
+2026-10-05,Site 04,Site performance,3,2,3
+2026-10-05,Site 05,Billing & receivables,3,3,5
+2026-10-05,Site 05,Deadlines & workload,3,2,2
+2026-10-05,Site 05,Executive,3,0,0
+2026-10-05,Site 05,Site performance,3,1,1
+2026-10-05,Site 06,Billing & receivables,3,2,4
+2026-10-05,Site 06,Deadlines & workload,3,1,2
+2026-10-05,Site 06,Executive,3,3,4
+2026-10-05,Site 06,Site performance,3,1,1
+2026-10-05,Site 07,Billing & receivables,3,1,3
+2026-10-05,Site 07,Deadlines & workload,3,1,1
+2026-10-05,Site 07,Executive,3,2,4
+2026-10-05,Site 07,Site performance,3,0,0
+2026-10-05,Site 08,Billing & receivables,3,2,2
+2026-10-05,Site 08,Deadlines & workload,3,2,3
+2026-10-05,Site 08,Executive,3,1,1
+2026-10-05,Site 08,Site performance,3,0,0
+2026-10-05,Site 09,Billing & receivables,3,2,2
+2026-10-05,Site 09,Deadlines & workload,3,1,2
+2026-10-05,Site 09,Executive,3,2,3
+2026-10-05,Site 09,Site performance,3,1,1
+2026-10-05,Site 10,Billing & receivables,3,3,5
+2026-10-05,Site 10,Deadlines & workload,3,2,2
+2026-10-05,Site 10,Executive,3,3,3
+2026-10-05,Site 10,Site performance,3,2,2
+2026-10-05,Site 11,Billing & receivables,3,2,2
+2026-10-05,Site 11,Deadlines & workload,3,2,4
+2026-10-05,Site 11,Executive,3,2,2
+2026-10-05,Site 11,Site performance,3,2,3
+2026-10-05,Site 12,Billing & receivables,3,3,8
+2026-10-05,Site 12,Deadlines & workload,3,3,5
+2026-10-05,Site 12,Executive,3,1,1
+2026-10-05,Site 12,Site performance,3,0,0
+2026-10-05,Site 13,Billing & receivables,3,3,8
+2026-10-05,Site 13,Deadlines & workload,3,1,1
+2026-10-05,Site 13,Executive,3,3,5
+2026-10-05,Site 13,Site performance,3,3,5
+2026-10-05,Site 14,Billing & receivables,3,1,1
+2026-10-05,Site 14,Deadlines & workload,3,2,3
+2026-10-05,Site 14,Executive,3,2,3
+2026-10-05,Site 14,Site performance,3,2,3
+2026-10-05,Site 15,Billing & receivables,3,3,4
+2026-10-05,Site 15,Deadlines & workload,3,2,2
+2026-10-05,Site 15,Executive,3,1,1
+2026-10-05,Site 15,Site performance,3,3,4
+2026-10-05,Site 16,Billing & receivables,3,2,5
+2026-10-05,Site 16,Deadlines & workload,3,1,1
+2026-10-05,Site 16,Executive,3,2,6
+2026-10-05,Site 16,Site performance,3,1,3
+2026-10-05,Site 17,Billing & receivables,3,2,7
+2026-10-05,Site 17,Deadlines & workload,3,1,2
+2026-10-05,Site 17,Executive,3,2,3
+2026-10-05,Site 17,Site performance,3,2,2
+2026-10-05,Site 18,Billing & receivables,3,2,3
+2026-10-05,Site 18,Deadlines & workload,3,0,0
+2026-10-05,Site 18,Executive,3,1,1
+2026-10-05,Site 18,Site performance,3,2,5
+2026-10-05,Site 19,Billing & receivables,3,2,5
+2026-10-05,Site 19,Deadlines & workload,3,3,5
+2026-10-05,Site 19,Executive,3,3,4
+2026-10-05,Site 19,Site performance,3,2,4
+2026-10-12,Site 01,Billing & receivables,3,3,3
+2026-10-12,Site 01,Deadlines & workload,3,2,2
+2026-10-12,Site 01,Executive,3,2,4
+2026-10-12,Site 01,Site performance,3,2,7
+2026-10-12,Site 02,Billing & receivables,3,3,7
+2026-10-12,Site 02,Deadlines & workload,3,1,2
+2026-10-12,Site 02,Executive,3,3,5
+2026-10-12,Site 02,Site performance,3,3,4
+2026-10-12,Site 03,Billing & receivables,3,3,5
+2026-10-12,Site 03,Deadlines & workload,3,1,1
+2026-10-12,Site 03,Executive,3,1,3
+2026-10-12,Site 03,Site performance,3,0,0
+2026-10-12,Site 04,Billing & receivables,3,1,6
+2026-10-12,Site 04,Deadlines & workload,3,3,7
+2026-10-12,Site 04,Executive,3,2,4
+2026-10-12,Site 04,Site performance,3,3,4
+2026-10-12,Site 05,Billing & receivables,3,2,2
+2026-10-12,Site 05,Deadlines & workload,3,2,2
+2026-10-12,Site 05,Executive,3,1,1
+2026-10-12,Site 05,Site performance,3,2,2
+2026-10-12,Site 06,Billing & receivables,3,2,7
+2026-10-12,Site 06,Deadlines & workload,3,2,3
+2026-10-12,Site 06,Executive,3,2,3
+2026-10-12,Site 06,Site performance,3,1,2
+2026-10-12,Site 07,Billing & receivables,3,3,4
+2026-10-12,Site 07,Deadlines & workload,3,2,4
+2026-10-12,Site 07,Executive,3,2,3
+2026-10-12,Site 07,Site performance,3,3,6
+2026-10-12,Site 08,Billing & receivables,3,2,3
+2026-10-12,Site 08,Deadlines & workload,3,3,4
+2026-10-12,Site 08,Executive,3,1,1
+2026-10-12,Site 08,Site performance,3,2,5
+2026-10-12,Site 09,Billing & receivables,3,1,3
+2026-10-12,Site 09,Deadlines & workload,3,1,1
+2026-10-12,Site 09,Executive,3,2,2
+2026-10-12,Site 09,Site performance,3,3,8
+2026-10-12,Site 10,Billing & receivables,3,3,4
+2026-10-12,Site 10,Deadlines & workload,3,1,1
+2026-10-12,Site 10,Executive,3,2,6
+2026-10-12,Site 10,Site performance,3,2,3
+2026-10-12,Site 11,Billing & receivables,3,0,0
+2026-10-12,Site 11,Deadlines & workload,3,3,7
+2026-10-12,Site 11,Executive,3,1,1
+2026-10-12,Site 11,Site performance,3,1,3
+2026-10-12,Site 12,Billing & receivables,3,2,3
+2026-10-12,Site 12,Deadlines & workload,3,3,5
+2026-10-12,Site 12,Executive,3,3,5
+2026-10-12,Site 12,Site performance,3,3,6
+2026-10-12,Site 13,Billing & receivables,3,2,3
+2026-10-12,Site 13,Deadlines & workload,3,1,2
+2026-10-12,Site 13,Executive,3,2,4
+2026-10-12,Site 13,Site performance,3,3,5
+2026-10-12,Site 14,Billing & receivables,3,2,3
+2026-10-12,Site 14,Deadlines & workload,3,3,5
+2026-10-12,Site 14,Executive,3,2,2
+2026-10-12,Site 14,Site performance,3,2,3
+2026-10-12,Site 15,Billing & receivables,3,2,2
+2026-10-12,Site 15,Deadlines & workload,3,2,3
+2026-10-12,Site 15,Executive,3,0,0
+2026-10-12,Site 15,Site performance,3,1,2
+2026-10-12,Site 16,Billing & receivables,3,2,5
+2026-10-12,Site 16,Deadlines & workload,3,1,2
+2026-10-12,Site 16,Executive,3,2,3
+2026-10-12,Site 16,Site performance,3,3,4
+2026-10-12,Site 17,Billing & receivables,3,2,6
+2026-10-12,Site 17,Deadlines & workload,3,1,2
+2026-10-12,Site 17,Executive,3,2,2
+2026-10-12,Site 17,Site performance,3,3,6
+2026-10-12,Site 18,Billing & receivables,3,1,2
+2026-10-12,Site 18,Deadlines & workload,3,3,5
+2026-10-12,Site 18,Executive,3,0,0
+2026-10-12,Site 18,Site performance,3,1,4
+2026-10-12,Site 19,Billing & receivables,3,1,2
+2026-10-12,Site 19,Deadlines & workload,3,1,1
+2026-10-12,Site 19,Executive,3,3,5
+2026-10-12,Site 19,Site performance,3,2,3
+2026-10-19,Site 01,Billing & receivables,3,3,4
+2026-10-19,Site 01,Deadlines & workload,3,1,3
+2026-10-19,Site 01,Executive,3,2,6
+2026-10-19,Site 01,Site performance,3,1,2
+2026-10-19,Site 02,Billing & receivables,3,1,1
+2026-10-19,Site 02,Deadlines & workload,3,1,2
+2026-10-19,Site 02,Executive,3,3,6
+2026-10-19,Site 02,Site performance,3,3,4
+2026-10-19,Site 03,Billing & receivables,3,3,3
+2026-10-19,Site 03,Deadlines & workload,3,0,0
+2026-10-19,Site 03,Executive,3,2,3
+2026-10-19,Site 03,Site performance,3,3,8
+2026-10-19,Site 04,Billing & receivables,3,2,2
+2026-10-19,Site 04,Deadlines & workload,3,2,3
+2026-10-19,Site 04,Executive,3,3,4
+2026-10-19,Site 04,Site performance,3,3,7
+2026-10-19,Site 05,Billing & receivables,3,2,6
+2026-10-19,Site 05,Deadlines & workload,3,3,4
+2026-10-19,Site 05,Executive,3,1,1
+2026-10-19,Site 05,Site performance,3,2,6
+2026-10-19,Site 06,Billing & receivables,3,1,2
+2026-10-19,Site 06,Deadlines & workload,3,2,2
+2026-10-19,Site 06,Executive,3,2,2
+2026-10-19,Site 06,Site performance,3,1,1
+2026-10-19,Site 07,Billing & receivables,3,3,4
+2026-10-19,Site 07,Deadlines & workload,3,2,3
+2026-10-19,Site 07,Executive,3,2,4
+2026-10-19,Site 07,Site performance,3,2,5
+2026-10-19,Site 08,Billing & receivables,3,1,2
+2026-10-19,Site 08,Deadlines & workload,3,1,1
+2026-10-19,Site 08,Executive,3,1,3
+2026-10-19,Site 08,Site performance,3,2,2
+2026-10-19,Site 09,Billing & receivables,3,2,2
+2026-10-19,Site 09,Deadlines & workload,3,1,3
+2026-10-19,Site 09,Executive,3,2,5
+2026-10-19,Site 09,Site performance,3,1,2
+2026-10-19,Site 10,Billing & receivables,3,3,4
+2026-10-19,Site 10,Deadlines & workload,3,3,5
+2026-10-19,Site 10,Executive,3,3,9
+2026-10-19,Site 10,Site performance,3,2,2
+2026-10-19,Site 11,Billing & receivables,3,2,3
+2026-10-19,Site 11,Deadlines & workload,3,1,2
+2026-10-19,Site 11,Executive,3,2,2
+2026-10-19,Site 11,Site performance,3,2,2
+2026-10-19,Site 12,Billing & receivables,3,1,1
+2026-10-19,Site 12,Deadlines & workload,3,2,3
+2026-10-19,Site 12,Executive,3,2,4
+2026-10-19,Site 12,Site performance,3,3,7
+2026-10-19,Site 13,Billing & receivables,3,0,0
+2026-10-19,Site 13,Deadlines & workload,3,1,2
+2026-10-19,Site 13,Executive,3,2,4
+2026-10-19,Site 13,Site performance,3,3,5
+2026-10-19,Site 14,Billing & receivables,3,0,0
+2026-10-19,Site 14,Deadlines & workload,3,1,1
+2026-10-19,Site 14,Executive,3,3,3
+2026-10-19,Site 14,Site performance,3,2,3
+2026-10-19,Site 15,Billing & receivables,3,2,3
+2026-10-19,Site 15,Deadlines & workload,3,2,2
+2026-10-19,Site 15,Executive,3,1,2
+2026-10-19,Site 15,Site performance,3,2,2
+2026-10-19,Site 16,Billing & receivables,3,1,2
+2026-10-19,Site 16,Deadlines & workload,3,2,6
+2026-10-19,Site 16,Executive,3,2,3
+2026-10-19,Site 16,Site performance,3,2,3
+2026-10-19,Site 17,Billing & receivables,3,3,4
+2026-10-19,Site 17,Deadlines & workload,3,2,3
+2026-10-19,Site 17,Executive,3,3,5
+2026-10-19,Site 17,Site performance,3,2,2
+2026-10-19,Site 18,Billing & receivables,3,2,3
+2026-10-19,Site 18,Deadlines & workload,3,2,2
+2026-10-19,Site 18,Executive,3,3,3
+2026-10-19,Site 18,Site performance,3,2,4
+2026-10-19,Site 19,Billing & receivables,3,1,1
+2026-10-19,Site 19,Deadlines & workload,3,3,3
+2026-10-19,Site 19,Executive,3,1,1
+2026-10-19,Site 19,Site performance,3,1,2
+2026-10-26,Site 01,Billing & receivables,3,1,1
+2026-10-26,Site 01,Deadlines & workload,3,3,5
+2026-10-26,Site 01,Executive,3,3,4
+2026-10-26,Site 01,Site performance,3,2,4
+2026-10-26,Site 02,Billing & receivables,3,2,4
+2026-10-26,Site 02,Deadlines & workload,3,3,6
+2026-10-26,Site 02,Executive,3,1,1
+2026-10-26,Site 02,Site performance,3,1,1
+2026-10-26,Site 03,Billing & receivables,3,2,4
+2026-10-26,Site 03,Deadlines & workload,3,3,4
+2026-10-26,Site 03,Executive,3,1,2
+2026-10-26,Site 03,Site performance,3,1,2
+2026-10-26,Site 04,Billing & receivables,3,1,1
+2026-10-26,Site 04,Deadlines & workload,3,1,2
+2026-10-26,Site 04,Executive,3,2,3
+2026-10-26,Site 04,Site performance,3,3,3
+2026-10-26,Site 05,Billing & receivables,3,3,7
+2026-10-26,Site 05,Deadlines & workload,3,2,3
+2026-10-26,Site 05,Executive,3,1,1
+2026-10-26,Site 05,Site performance,3,2,3
+2026-10-26,Site 06,Billing & receivables,3,1,4
+2026-10-26,Site 06,Deadlines & workload,3,2,2
+2026-10-26,Site 06,Executive,3,3,5
+2026-10-26,Site 06,Site performance,3,3,6
+2026-10-26,Site 07,Billing & receivables,3,1,3
+2026-10-26,Site 07,Deadlines & workload,3,2,2
+2026-10-26,Site 07,Executive,3,1,2
+2026-10-26,Site 07,Site performance,3,2,5
+2026-10-26,Site 08,Billing & receivables,3,2,2
+2026-10-26,Site 08,Deadlines & workload,3,1,3
+2026-10-26,Site 08,Executive,3,1,1
+2026-10-26,Site 08,Site performance,3,1,2
+2026-10-26,Site 09,Billing & receivables,3,2,4
+2026-10-26,Site 09,Deadlines & workload,3,2,4
+2026-10-26,Site 09,Executive,3,2,6
+2026-10-26,Site 09,Site performance,3,2,2
+2026-10-26,Site 10,Billing & receivables,3,2,3
+2026-10-26,Site 10,Deadlines & workload,3,1,2
+2026-10-26,Site 10,Executive,3,2,6
+2026-10-26,Site 10,Site performance,3,3,5
+2026-10-26,Site 11,Billing & receivables,3,2,4
+2026-10-26,Site 11,Deadlines & workload,3,1,3
+2026-10-26,Site 11,Executive,3,3,4
+2026-10-26,Site 11,Site performance,3,3,5
+2026-10-26,Site 12,Billing & receivables,3,2,3
+2026-10-26,Site 12,Deadlines & workload,3,2,7
+2026-10-26,Site 12,Executive,3,3,4
+2026-10-26,Site 12,Site performance,3,1,3
+2026-10-26,Site 13,Billing & receivables,3,3,3
+2026-10-26,Site 13,Deadlines & workload,3,2,4
+2026-10-26,Site 13,Executive,3,2,5
+2026-10-26,Site 13,Site performance,3,0,0
+2026-10-26,Site 14,Billing & receivables,3,2,3
+2026-10-26,Site 14,Deadlines & workload,3,3,4
+2026-10-26,Site 14,Executive,3,2,4
+2026-10-26,Site 14,Site performance,3,1,2
+2026-10-26,Site 15,Billing & receivables,3,2,2
+2026-10-26,Site 15,Deadlines & workload,3,3,7
+2026-10-26,Site 15,Executive,3,3,3
+2026-10-26,Site 15,Site performance,3,2,2
+2026-10-26,Site 16,Billing & receivables,3,2,2
+2026-10-26,Site 16,Deadlines & workload,3,2,4
+2026-10-26,Site 16,Executive,3,3,4
+2026-10-26,Site 16,Site performance,3,3,3
+2026-10-26,Site 17,Billing & receivables,3,2,2
+2026-10-26,Site 17,Deadlines & workload,3,3,4
+2026-10-26,Site 17,Executive,3,0,0
+2026-10-26,Site 17,Site performance,3,2,3
+2026-10-26,Site 18,Billing & receivables,3,1,2
+2026-10-26,Site 18,Deadlines & workload,3,3,4
+2026-10-26,Site 18,Executive,3,2,2
+2026-10-26,Site 18,Site performance,3,1,3
+2026-10-26,Site 19,Billing & receivables,3,2,3
+2026-10-26,Site 19,Deadlines & workload,3,1,2
+2026-10-26,Site 19,Executive,3,3,8
+2026-10-26,Site 19,Site performance,3,2,5

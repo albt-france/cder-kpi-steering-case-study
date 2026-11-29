@@ -1,0 +1,11 @@
+signal,entity,period,value,classification,rule
+WIP build-up,Site 07,2026-06,63.3134049708713,escalate,"WIP days > 35 and > 1.6x the firm in the same month, two months running or more"
+December billing peak,All sites,2025-12,0.3801635755669912,not escalated,MoM > +20 % but YoY and rolling-12-month growth within +/-15 % = seasonal year-end invoicing
+Duplicate client IDs,Site 19,2025-09,310.0,data fix,production notes reference an older client ID: map before counting clients or joining billing
+Realisation mix effect,All service lines,2026 YTD,0.005953116870814901,explain,"total up while every line is down = mix effect (Simpson), not an efficiency gain"
+Fee indexation not applied,Site 03 / Farming,2026,0.0,escalate,median 2026 fee change < 1 % for a site x segment while the firm applies ~3 %
+Fee indexation not applied,Site 06 / Farming,2026,0.0,escalate,median 2026 fee change < 1 % for a site x segment while the firm applies ~3 %
+Fee indexation not applied,Site 11 / Farming,2026,0.0,escalate,median 2026 fee change < 1 % for a site x segment while the firm applies ~3 %
+Fee indexation not applied,Site 14 / Farming,2026,0.0,escalate,median 2026 fee change < 1 % for a site x segment while the firm applies ~3 %
+DSO increase,Winegrowing,2026-10,13.015581752304293,escalate,DSO up > 10 days vs the same month last year
+Low report adoption,Zone C,2026-W10..W19,0.2833333333333333,explain,adoption < 40 % in the 10 weeks after launch; weekly views x3.6 after the coaching session

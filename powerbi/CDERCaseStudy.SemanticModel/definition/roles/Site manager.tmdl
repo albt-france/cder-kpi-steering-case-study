@@ -1,0 +1,7 @@
+role 'Site manager'
+	modelPermission: read
+
+	/// A site manager sees only the site mapped to their account in SiteAccess (fictional example.com accounts).
+	tablePermission Site = Site[Site] = LOOKUPVALUE ( SiteAccess[Site], SiteAccess[UserPrincipalName], USERPRINCIPALNAME () )
+
+	annotation PBI_Id = f67466bbae47518bb5909b9ce2db6569

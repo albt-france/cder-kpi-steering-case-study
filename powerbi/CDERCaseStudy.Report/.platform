@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CDERCaseStudy"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d78def0e-d6d5-52be-8b16-b7a14d301624"
+  }
+}

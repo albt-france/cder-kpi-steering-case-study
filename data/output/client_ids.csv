@@ -1,0 +1,4 @@
+check_name,before_mapping,after_mapping
+Distinct client IDs (production + billing),9313,9003
+Production IDs not in the client master,310,0
+Clients with two IDs (mapping rows),310,0

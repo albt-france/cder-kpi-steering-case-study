@@ -1,0 +1,13 @@
+# never pushed
+data/raw/
+data/_hidden_truth.csv
+.env
+*.pbix
+**/.pbi/
+cache.abf
+localSettings.json
+__pycache__/
+.ipynb_checkpoints/
+DECISIONS.md
+HANDOFF*.md
+excel/_lo/

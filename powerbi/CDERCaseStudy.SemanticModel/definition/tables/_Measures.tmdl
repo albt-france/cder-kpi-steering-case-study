@@ -1,0 +1,196 @@
+table _Measures
+	lineageTag: 66276d5a-effd-565e-b2ca-576379f3d215
+
+	/// Invoiced fees excl. VAT, by invoice date (progress invoices + December year-end balance invoices).
+	measure 'Billed fees' = SUM ( Production[Billed] )
+		formatString: €#,0
+		displayFolder: 1 Fees
+		lineageTag: 6c592833-92c9-52bb-b298-8545c3d40d32
+
+	/// December year-end fixed-fee balance invoices: seasonal, explains the December peak.
+	measure 'Year-end invoices' = SUM ( Production[BilledYearEnd] )
+		formatString: €#,0
+		displayFolder: 1 Fees
+		lineageTag: e39a7d53-f1fc-5a0c-a28d-91769e0c6382
+
+	/// Rolling 12 months ending with the last month in context: removes seasonality.
+	measure 'Billed fees R12' = VAR d = CALCULATE ( MAX ( Production[MonthStart] ) ) RETURN CALCULATE ( [Billed fees], REMOVEFILTERS ( 'Date' ), DATESINPERIOD ( 'Date'[Date], EOMONTH ( d, 0 ), -12, MONTH ) )
+		formatString: €#,0
+		displayFolder: 1 Fees
+		lineageTag: 8cd696b9-a98e-5e20-b9a2-9e01db2ade45
+
+	/// Same rolling 12 months, one year earlier.
+	measure 'Billed fees R12 PY' = VAR d = CALCULATE ( MAX ( Production[MonthStart] ) ) RETURN CALCULATE ( [Billed fees], REMOVEFILTERS ( 'Date' ), DATESINPERIOD ( 'Date'[Date], EOMONTH ( d, -12 ), -12, MONTH ) )
+		formatString: €#,0
+		displayFolder: 1 Fees
+		lineageTag: 8913509c-7754-5532-8abd-be67857381cf
+
+	/// Growth of the rolling 12 months: the headline growth figure.
+	measure 'Billed fees R12 YoY %' = DIVIDE ( [Billed fees R12] - [Billed fees R12 PY], [Billed fees R12 PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 1 Fees
+		lineageTag: 2e88209b-5202-5e8d-ab28-9bcc241de44d
+
+	/// Last month vs previous month. Seasonal: never escalate on it alone.
+	measure 'Billed fees MoM %' = VAR d = CALCULATE ( MAX ( Production[MonthStart] ) ) VAR cur = CALCULATE ( [Billed fees], REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d ) VAR prev = CALCULATE ( [Billed fees], REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = EDATE ( d, -1 ) ) RETURN DIVIDE ( cur - prev, prev )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 1 Fees
+		lineageTag: 1e191f65-eeed-5e14-851b-70dd718d2739
+
+	/// Last month vs the same month last year.
+	measure 'Billed fees YoY %' = VAR d = CALCULATE ( MAX ( Production[MonthStart] ) ) VAR cur = CALCULATE ( [Billed fees], REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d ) VAR py = CALCULATE ( [Billed fees], REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = EDATE ( d, -12 ) ) RETURN DIVIDE ( cur - py, py )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 1 Fees
+		lineageTag: 35fc8191-f855-58d3-ad1a-ee44ca0ed727
+
+	/// Hours recorded in the production tool (month closed on the 10th).
+	measure Hours = SUM ( Production[Hours] )
+		formatString: #,0
+		displayFolder: 2 Production
+		lineageTag: 95105549-653a-5330-92cc-a51a8dc8dfa1
+
+	/// Hours valued at standard hourly rates.
+	measure 'Time value' = SUM ( Production[TimeValue] )
+		formatString: €#,0
+		displayFolder: 2 Production
+		lineageTag: 47605d5c-8f8a-5418-b962-f13a638a81ad
+
+	/// Time value of the time covered by the invoices of the period.
+	measure 'Billed time value' = SUM ( Production[BilledTimeValue] )
+		formatString: €#,0
+		displayFolder: 2 Production
+		lineageTag: 8c72559d-a0ba-520a-8446-dcafb9f26d8f
+
+	/// Billed fees / time value of the billed time. Read by service line AND in total (mix effect).
+	measure 'Realisation %' = DIVIDE ( [Billed fees], [Billed time value] )
+		formatString: 0.0%
+		displayFolder: 2 Production
+		lineageTag: 3b5f16f1-4502-5b61-848b-c39c54db1978
+
+	/// Time value recorded and not invoiced at the last month end in context.
+	measure 'Unbilled WIP' = VAR d = CALCULATE ( MAX ( Production[MonthStart] ) ) RETURN CALCULATE ( SUM ( Production[WIP] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d )
+		formatString: €#,0
+		displayFolder: 2 Production
+		lineageTag: 575aebfa-6c3a-5a1d-8ae5-dbd16a4fba5d
+
+	/// Unbilled WIP / average daily time value of the last 3 months. Seasonal: compare with the firm or last year.
+	measure 'WIP days' = VAR d = CALCULATE ( MAX ( Production[MonthStart] ) ) VAR wip = CALCULATE ( SUM ( Production[WIP] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d ) VAR per = DATESINPERIOD ( 'Date'[Date], EOMONTH ( d, 0 ), -3, MONTH ) VAR tv = CALCULATE ( [Time value], REMOVEFILTERS ( 'Date' ), per ) RETURN DIVIDE ( wip, DIVIDE ( tv, COUNTROWS ( per ) ) )
+		formatString: 0.0
+		displayFolder: 2 Production
+		lineageTag: 73d36cd1-35eb-5fa6-be78-cf1a4037bb4c
+
+	/// Invoices not paid at the last month end in context.
+	measure 'Open receivables' = VAR d = CALCULATE ( MAX ( Receivables[MonthStart] ) ) RETURN CALCULATE ( SUM ( Receivables[OpenAR] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d )
+		formatString: €#,0
+		displayFolder: 3 Receivables
+		lineageTag: 570803a3-5604-51df-84e7-c1211bfd5b6b
+
+	/// Open invoices past their due date (30 days) at the last month end.
+	measure 'Overdue receivables' = VAR d = CALCULATE ( MAX ( Receivables[MonthStart] ) ) RETURN CALCULATE ( SUM ( Receivables[OverdueAR] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d )
+		formatString: €#,0
+		displayFolder: 3 Receivables
+		lineageTag: 985fec41-cd3f-54c1-a21a-f8f245c8cdaa
+
+	/// Share of open receivables that are overdue.
+	measure 'Overdue %' = DIVIDE ( [Overdue receivables], [Open receivables] )
+		formatString: 0.0%
+		displayFolder: 3 Receivables
+		lineageTag: 898b1123-f831-547a-bcf2-92b857c0d1b0
+
+	/// Days sales outstanding = open receivables / billed fees of the last 3 months x days.
+	measure DSO = VAR d = CALCULATE ( MAX ( Receivables[MonthStart] ) ) VAR ar = CALCULATE ( SUM ( Receivables[OpenAR] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d ) VAR per = DATESINPERIOD ( 'Date'[Date], EOMONTH ( d, 0 ), -3, MONTH ) VAR b = CALCULATE ( [Billed fees], REMOVEFILTERS ( 'Date' ), per ) RETURN DIVIDE ( ar, b ) * COUNTROWS ( per )
+		formatString: 0.0
+		displayFolder: 3 Receivables
+		lineageTag: 7b18c094-7916-5482-97ee-a85d6d5643d3
+
+	/// Filing deadlines due in the period (simulated calendar).
+	measure 'Deadlines due' = SUM ( Deadlines[Due] )
+		formatString: #,0
+		displayFolder: 4 Deadlines
+		lineageTag: 780a6d12-e654-58db-ac74-ccb3b0f7841a
+
+	/// Deadlines completed on or before the due date.
+	measure 'Deadlines on time' = SUM ( Deadlines[OnTime] )
+		formatString: #,0
+		displayFolder: 4 Deadlines
+		lineageTag: 1ce676be-91b7-5814-902c-4137aad58573
+
+	/// Share of deadlines met on time.
+	measure 'On time %' = DIVIDE ( [Deadlines on time], [Deadlines due] )
+		formatString: 0.0%
+		displayFolder: 4 Deadlines
+		lineageTag: 82f1c0fc-a8c2-5153-b928-331b8f9e6f13
+
+	/// Clients with an active engagement at the last month end (one ID per client after mapping).
+	measure 'Active clients' = VAR d = CALCULATE ( MAX ( Clients[MonthStart] ) ) RETURN CALCULATE ( SUM ( Clients[ActiveClients] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d )
+		formatString: #,0
+		displayFolder: 5 Clients
+		lineageTag: 79c62250-7684-59bd-86d8-0e3562438a31
+
+	/// 1 - clients lost over 12 months / clients active 12 months earlier.
+	measure 'Retention 12m %' = VAR d = CALCULATE ( MAX ( Clients[MonthStart] ) ) VAR lost = CALCULATE ( SUM ( Clients[LostClients] ), REMOVEFILTERS ( 'Date' ), DATESINPERIOD ( 'Date'[Date], EOMONTH ( d, 0 ), -12, MONTH ) ) VAR act0 = CALCULATE ( SUM ( Clients[ActiveClients] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = EDATE ( d, -12 ) ) RETURN 1 - DIVIDE ( lost, act0 )
+		formatString: 0.0%
+		displayFolder: 5 Clients
+		lineageTag: debb21e2-179c-5fb8-85f1-4e835e0830a1
+
+	/// Full-time equivalents at the last month end (site level; role groups under 5 people are never shown).
+	measure FTE = VAR d = CALCULATE ( MAX ( Staff[MonthStart] ) ) RETURN CALCULATE ( SUM ( Staff[FTE] ), REMOVEFILTERS ( 'Date' ), 'Date'[MonthStart] = d )
+		formatString: #,0.0
+		displayFolder: 6 People
+		lineageTag: 6c7a2101-3523-528a-91ad-5c627e823392
+
+	/// Monthly hours recorded per production FTE (workload).
+	measure 'Hours per production FTE' = DIVIDE ( [Hours], SUM ( Staff[ProductionFTE] ) )
+		formatString: #,0
+		displayFolder: 6 People
+		lineageTag: c9aaabed-f1dd-5c43-9612-0013a8f5eb12
+
+	/// Training hours / average FTE of the period.
+	measure 'Training hours per FTE' = DIVIDE ( SUM ( Staff[TrainingHours] ), DIVIDE ( SUM ( Staff[FTE] ), DISTINCTCOUNT ( Staff[MonthStart] ) ) )
+		formatString: #,0.0
+		displayFolder: 6 People
+		lineageTag: 04f4dbe8-680d-54c3-b9b3-e3284c881e0d
+
+	/// Payslips processed for clients.
+	measure Payslips = SUM ( Staff[Payslips] )
+		formatString: #,0
+		displayFolder: 6 People
+		lineageTag: d6b227b9-2560-5ae2-a8a2-78e647d93218
+
+	/// Share of manager-weeks with at least one report view (from launch).
+	measure 'Adoption %' = DIVIDE ( SUM ( Usage[ActiveManagers] ), SUM ( Usage[Managers] ) )
+		formatString: 0%
+		displayFolder: 7 Adoption
+		lineageTag: 844c1d27-f685-5170-a951-6e647a3d1857
+
+	/// Report views by managers.
+	measure 'Report views' = SUM ( Usage[Views] )
+		formatString: #,0
+		displayFolder: 7 Adoption
+		lineageTag: 94374c84-a95c-5ae5-b5a7-13e784a8fba3
+
+	/// Automated SQL tests passed (data/output/tests.csv).
+	measure 'Checks passed' = CALCULATE ( COUNTROWS ( Checks ), Checks[passed] = TRUE )
+		formatString: #,0
+		displayFolder: 8 Quality
+		lineageTag: 25b200e6-634f-5410-9564-25c740f9e8d5
+
+	/// Automated SQL tests run.
+	measure 'Checks total' = COUNTROWS ( Checks )
+		formatString: #,0
+		displayFolder: 8 Quality
+		lineageTag: eb464c43-5dd9-5064-ae73-3c3ae97bb9bd
+
+	column _
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 27b3c645-c8cc-5ead-8345-7f2bd1594b3f
+		sourceColumn: _
+
+
+	partition _Measures = m
+		mode: import
+		source =
+				#table(type table [_ = text], {})
+

@@ -1,0 +1,3 @@
+model,auc,precision_top_decile,base_rate,n_test,n_features
+With termination_reason (leaks the outcome),1.0,0.4353448275862069,0.043496985357450474,2322,18
+Without termination_reason (fixed),0.587475091498344,0.08620689655172414,0.043496985357450474,2322,12

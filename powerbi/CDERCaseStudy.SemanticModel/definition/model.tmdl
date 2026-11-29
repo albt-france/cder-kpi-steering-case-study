@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	discourageImplicitMeasures
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Date", "Site", "Segment", "Service", "Production", "Receivables", "Deadlines", "Clients", "Staff", "Usage", "SiteAccess", "Checks", "_Measures", "DataFolder"]
+
+ref table Date
+ref table Site
+ref table Segment
+ref table Service
+ref table Production
+ref table Receivables
+ref table Deadlines
+ref table Clients
+ref table Staff
+ref table Usage
+ref table SiteAccess
+ref table Checks
+ref table _Measures
+ref role 'Site manager'

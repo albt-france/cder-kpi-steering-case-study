@@ -1,0 +1,23 @@
+url,status,from,checked
+https://careers.flatchr.io/company/cder/vacancy/5qorw9wyerodyelr-data-analyst-h-f,200,disk cache (only 200 responses are cached),2026-11-29
+https://www.cder.fr/,200,disk cache (only 200 responses are cached),2026-11-29
+https://www.cder.fr/agence-sitemap.xml,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?q=303242572,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?activite_principale=69.20Z&departement=02&etat_administratif=A&per_page=1,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?activite_principale=69.20Z&departement=08&etat_administratif=A&per_page=1,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?activite_principale=69.20Z&departement=10&etat_administratif=A&per_page=1,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?activite_principale=69.20Z&departement=51&etat_administratif=A&per_page=1,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?activite_principale=69.20Z&departement=77&etat_administratif=A&per_page=1,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?activite_principale=69.20Z&departement=89&etat_administratif=A&per_page=1,200,disk cache (only 200 responses are cached),2026-11-29
+https://recherche-entreprises.api.gouv.fr/search?activite_principale=69.20Z&region=44&etat_administratif=A&per_page=1,200,disk cache (only 200 responses are cached),2026-11-29
+https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?geo=FR&nace_r2=M692&lang=en,200,disk cache (only 200 responses are cached),2026-11-29
+https://api.insee.fr/melodi/data/DS_SIDE_CREA_ENT_DEP_REG_NAT_CJ?GEO=DEP-02&maxResult=200,200,disk cache (only 200 responses are cached),2026-11-29
+https://api.insee.fr/melodi/data/DS_SIDE_CREA_ENT_DEP_REG_NAT_CJ?GEO=DEP-08&maxResult=200,200,disk cache (only 200 responses are cached),2026-11-29
+https://api.insee.fr/melodi/data/DS_SIDE_CREA_ENT_DEP_REG_NAT_CJ?GEO=DEP-10&maxResult=200,200,disk cache (only 200 responses are cached),2026-11-29
+https://api.insee.fr/melodi/data/DS_SIDE_CREA_ENT_DEP_REG_NAT_CJ?GEO=DEP-51&maxResult=200,200,disk cache (only 200 responses are cached),2026-11-29
+https://api.insee.fr/melodi/data/DS_SIDE_CREA_ENT_DEP_REG_NAT_CJ?GEO=DEP-77&maxResult=200,200,disk cache (only 200 responses are cached),2026-11-29
+https://api.insee.fr/melodi/data/DS_SIDE_CREA_ENT_DEP_REG_NAT_CJ?GEO=DEP-89&maxResult=200,200,disk cache (only 200 responses are cached),2026-11-29
+https://date.nager.at/api/v3/PublicHolidays/2024/FR,200,disk cache (only 200 responses are cached),2026-11-29
+https://date.nager.at/api/v3/PublicHolidays/2025/FR,200,disk cache (only 200 responses are cached),2026-11-29
+https://date.nager.at/api/v3/PublicHolidays/2026/FR,200,disk cache (only 200 responses are cached),2026-11-29
+bodacc-datadila.opendatasoft.com (annonces-commerciales),"skipped: 429 until 2026-12-01, not retried",,2026-11-29
