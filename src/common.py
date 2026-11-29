@@ -68,3 +68,17 @@ def polite_get(url: str, *, delay: float = 1.1, cache: bool = True, timeout: int
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(r.content)
     return r.content
+
+# ------------------------------------------------------------------ French deliverables (PDF, dashboard, README, Pages home)
+TITLE_FR = ("CDER : un plan data de première année pour un cabinet d'expertise comptable de 19 sites, "
+            "des exports dispersés aux KPI que les managers utilisent vraiment")
+SHORT_FR = "CDER : un plan data de première année, des exports dispersés aux KPI utilisés par les managers"
+FOOT_FR = "Étude de cas indépendante fondée sur des données publiques · non affiliée à CDER ni approuvée par CDER"
+FICT_FR = "un cabinet fictif d'expertise comptable et de conseil multi-sites, de taille comparable"
+AI_FR = ("Démarche assistée par IA : j'ai utilisé Claude, principalement pour écrire des scripts plus vite. J'ai piloté le projet : "
+         "j'ai défini les questions, choisi et validé les sources de données, pris les décisions analytiques et vérifié chaque résultat.")
+ACCESSED_FR = "29 nov. 2026"
+
+
+def key_numbers_fr() -> dict[str, str]:
+    return json.loads((OUT / "key_numbers_fr.json").read_text(encoding="utf-8"))

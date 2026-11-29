@@ -16,7 +16,13 @@ import re
 import subprocess
 from pathlib import Path
 
-from common import AI, FOOT, OUT, RAW, SITE, PDF_NAME  # noqa: F401  (AI re-exported for the Methods page)
+from common import FOOT_FR as FOOT, OUT, RAW, SITE, PDF_NAME
+
+TAG_CLASS = {"DONNÉES PUBLIQUES": "public", "SIMULÉ": "simulated", "SYNTHÈSE": "overview"}
+
+
+def _cls(tag: str) -> str:
+    return TAG_CLASS.get(tag, tag.lower().split()[0])
 
 EDGE_CANDIDATES = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
                    r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"]
@@ -107,14 +113,14 @@ def setup_matplotlib() -> None:
 
 def page(n: int, title: str, sub: str, tags: list[str], body: str, sources: str, last: int = 6) -> str:
     """Bank-reference layout: title = conclusion (top left), page tags (top right), body, 3-zone footer."""
-    tg = "".join(f'<div class="tag tag-{x.lower().split()[0]}">{x}</div>' for x in tags)
+    tg = "".join(f'<div class="tag tag-{_cls(x)}">{x}</div>' for x in tags)
     return (f'<section class="page"><header><div><h1>{title}</h1><p class="sub">{sub}</p></div><div class="tags">{tg}</div></header>'
             f'<main>{body}</main><footer><span>{sources}</span><span>{FOOT}</span><span>{n} / {last}</span></footer></section>')
 
 
 def card(inner: str, cls: str = "", tag: str | None = None) -> str:
     """tag: 'PUBLIC DATA', 'SIMULATED', 'PUBLIC SAMPLE DATA' … shown in the card's top-right corner (every chart has one)."""
-    tg = f'<span class="ctag ctag-{tag.lower().split()[0]}">{tag}</span>' if tag else ""
+    tg = f'<span class="ctag ctag-{_cls(tag)}">{tag}</span>' if tag else ""
     return f'<div class="card {cls}">{tg}{inner}</div>'
 
 
@@ -147,7 +153,7 @@ def render(pages: list[str], title: str, expected_pages: int = 7) -> Path:
     out = SITE / "report" / PDF_NAME
     out.parent.mkdir(parents=True, exist_ok=True)
     body = "".join(pages)
-    html = f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title}</title><style>{CSS}</style></head><body>{body}</body></html>'
+    html = f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>{title}</title><style>{CSS}</style></head><body>{body}</body></html>'
     src = (BUILD / "report.html").resolve()
     src.write_text(html, encoding="utf-8")
     edge = _edge()

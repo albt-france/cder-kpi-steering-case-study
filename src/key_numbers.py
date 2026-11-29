@@ -5,6 +5,9 @@ from __future__ import annotations
 
 import pandas as pd
 
+import json
+import re
+
 from common import OUT, PUBLIC, save_key_numbers
 
 o = lambda n, **kw: pd.read_csv(OUT / f"{n}.csv", **kw)  # noqa: E731
@@ -85,4 +88,18 @@ K = {
     "rev_per_staff": eur_k(ref["BILLED_2025"] / k[(k.site == "All sites") & (k.month_start.dt.year == 2025)].fte.mean()),
 }
 save_key_numbers(K)
+
+NNBSP = " "
+
+
+def fr(v: str) -> str:
+    """English display string -> French typography: 89,6 M€, 1 234, 0,60, 'à', 'jours'."""
+    v = re.sub(r"€([\d.,]+) (M|k|bn)", lambda m: f"{m.group(1)} {'Md' if m.group(2) == 'bn' else m.group(2)}€", v)
+    v = re.sub(r"(?<=\d),(?=\d{3})", "#", v)
+    v = re.sub(r"(?<=\d)\.(?=\d)", ",", v)
+    v = v.replace("#", NNBSP).replace(" to ", " à ").replace(" days", " jours").replace(" actions,", " actions,")
+    return v
+
+
+(OUT / "key_numbers_fr.json").write_text(json.dumps({k: fr(v) for k, v in K.items()}, indent=1, ensure_ascii=False), encoding="utf-8")
 print(f"key_numbers.json: {len(K)} numbers")

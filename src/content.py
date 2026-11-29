@@ -104,7 +104,7 @@ AI_CASES = [
     ("Payment-delay early warning", 4, 4, 1, "invoices, payments", "Rule: segment DSO +10 days YoY or a client paying later than its own history"),
     ("Fee indexation check", 4, 5, 1, "engagement letters", "Rule: fee vs last year by site and segment (found the missing 2026 indexation)"),
     ("Client churn-risk score", 4, 3, 2, "client master, invoices, deadlines",
-     "Logistic regression; leakage found and removed (AUC 1.00 -> 0.60): ranked call list for managers, no automated decision"),
+     "Logistic regression; leakage found and removed (AUC 1.00 -> 0.59): ranked call list for managers, no automated decision"),
     ("Supporting-document triage", 5, 3, 3, "document metadata",
      "Start with the features of existing accounting software; any generative AI tool only after a confidentiality and professional-secrecy review"),
     ("Drafting help for report commentary", 3, 4, 3, "KPI values only (no client data)",

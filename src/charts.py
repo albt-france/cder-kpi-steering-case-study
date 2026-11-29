@@ -23,12 +23,14 @@ plt.rcParams.update({
     "figure.facecolor": "white", "axes.facecolor": "white", "legend.frameon": False, "legend.fontsize": 8,
 })
 o = lambda n, **kw: pd.read_csv(OUT / f"{n}.csv", **kw)  # noqa: E731
-PUB, SIM = "PUBLIC DATA", "SIMULATED"
+PUB, SIM = "DONNÉES PUBLIQUES", "SIMULÉ"
+MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+c = lambda v: str(v).replace(".", ",")  # noqa: E731  (virgule décimale)
 
 
 def _dates(ax, step: int = 3) -> None:
     ax.xaxis.set_major_locator(mdates.MonthLocator(interval=step))
-    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %y"))
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{MOIS[mdates.num2date(v).month - 1]} {mdates.num2date(v):%y}"))
     ax.tick_params(axis="x", labelsize=7.5)
 
 
@@ -51,7 +53,7 @@ def agencies(w=3.7, h=3.0):
     ax.barh(lab[::-1], d.cder_agencies[::-1], color=[BLUE if x == "51" else LIGHT for x in d.dept[::-1]])
     for i, v in enumerate(d.cder_agencies[::-1]):
         ax.text(v + 0.1, i, str(v), va="center", fontsize=8)
-    ax.set_xlabel("Agencies (cder.fr agency sitemap)")
+    ax.set_xlabel("Agences (sitemap des agences de cder.fr)")
     ax.grid(axis="y", visible=False)
     return _out(fig, PUB)
 
@@ -62,9 +64,9 @@ def density(w=3.7, h=3.0):
     lab = [f"{r.dept} {r.dept_name}" for r in d.itertuples()]
     ax.barh(lab[::-1], d.units_per_10k_creations[::-1], color=GREY)
     for i, (u, v) in enumerate(zip(d.accounting_units[::-1], d.units_per_10k_creations[::-1])):
-        ax.text(v + 3, i, f"{v:.0f}  ({u} units)", va="center", fontsize=7.5)
+        ax.text(v + 3, i, f"{v:.0f}  ({u} unités)", va="center", fontsize=7.5)
     ax.set_xlim(0, d.units_per_10k_creations.max() * 1.6)
-    ax.set_xlabel("Accounting units per 10,000 creations (2025)")
+    ax.set_xlabel("Unités comptables pour 10 000 créations (2025)")
     ax.grid(axis="y", visible=False)
     return _out(fig, PUB)
 
@@ -78,18 +80,18 @@ def creations(w=3.7, h=3.0):
         ax.plot(g.year, g.creations / base * 100, lw=2.2 if dep == "51" else 1.1, color=BLUE if dep == "51" else GREY,
                 label=f"{dep} {g.dept_name.iloc[0]}" if dep == "51" else None)
     ax.axhline(100, color=MUTED, lw=0.6)
-    ax.set_ylabel("Business creations, 2019 = 100")
-    ax.legend(["51 Marne; grey: 02, 08, 10, 77, 89"], loc="upper left", fontsize=7)
+    ax.set_ylabel("Créations d'entreprises, base 100 en 2019")
+    ax.legend(["51 Marne ; gris : 02, 08, 10, 77, 89"], loc="upper left", fontsize=7)
     return _out(fig, PUB)
 
 
 def eurostat(w=3.7, h=3.0):
     e = o("public_eurostat")
     fig, ax = plt.subplots(figsize=(w, h))
-    for col, lab, colr in [("enterprises", "Enterprises", GREY), ("persons_employed", "Persons employed", BLUE), ("net_turnover_meur", "Net turnover", ORANGE)]:
+    for col, lab, colr in [("enterprises", "Entreprises", GREY), ("persons_employed", "Personnes occupées", BLUE), ("net_turnover_meur", "Chiffre d'affaires net", ORANGE)]:
         ax.plot(e.year, e[col] / e[col].iloc[0] * 100, marker="o", ms=3, color=colr, label=lab)
     ax.set_xticks(e.year)
-    ax.set_ylabel("Index, 2021 = 100")
+    ax.set_ylabel("Indice, base 100 en 2021")
     ax.legend(loc="upper left")
     return _out(fig, PUB)
 
@@ -99,17 +101,17 @@ def december(w=5.4, h=2.7, png=None):
     fig, ax = plt.subplots(figsize=(w, h))
     cols = [ORANGE if m.month == 12 else LIGHT for m in d.month_start]
     ax.bar(d.month_start, d.billed / 1e6, width=22, color=cols)
-    ax.set_ylabel("Billed fees per month (€ M)")
+    ax.set_ylabel("Honoraires facturés par mois (M€)")
     ax2 = ax.twinx()
     r = d[d.month_start >= "2024-12-01"]
-    ax2.plot(r.month_start, r.billed_r12 / 1e6, color=INK, lw=1.6, label="Rolling 12 months (right)")
+    ax2.plot(r.month_start, r.billed_r12 / 1e6, color=INK, lw=1.6, label="Cumul 12 mois (à droite)")
     ax2.set_ylim(0, r.billed_r12.max() / 1e6 * 1.15)
-    ax2.set_ylabel("Rolling 12 months (€ M)")
+    ax2.set_ylabel("Cumul 12 mois (M€)")
     ax2.spines["right"].set_visible(True)
     ax2.grid(False)
     dec = d[d.month_start == "2025-12-01"].iloc[0]
     ax.set_ylim(0, d.billed.max() / 1e6 * 1.55)
-    ax.annotate(f"Dec 2025: {dec.billed_mom * 100:+.0f} % vs Nov, YoY {dec.billed_yoy * 100:+.1f} %\nseasonal year-end invoices: not escalated",
+    ax.annotate(f"Déc. 2025 : {dec.billed_mom * 100:+.0f} % vs nov., " + c(f"{dec.billed_yoy * 100:+.1f}") + f" % sur un an\nfactures de fin d'exercice : saisonnier, non remonté",
                 (dec.month_start, dec.billed / 1e6), xytext=(0.02, 0.97), textcoords="axes fraction", va="top", fontsize=7.5,
                 arrowprops={"arrowstyle": "-", "color": MUTED})
     ax2.legend(loc="upper right", fontsize=7)
@@ -122,14 +124,14 @@ def wip(w=5.4, h=2.7, png=None):
     k = k[k.month_start >= "2025-01-01"]
     fig, ax = plt.subplots(figsize=(w, h))
     others = k[~k.site.isin(["All sites", "Site 07"])].groupby("month_start").wip_days.agg(["min", "max"])
-    ax.fill_between(others.index, others["min"], others["max"], color=GREY, alpha=0.25, lw=0, label="Other 18 sites (range)")
+    ax.fill_between(others.index, others["min"], others["max"], color=GREY, alpha=0.25, lw=0, label="18 autres sites (min-max)")
     f = k[k.site == "All sites"]
     s = k[k.site == "Site 07"]
-    ax.plot(f.month_start, f.wip_days, color=GREY, lw=1.4, label="Firm")
+    ax.plot(f.month_start, f.wip_days, color=GREY, lw=1.4, label="Cabinet")
     ax.plot(s.month_start, s.wip_days, color=RED, lw=2, label="Site 07")
     ax.axvline(pd.Timestamp("2026-02-27"), color=MUTED, lw=0.8, ls="--")
-    ax.text(pd.Timestamp("2026-02-20"), ax.get_ylim()[1] * 0.93, "3 departures,\nnot replaced", ha="right", fontsize=7.5, color=MUTED)
-    ax.set_ylabel("Unbilled WIP, days of production")
+    ax.text(pd.Timestamp("2026-02-20"), ax.get_ylim()[1] * 0.93, "3 départs\nnon remplacés", ha="right", fontsize=7.5, color=MUTED)
+    ax.set_ylabel("Encours non facturé, en jours de production")
     ax.legend(loc="upper left", ncol=3, fontsize=7.5)
     ax.set_ylim(0, s.wip_days.max() * 1.25)
     _dates(ax, 3)
@@ -139,18 +141,18 @@ def wip(w=5.4, h=2.7, png=None):
 def simpson(w=5.4, h=2.7):
     s = o("simpson")
     order = ["BK", "AA", "PAY", "LEG", "ADV", "Total"]
-    names = {"BK": "Book-\nkeeping", "AA": "Annual\naccounts", "PAY": "Payroll", "LEG": "Legal", "ADV": "Advisory", "Total": "TOTAL"}
+    names = {"BK": "Tenue\ncomptable", "AA": "Comptes\nannuels", "PAY": "Paie", "LEG": "Juridique", "ADV": "Conseil", "Total": "TOTAL"}
     s = s.set_index("service").loc[order]
     fig, ax = plt.subplots(figsize=(w, h))
     x = range(len(s))
-    ax.bar([i - 0.2 for i in x], s.real_2025 * 100, 0.38, color=GREY, label="Jan-Oct 2025")
-    ax.bar([i + 0.2 for i in x], s.real_2026 * 100, 0.38, color=[RED if d < 0 else GREEN for d in s.delta], label="Jan-Oct 2026")
+    ax.bar([i - 0.2 for i in x], s.real_2025 * 100, 0.38, color=GREY, label="Janv.-oct. 2025")
+    ax.bar([i + 0.2 for i in x], s.real_2026 * 100, 0.38, color=[RED if d < 0 else GREEN for d in s.delta], label="Janv.-oct. 2026")
     for i, d in enumerate(s.delta):
-        ax.text(i, max(s.real_2025.iloc[i], s.real_2026.iloc[i]) * 100 + 1, f"{d * 100:+.1f}", ha="center", fontsize=7.5,
+        ax.text(i, max(s.real_2025.iloc[i], s.real_2026.iloc[i]) * 100 + 1, c(f"{d * 100:+.1f}"), ha="center", fontsize=7.5,
                 color=RED if d < 0 else GREEN, fontweight="bold")
     ax.set_xticks(list(x), [names[i] for i in order], fontsize=7.5)
     ax.set_ylim(70, 125)
-    ax.set_ylabel("Realisation (%)")
+    ax.set_ylabel("Taux de réalisation (%)")
     ax.legend(loc="upper left", ncol=2)
     return _out(fig, SIM)
 
@@ -160,13 +162,13 @@ def indexation(w=4.2, h=2.7):
     g = r.groupby(["grp", "yr"]).realisation.mean().unstack()
     fig, ax = plt.subplots(figsize=(w, h))
     x = range(len(g))
-    ax.bar([i - 0.2 for i in x], g[2025] * 100, 0.38, color=GREY, label="Jan-Oct 2025")
-    ax.bar([i + 0.2 for i in x], g[2026] * 100, 0.38, color=[GREEN, RED], label="Jan-Oct 2026")
+    ax.bar([i - 0.2 for i in x], g[2025] * 100, 0.38, color=GREY, label="Janv.-oct. 2025")
+    ax.bar([i + 0.2 for i in x], g[2026] * 100, 0.38, color=[GREEN, RED], label="Janv.-oct. 2026")
     for i in x:
-        ax.text(i + 0.2, g[2026].iloc[i] * 100 + 0.6, f"{(g[2026].iloc[i] - g[2025].iloc[i]) * 100:+.1f} pt", ha="center", fontsize=7.5)
-    ax.set_xticks(list(x), ["Farming, 15 sites\n(indexed +3 %)", "Farming, 4 sites\n(not indexed)"], fontsize=8)
+        ax.text(i + 0.2, g[2026].iloc[i] * 100 + 0.6, c(f"{(g[2026].iloc[i] - g[2025].iloc[i]) * 100:+.1f} pt"), ha="center", fontsize=7.5)
+    ax.set_xticks(list(x), ["Agriculture, 15 sites\n(indexés +3 %)", "Agriculture, 4 sites\n(non indexés)"], fontsize=8)
     ax.set_ylim(75, 95)
-    ax.set_ylabel("Realisation, Farming (%)")
+    ax.set_ylabel("Réalisation, agriculture (%)")
     ax.legend(loc="upper right", fontsize=7)
     return _out(fig, SIM)
 
@@ -177,9 +179,9 @@ def dso(w=4.2, h=2.7):
     fig, ax = plt.subplots(figsize=(w, h))
     for seg, g in d.groupby("segment"):
         ax.plot(g.month_start, g.dso, color=ORANGE if seg == "Winegrowing" else GREY, lw=2 if seg == "Winegrowing" else 0.9,
-                label="Winegrowing" if seg == "Winegrowing" else None)
-    ax.plot([], [], color=GREY, lw=0.9, label="Other 4 segments")
-    ax.set_ylabel("DSO (days)")
+                label="Viticulture" if seg == "Winegrowing" else None)
+    ax.plot([], [], color=GREY, lw=0.9, label="4 autres segments")
+    ax.set_ylabel("DSO (jours)")
     ax.legend(loc="upper left")
     _dates(ax, 4)
     return _out(fig, SIM)
@@ -194,8 +196,8 @@ def adoption(w=5.2, h=2.6):
                 label="Zone C" if z == "Zone C" else None)
     ax.plot([], [], color=GREY, lw=0.9, label="Zones A, B, D")
     ax.axvline(pd.Timestamp("2026-05-11"), color=MUTED, ls="--", lw=0.8)
-    ax.text(pd.Timestamp("2026-05-15"), 8, "coaching session\n(week of 11 May)", fontsize=7.5, color=MUTED)
-    ax.set_ylabel("Managers opening 'Site performance'\nin the week (%, 4-week average)")
+    ax.text(pd.Timestamp("2026-05-15"), 8, "session d'accompagnement\n(semaine du 11 mai)", fontsize=7.5, color=MUTED)
+    ax.set_ylabel("Managers ouvrant « Site performance »\ndans la semaine (%, moyenne 4 semaines)")
     ax.set_ylim(0, 105)
     ax.legend(loc="lower right")
     _dates(ax, 2)
@@ -205,12 +207,12 @@ def adoption(w=5.2, h=2.6):
 def leakage(w=3.6, h=2.4):
     lk = o("churn_leakage")
     fig, ax = plt.subplots(figsize=(w, h))
-    ax.barh(["Without the\nleaking field", "With\ntermination_reason"], [lk.auc.iloc[1], lk.auc.iloc[0]], color=[BLUE, RED])
+    ax.barh(["Sans le champ\nqui fuit", "Avec\ntermination_reason"], [lk.auc.iloc[1], lk.auc.iloc[0]], color=[BLUE, RED])
     for i, v in enumerate([lk.auc.iloc[1], lk.auc.iloc[0]]):
-        ax.text(v - 0.02, i, f"{v:.2f}", va="center", ha="right", color="white", fontweight="bold")
+        ax.text(v - 0.02, i, c(f"{v:.2f}"), va="center", ha="right", color="white", fontweight="bold")
     ax.axvline(0.5, color=MUTED, lw=0.8, ls=":")
     ax.set_xlim(0, 1)
-    ax.set_xlabel("AUC on held-out clients (0.5 = random)")
+    ax.set_xlabel("AUC sur des clients mis de côté (0,5 = hasard)")
     ax.grid(axis="y", visible=False)
     return _out(fig, SIM)
 
@@ -219,10 +221,10 @@ def duplicates(w=4.0, h=2.4):
     m = o("merge_impact", parse_dates=["month_start"])
     m = m[m.month_start >= "2025-06-01"]
     fig, ax = plt.subplots(figsize=(w, h))
-    ax.plot(m.month_start, m.wip_unmapped / 1e3, color=RED, lw=1.6, label="Raw IDs (no mapping)")
-    ax.plot(m.month_start, m.wip_mapped / 1e3, color=BLUE, lw=1.6, label="After the ID mapping")
+    ax.plot(m.month_start, m.wip_unmapped / 1e3, color=RED, lw=1.6, label="Identifiants bruts (sans correspondance)")
+    ax.plot(m.month_start, m.wip_mapped / 1e3, color=BLUE, lw=1.6, label="Après la table de correspondance")
     ax.axvline(pd.Timestamp("2025-09-01"), color=MUTED, ls="--", lw=0.8)
-    ax.set_ylabel("Unbilled WIP, Site 19 (€ k)")
+    ax.set_ylabel("Encours non facturé, Site 19 (k€)")
     ax.legend(loc="upper left")
     _dates(ax, 4)
     return _out(fig, SIM)
@@ -234,9 +236,9 @@ def month_close(w=4.0, h=2.4):
     lab = [d.strftime("%b %y") for d in m.month_start]
     ax.bar(lab, m.missing_on_5th * 100, color=ORANGE)
     for i, v in enumerate(m.missing_on_5th):
-        ax.text(i, v * 100 + 0.3, f"{v * 100:.1f} %", ha="center", fontsize=7.5)
-    ax.set_ylabel("Hours still missing on the" + chr(10) + "5th of next month (%)")
-    ax.text(0.02, 0.95, "On the 10th: 0 % missing", transform=ax.transAxes, fontsize=7.5, color=BLUE, va="top")
+        ax.text(i, v * 100 + 0.3, c(f"{v * 100:.1f} %"), ha="center", fontsize=7.5)
+    ax.set_ylabel("Heures encore manquantes" + chr(10) + "le 5 du mois suivant (%)")
+    ax.text(0.02, 0.95, "Le 10 : 0 % manquant", transform=ax.transAxes, fontsize=7.5, color=BLUE, va="top")
     ax.set_ylim(0, 14)
     return _out(fig, SIM)
 

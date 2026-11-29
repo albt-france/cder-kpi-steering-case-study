@@ -14,7 +14,7 @@ import json
 
 from plotly.offline import get_plotlyjs
 
-from common import FOOT, SITE
+from common import FOOT_FR as FOOT, SITE
 
 CSS = """
 :root { color-scheme: light; --bg:#F4F4F2; --card:#FCFCFB; --line:#E1E0D9; --ink:#0B0B0B; --muted:#52514E; --accent:#2A78D6; --pub:#E3EEFB; --pubt:#1C5CAB; --sim:#FBE9E0; --simt:#9A3B12; --mix:#ECE6F7; --mixt:#5B3A9A; --ill:#ECECEC; --illt:#444; --ok:#1BAF7A; --bad:#D64545; --grey:#A9A79F; }
@@ -45,9 +45,13 @@ const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).
 const C = {a: css('--accent'), ok: css('--ok'), bad: css('--bad'), grey: css('--grey'), org:'#EB6834', vio:'#8A63D2', yel:'#EDA100'};
 const layout = (extra) => Object.assign({margin:{l:50,r:15,t:10,b:45}, paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)',
   font:{family:'Segoe UI, Arial', size:12, color:css('--muted')}, xaxis:{gridcolor:css('--line'), zeroline:false},
-  yaxis:{gridcolor:css('--line'), zeroline:false}, legend:{orientation:'h', y:1.15}, barmode:'group'}, extra||{});
-const cfg = {displayModeBar:false, responsive:true};
-const fmt = (v, d=0) => v==null ? '–' : Number(v).toLocaleString('en', {maximumFractionDigits:d, minimumFractionDigits:d});
+  yaxis:{gridcolor:css('--line'), zeroline:false}, legend:{orientation:'h', y:1.15}, barmode:'group', separators:', '}, extra||{});
+Plotly.register({moduleType:'locale', name:'fr', dictionary:{}, format:{days:['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],
+  shortDays:['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'], months:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
+  shortMonths:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'], periods:['AM','PM'], dateTime:'%A %e %B %Y, %X', date:'%d/%m/%Y', time:'%H:%M:%S',
+  decimal:',', thousands:' ', grouping:[3], currency:['', ' €']}});
+const cfg = {displayModeBar:false, responsive:true, locale:'fr'};
+const fmt = (v, d=0) => v==null ? '–' : Number(v).toLocaleString('fr', {maximumFractionDigits:d, minimumFractionDigits:d});
 const Q = {};
 const P = (id, tr, lay) => { const t = document.getElementById(id).closest('section').id; (Q[t] = Q[t] || []).push(() => Plotly.newPlot(id, tr, layout(lay), cfg)); };
 const show = t => { (Q[t] || []).forEach(f => f()); Q[t] = []; };
@@ -70,7 +74,7 @@ def build(title: str, subtitle: str, tabs: list[tuple[str, str]], data: dict, js
     nav = "".join(f'<button data-t="t{i}"{" class=on" if i == 1 else ""}>{lab}</button>' for i, (lab, _) in enumerate(tabs, 1))
     secs = "".join(f'<section id="t{i}" class="tab{" on" if i == 1 else ""}">{body}</section>' for i, (_, body) in enumerate(tabs, 1))
     foot = FOOT + (f" · {footer_extra}" if footer_extra else "")
-    html = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+    html = (f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{title}</title><style>{CSS}</style></head><body><div class="wrap"><h1>{title}</h1><p class="sub">{subtitle}</p>'
             f'<nav id="nav">{nav}</nav>{secs}<footer>{foot}</footer></div>'
             f'<script>{get_plotlyjs()}</script><script>{THEME_JS}const D = {json.dumps(data)};{JS_HELPERS}{js}\nshow("t1");\n{HASH_JS}</script></body></html>')
